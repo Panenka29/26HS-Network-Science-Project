@@ -1,0 +1,82 @@
+# FBI-seeded Ethereum network, Binance hack (first 6 days)
+
+
+## What I have found so far
+
+- **Window:** 29 Oct 2026, 20:00 UTC to 4 Nov 2026, 20:00 UTC.
+- **Start:** 629 seed addresses: the FBI's 608 Ethereum addresses (alert of 31 Oct) plus 22 attacker
+  addresses from public write-ups (1 is on both lists). 622 of them appear in the network.
+- **Tracing:** from each seed, the money is followed hop by hop. A wallet is followed if it received at
+  least USD 10,000 from traced addresses (at most 500 per hop). For seeds, their incoming transfers are
+  downloaded too, so the wallets that paid them appear.
+- **Transfers:** ETH and 89 real tokens (USDT, USDC, Aave tokens, …), at least USD 1 each. Fake tokens
+  are skipped.
+- **Network:** a node is an address; a directed link i → j means i paid j at least once in the window.
+  N = 1,066, L = 937, 218 weakly connected components.
+- **Nodes by role:** 622 seed, 257 funder, 149 exit, 33 traced, 3 victim, 2 excluded.
+
+## Loading
+
+```python
+import networkx as nx
+import pandas as pd
+
+G = nx.read_graphml("network.graphml")      # a DiGraph; node ids are the addresses
+nodes = pd.read_csv("network_nodes.csv")
+edges = pd.read_csv("network_edges.csv")
+fbi = pd.read_csv("fbi_coverage.csv")
+```
+
+`network.graphml` holds the same links and attributes as the two CSV files, except the degree and
+strength columns (k_in, k_out, s_in, s_out), which are only in `network_nodes.csv`.
+
+## `network_edges.csv` (937 rows, one per link)
+
+| Column | Meaning |
+|---|---|
+| `src` | address that paid |
+| `dst` | address that received |
+| `weight` | total USD of all transfers src → dst in the window, at fixed prices of 5 Nov 2026 |
+| `n_transfers` | number of single transfers behind the link |
+| `first`, `last` | time of the first and last transfer (UTC) |
+| `assets` | what was sent, e.g. `ETH` or `ETH\|USDT` (several assets joined by `\|`) |
+
+## `network_nodes.csv` (1,066 rows, one per address)
+
+| Column | Meaning |
+|---|---|
+| `address` | Ethereum address |
+| `role` | `seed`: starting address (FBI list or public write-ups) · `traced`: plain wallet that received traced money · `funder`: paid into a seed but never received traced money · `exit`: a service, not followed (see `exit_type`) · `victim`: Binance's drained wallets · `excluded`: known non-attacker address from the seed file |
+| `exit_type` | for exits: `dex` (DEX pool or router), `busy` (bot or swap solver, more than 5,000 transactions), `lending` (e.g. Aave), `bridge`, `exchange`, `token` (token contract), `contract` (unnamed contract), `named` (labelled service), `burn` (the address 0x000…000) |
+| `label` | public name from Blockscout or Dune's exchange list, e.g. `PoolManager`; empty for most wallets |
+| `hop` | −1: paid into a seed · 0: seed · 1, 2: steps after a seed |
+| `frozen` | stablecoin frozen at this address in the window: `USDT` (by Tether), `USDC` (by Circle), or both; empty if none (15 nodes have one) |
+| `deposit_like` | True for a traced wallet that pays only exchanges (probably an exchange deposit address); none in this snapshot |
+| `k_in`, `k_out` | in- and out-degree (number of addresses that paid it / that it paid) |
+| `s_in`, `s_out` | in- and out-strength: USD received / paid, summed over its links |
+
+## `fbi_coverage.csv` (608 rows, one per FBI Ethereum address)
+
+| Column | Meaning |
+|---|---|
+| `address` | the FBI-listed address |
+| `chain` | always `ethereum` |
+| `in_baseline` | its role in the network traced from the 22 public addresses only: `seed`, `traced`, or empty if that trace never reached it (602 empty, 5 traced, 1 seed) |
+| `in_fbi_network` | True if it appears in this network (all 608) |
+| `connected_to_public_seeds` | True if it sits in the same weakly connected component as a public address (6 of 608) |
+| `k_in`, `k_out`, `s_in`, `s_out` | as in `network_nodes.csv` (USD rounded) |
+| `c_B_rank` | rank of its betweenness c_i^B among all 1,066 nodes (1 = highest; tied nodes share the lowest number). c_i^B is unnormalised, as in the lecture, on the unweighted directed network |
+| `senders` | what kind of address paid it: `funder`, `public seed`, `traced`, `dex`, `exchange`, `named` (several joined by `\|`) |
+
+## Good to know for the team imo
+
+- **Zeros by construction:** the incoming transfers of funders and the outgoing transfers of exits were not
+  downloaded. So all 257 funders have k_in = 0 and most exits have k_out = 0 because of how the data was
+  collected, not because of what happened.
+- **The FBI addresses barely send:** 607 of the 608 have k_out = 0 in the window. So 607 share
+  `c_B_rank` 41 (c_i^B = 0); only 40 nodes in the whole network have c_i^B > 0.
+- **Not every node is a wallet:** for a wallet-only network, keep `role` in `seed` and `traced`.
+- **USD is rough:** prices are fixed (5 Nov 2026). A coin that moves twice is counted on both links, so
+  don't add up USD across hops.
+- **Wording:** only seeds (FBI list or public write-ups) count as attacker addresses; everything else
+  is "traced". You guys have to decide if we agree with traced.
