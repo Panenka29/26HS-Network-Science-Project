@@ -68,6 +68,24 @@ strength columns (k_in, k_out, s_in, s_out), which are only in `network_nodes.cs
 | `c_B_rank` | rank of its betweenness c_i^B among all 1,066 nodes (1 = highest; tied nodes share the lowest number). c_i^B is unnormalised, as in the lecture, on the unweighted directed network |
 | `senders` | what kind of address paid it: `funder`, `public seed`, `traced`, `dex`, `exchange`, `named` (several joined by `\|`) |
 
+## ETH-only network: `network_eth_edges.csv`, `network_eth_nodes.csv`, `network_eth.graphml`
+
+- **Rule:** every native-ETH transfer is kept. Token transfers are left out (also WETH and WBETH).
+  No address is removed for having touched a token.
+- **Network:** N = 926, L = 749, 218 weakly connected components, the largest with 97 nodes.
+- **Columns:** as in the two files above. `weight`, `s_in` and `s_out` count ETH only (in USD, at
+  2,390 per ETH), `assets` is always `ETH`, and the degrees are recomputed.
+- **Two more node columns:** `other_assets` lists the tokens the address sent or received in our data
+  (joined by `|`, empty if none). `other_usd` is their USD, received and sent added.
+- **Strict version:** keeping only nodes with an empty `other_assets` gives the ETH-exclusive network
+  again (N = 849, L = 625).
+- **Built by:** `python build_eth_network.py`, from `transfers.csv` in this folder.
+- **`transfers.csv`** (3,403 rows, one per transfer in the window): `tx_hash` · `idx` (position inside the
+  transaction) · `kind` (`native`, `internal` or `token`) · `timestamp` · `block` · `src` · `dst` · `token`
+  (contract address, empty for ETH) · `symbol` · `amount` (in units of the asset) · `usd` (at the fixed prices) ·
+  `hop` · `via`. The network files sum these transfers per pair `src` → `dst`.
+- **Figures:** `python draw_eth_network.py` draws `network_eth_full.png` and `network_eth_largest_wcc.png`.
+
 ## Good to know for the team imo
 
 - **Zeros by construction:** the incoming transfers of funders and the outgoing transfers of exits were not
@@ -80,3 +98,40 @@ strength columns (k_in, k_out, s_in, s_out), which are only in `network_nodes.cs
   don't add up USD across hops.
 - **Wording:** only seeds (FBI list or public write-ups) count as attacker addresses; everything else
   is "traced". You guys have to decide if we agree with traced.
+
+## Across chains: `cross_chain/`
+
+- **What:** the Tron network, the THORChain swaps that carry money from Tron into Ethereum, and all three
+  joined into one network.
+- **Window:** the same first 6 days. On Tron the money is followed for 4 hops from Binance's drained Tron wallet.
+- **Joined network:** N = 4,946, L = 6,055, 161 weakly connected components, the largest with 4,199 nodes.
+- **Path from the theft:** 272 of the 608 FBI addresses have a path from one of Binance's 4 drained wallets
+  (on Ethereum alone: 6).
+
+| File | What it is |
+|---|---|
+| `tron_edges.csv`, `tron_nodes.csv` | The Tron network (N = 3,839, L = 4,998). Same columns as `network_edges.csv` and `network_nodes.csv`. The assets are USDT and TRX. |
+| `thorchain_links.csv` | 120 links, one per pair (Tron address that paid into a THORChain swap → Ethereum address the swap paid out to). `weight`: USD paid out · `n_transfers`: number of swaps (1,340 in all) · `first`: first deposit · `last`: last payout. |
+| `joined_edges.csv`, `joined_nodes.csv`, `joined.graphml` | The joined network. |
+| `followed.csv` | The addresses the tracer followed, on both chains. |
+| `build_joined_network.py` | Builds the three joined files from the files in this repository: `python cross_chain/build_joined_network.py`. |
+| `draw_chains.py`, `network_tron_full.png`, `network_joined_full.png` | Two figures: `python cross_chain/draw_chains.py`. Middle = the drained wallets, ring = number of links from them (direction ignored). |
+
+**Columns of the joined files, beyond those above**
+
+| Column | Meaning |
+|---|---|
+| `chain` (edges) | `ethereum`, `tron`, or `thorchain` for a swap link from Tron into Ethereum |
+| `chain` (nodes) | `ethereum` or `tron` |
+| `role` | as above, plus `depositor`: a Tron address that paid into a swap but is not in our Tron network (41 of them) |
+| `k_in`, `k_out`, `s_in`, `s_out` | recomputed on the joined network |
+| `followed` | True if the tracer downloaded this address's outgoing transfers. If False, k_out = 0 can simply mean that we did not look |
+| `from_theft` | True if a chain of links in the right direction leads from a drained wallet to this address |
+
+**Good to know**
+
+- **`hop` is counted on each chain separately.** A hop on Tron and a hop on Ethereum are not the same step.
+- **A path is not proof.** `from_theft` checks direction only, not amounts and not time order.
+- **USD on swap links is rough.** A swap with several depositors is counted once for each of them.
+- **Another count you may see:** `proposal_checks/connect_chains.py` prints N = 4,961 and L = 6,082. It reads a newer
+  Ethereum snapshot with 15 more traced wallets. The files here use the Ethereum network of this repository.
