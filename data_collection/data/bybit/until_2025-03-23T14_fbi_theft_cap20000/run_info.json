@@ -1,0 +1,52 @@
+{
+  "case": "bybit",
+  "start": "2025-02-21T14:00:00.000000Z",
+  "end": "2025-03-23T14:00:00.000000Z",
+  "preview": false,
+  "hops": 3,
+  "tag": "fbi_theft_cap20000",
+  "seed_files": [
+    "seeds/bybit_fbi_2025-02-26.csv"
+  ],
+  "ethereum_seeds_by_role": {
+    "seed": 51
+  },
+  "finished_at": "2026-11-14T00:40:45.000000Z",
+  "seconds": 12403,
+  "api_calls": 26264,
+  "api_retries": 33,
+  "transfers": 25007,
+  "addresses": 9909,
+  "addresses_by_role": {
+    "seed": 51,
+    "traced": 9733,
+    "funder": 12,
+    "exit": 113
+  },
+  "incomplete_addresses": 0,
+  "theft_recipients": [],
+  "cap_per_hop": 20000,
+  "thorchain_vaults": {
+    "known_from_snapshots": 25,
+    "found_in_this_run": 1,
+    "in_this_snapshot": 22,
+    "followed_before_recognised": []
+  },
+  "settings": {
+    "MAX_EXPAND_PER_HOP": 500,
+    "MIN_USD_TO_EXPAND": 10000,
+    "MIN_USD_EDGE": 1,
+    "FOLLOW_THROUGH_CONTRACTS": false,
+    "MIN_USD_THROUGH_CONTRACT": 1000000,
+    "MAX_TX_LOOKUPS_PER_ADDRESS": 25,
+    "MAX_PAGES": 40,
+    "BUSY_TRANSACTIONS": 5000,
+    "BUSY_TOKEN_TRANSFERS": 50000,
+    "ETH_PRICE_USD": 2390.0,
+    "THORCHAIN_ROUTERS": [
+      "0xd37bbe5744d730a1d98d8dc97c42f0ca46ad7146",
+      "0xe3985e6b61b814f7cdb188766562ba71b446b46d"
+    ],
+    "THEFT_RECIPIENTS": true
+  }
+}
