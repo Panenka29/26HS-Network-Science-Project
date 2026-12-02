@@ -1,0 +1,24 @@
+
+tron_until_2026-11-12T20_hops7_cap2000: 2,829 followed traced wallets; USD paid out 1,247.9 m, received from the trail 1,175.0 m
+  paid out at least 2 times what they received from the trail: 207 wallets, USD 37.0 m more than received; of it after 4 Nov USD 15.5 m
+  paid out at least 10 times what they received from the trail: 6 wallets, USD 16.1 m more than received; of it after 4 Nov USD 15.4 m
+  paid out at least 100 times what they received from the trail: 1 wallets, USD 6.7 m more than received; of it after 4 Nov USD 6.7 m
+  USD paid after 4 Nov by all followed wallets: 17.95 m; by those with a ratio of 10 or more: 15.40 m
+
+until_2026-11-12T20_fbi_theft_hops5: 33 followed traced wallets; USD paid out 653.4 m, received from the trail 472.7 m
+  paid out at least 2 times what they received from the trail: 6 wallets, USD 73.9 m more than received; of it after 4 Nov USD 2.6 m
+  paid out at least 10 times what they received from the trail: 2 wallets, USD 45.8 m more than received; of it after 4 Nov USD 2.6 m
+  paid out at least 100 times what they received from the trail: 1 wallets, USD 2.8 m more than received; of it after 4 Nov USD 0.0 m
+  USD paid after 4 Nov by all followed wallets: 3.02 m; by those with a ratio of 10 or more: 2.61 m
+
+until_2026-11-12T20_tron_swaps_cap2000: 131 followed traced wallets; USD paid out 32.9 m, received from the trail 27.7 m
+  paid out at least 2 times what they received from the trail: 16 wallets, USD 7.8 m more than received; of it after 4 Nov USD 0.4 m
+  paid out at least 10 times what they received from the trail: 2 wallets, USD 1.2 m more than received; of it after 4 Nov USD 0.0 m
+  paid out at least 100 times what they received from the trail: 0 wallets, USD 0.0 m more than received; of it after 4 Nov USD 0.0 m
+  USD paid after 4 Nov by all followed wallets: 1.00 m; by those with a ratio of 10 or more: 0.00 m
+
+bitcoin_until_2026-11-12T20_fbi: 5 followed traced wallets; USD paid out 1,291.9 m, received from the trail 1,291.9 m
+  paid out at least 2 times what they received from the trail: 0 wallets, USD 0.0 m more than received; of it after 4 Nov USD 0.0 m
+  paid out at least 10 times what they received from the trail: 0 wallets, USD 0.0 m more than received; of it after 4 Nov USD 0.0 m
+  paid out at least 100 times what they received from the trail: 0 wallets, USD 0.0 m more than received; of it after 4 Nov USD 0.0 m
+  USD paid after 4 Nov by all followed wallets: 0.00 m; by those with a ratio of 10 or more: 0.00 m

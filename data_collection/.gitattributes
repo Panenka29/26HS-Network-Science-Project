@@ -1,0 +1,4 @@
+# Stored byte for byte: the tests compare these files with what the scripts write, and the saved page stays as saved.
+tests/expected/** -text
+tests/inputs/** -text
+raw_pages/** -text

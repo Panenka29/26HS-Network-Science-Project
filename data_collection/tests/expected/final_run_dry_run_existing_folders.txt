@@ -1,0 +1,32 @@
+final run, case binance: window 2026-10-29T20:00Z to 2026-11-12T20:00Z (--days 14), suffix x, steps 1 to 13; python <python>
+  note: tron_until_2026-11-12T20_hops7_cap2000_x exists without run_info.json: step 3 resumes it (an interrupted run or a copied cache)
+  note: bitcoin_until_2026-11-12T20_fbi_x exists with the same settings: step 4 runs again from its cache
+  note: bitcoin_until_2026-11-12T20_eth_swaps_x exists with the same settings: step 7 runs again from its cache
+  REFUSED: until_2026-11-12T20_fbi_theft_x was made with other settings (run_info.json: hops 5, this run 20)
+  REFUSED: until_2026-11-12T20_tron_swaps_x was made with other settings (run_info.json: not_in_snapshot 'until_2026-11-12T20_fbi_theft/addresses.csv', this run 'until_2026-11-12T20_fbi_theft_x/addresses.csv')
+  REFUSED: joined_until_2026-11-12T20_x was made with other settings (joined_info.json: btc_swaps 'bitcoin_until_2026-11-12T20_tron_swaps', this run 'bitcoin_until_2026-11-12T20_tron_swaps_x', btc_eth_swaps None, this run 'bitcoin_until_2026-11-12T20_eth_swaps_x')
+step 1 freezes: python -u step1_seeds_and_labels.py binance --freezes-only --days 14 --freezes-out freezes_x.csv
+step 2 ethereum: python -u step2_trace.py binance --days 14 --hops 20 --tag fbi_theft_x
+step 2 ethereum: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft_x
+step 3 tron: [waits for TronGrid] python -u step2_trace_tron.py binance --days 14 --hops 7 --cap 2000 --tag hops7_cap2000_x
+step 3 tron: python -u step3_build_network.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_x
+step 4 bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --tag fbi_x
+step 4 bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_fbi_x
+step 5 tron->bitcoin: python -u link_tron_to_bitcoin.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_x
+step 5 tron->bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --start-from tron_until_2026-11-12T20_hops7_cap2000_x/tron_to_bitcoin_payouts.csv --tag tron_swaps_x
+step 5 tron->bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_tron_swaps_x
+step 6 tron->ethereum: python -u trace_from_addresses.py binance --days 14 --tag tron_swaps_x --memos tron_until_2026-11-12T20_hops7_cap2000_x/bridge_memos.csv --not-in until_2026-11-12T20_fbi_theft_x --cache-from until_2026-11-12T20_fbi_theft_x
+step 6 tron->ethereum: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_tron_swaps_x
+step 7 ethereum->bitcoin: python -u link_thorchain.py binance --snapshot until_2026-11-12T20_fbi_theft_x
+step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft_x
+step 7 ethereum->bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --start-from until_2026-11-12T20_fbi_theft_x/thorchain_payouts.csv --tag eth_swaps_x
+step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_eth_swaps_x
+step 8 checks: [waits for TronGrid] python -u check_tron_contracts.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_x
+step 8 checks: python -u find_recoveries.py binance --snapshot until_2026-11-12T20_fbi_theft_x
+step 9 joined: python -u step4_join_chains.py --eth until_2026-11-12T20_fbi_theft_x --eth-swaps until_2026-11-12T20_tron_swaps_x --tron tron_until_2026-11-12T20_hops7_cap2000_x --btc bitcoin_until_2026-11-12T20_fbi_x --btc-swaps bitcoin_until_2026-11-12T20_tron_swaps_x --btc-eth-swaps bitcoin_until_2026-11-12T20_eth_swaps_x --into-eth until_2026-11-04T20_fbi/thorchain_into_eth.csv --out joined_until_2026-11-12T20_x
+step 10 holdings eth/btc: skipped (--suffix given: no writes to the shared holdings logs)
+step 11 holdings tron: skipped (--suffix given: no writes to the shared holdings logs)
+step 12 paid-out ratio: python -u check_paid_out_ratio.py tron_until_2026-11-12T20_hops7_cap2000_x
+step 13 analysis: skipped (the analysis reads the final 30-day snapshots only)
+log: <code>/data/binance/final_run_2026-11-12T20_x.log
+output: <code>/data/binance/final_run_2026-11-12T20_x_output.log

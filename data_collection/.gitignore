@@ -1,0 +1,9 @@
+# Virtual environment and downloads cache stay local; snapshots without cache are small enough for git.
+.venv/
+data/*/until_*/cache/
+data/*/bitcoin_until_*/cache/
+data/*/tron_until_*/cache/
+
+# third-party lists, kept locally only (no terms of use stated)
+external/
+data/*/moved_eth_*/cache/

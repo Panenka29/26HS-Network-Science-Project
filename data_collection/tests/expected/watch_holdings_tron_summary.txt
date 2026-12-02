@@ -1,0 +1,41 @@
+seed:   3 Tron attacker addresses in seeds.csv; watched 3; received in the main snapshot (all hops) USD 1,197,793,145
+traced: 65 traced wallets in tron_until_2026-11-12T20_hops7_cap2000 with at least USD 1,000,000 through the trail; watched 65; received through the trail USD 878,629,600
+edge:   48 traced, not followed wallets in tron_until_2026-11-12T20_hops7_cap2000 with at least USD 100,000 through the trail; watched 42; received through the trail USD 21,777,971
+watch list: 110 addresses
+
+held at the fixed prices (TRX USD 0.32, USDT USD 1), run 2026-11-27T12:00:00.000000Z:
+  seed       3 addresses  TRX             35.8  TRX staked            0.0  USDT              0.0  USD               11
+  traced     4 addresses  TRX            335.0  TRX staked    1,000,000.0  USDT      3,595,000.0  USD        3,915,108
+  edge       2 addresses  TRX          9,000.0  TRX staked            0.0  USDT      7,896,000.0  USD        7,898,880
+  all        9 addresses  TRX          9,370.8  TRX staked    1,000,000.0  USDT     11,491,000.0  USD       11,813,999
+addresses by USD held (at least 1 m / 100,000 to 1 m / 1,000 to 100,000 / less than 1,000):
+  seed       0 /    0 /    0 /    3
+  traced     1 /    0 /    1 /    2
+  edge       2 /    0 /    0 /    0
+  all        3 /    0 /    1 /    5
+biggest holders:
+  edge    TL33Pdj4mm  TRX        9,000.0  USDT      4,241,000.0  USD      4,243,880  last activity -
+  traced  TRBdWqHnDV  TRX    1,000,250.0  USDT      3,500,000.0  USD      3,820,080  last activity 2026-11-01T05:33:00.000000Z
+  edge    TV41KkWNkR  TRX            0.0  USDT      3,655,000.0  USD      3,655,000  last activity -
+  traced  TKkH2vH6ky  TRX           80.0  USDT         95,000.0  USD         95,026  last activity 2026-11-06T10:00:00.000000Z
+  seed    TPBkSjkCMn  TRX           20.0  USDT              0.0  USD              6  last activity 2026-11-24T08:15:30.000000Z
+  seed    TCzBTkqn66  TRX           12.5  USDT              0.0  USD              4  last activity 2026-10-29T21:43:24.000000Z
+  traced  TNhpfKq83w  TRX            5.0  USDT              0.0  USD              2  last activity 2026-11-03T18:57:03.000000Z
+  seed    TG5iBMQPrD  TRX            3.2  USDT              0.0  USD              1  last activity 2026-10-30T00:06:06.000000Z
+  traced  TSpe5HC3PR  TRX            0.0  USDT              0.0  USD              0  last activity -
+
+active after 2026-11-04T20:00:00.000000Z (ACTIVE_AFTER) by the account's own fields: 2 of 9 {'seed': 1, 'traced': 1}; no activity field: 3
+  traced  TKkH2vH6ky  last activity 2026-11-06T10:00:00.000000Z  last payment out in the snapshots 2026-10-31T18:44:36.000000Z  paid out after ACTIVE_AFTER USD          0  received USD  50,624,288  held USD    95,026
+  seed    TPBkSjkCMn  last activity 2026-11-24T08:15:30.000000Z  last payment out in the snapshots 2026-10-29T21:42:42.000000Z  paid out after ACTIVE_AFTER USD          0  received USD 504,224,366  held USD         6
+
+active after 2026-11-12T20:00:00.000000Z (the end of the main snapshot's window) by the account's own fields: 1 of 9 {'seed': 1}; no activity field: 3
+  seed    TPBkSjkCMn  last activity 2026-11-24T08:15:30.000000Z  last payment out in the snapshots 2026-10-29T21:42:42.000000Z  paid out after ACTIVE_AFTER USD          0  received USD 504,224,366  held USD         6
+
+check: 7 watched addresses paid out in the snapshots; last payment out at most 3 s after last_activity: 5 (of them exactly 3 s after: 2; last_activity later than the last payment out: 2); more than 3 s after last_activity: 2
+  TRBdWqHnDV  last payment out 2026-11-01T05:33:06.000000Z  last_activity 2026-11-01T05:33:00.000000Z
+  TSpe5HC3PR  last payment out 2026-10-30T10:20:18.000000Z  last_activity -
+
+against the previous run 2026-11-20T12:00:00.000000Z: 8 addresses in both; holding at least USD 1,000 less: 2; at least USD 1,000 more: 0
+  seed    TPBkSjkCMn  USD 480,000 -> 6  last activity 2026-11-24T08:15:30.000000Z
+  traced  TKkH2vH6ky  USD 120,026 -> 95,026  last activity 2026-11-06T10:00:00.000000Z
+only in this run: 1; only in the previous run: 0

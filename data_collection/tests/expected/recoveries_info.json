@@ -1,0 +1,144 @@
+{
+  "case": "binance",
+  "snapshot": "until_2026-11-12T20_fbi_theft_hops5",
+  "window": [
+    "2026-10-29T20:00:00.000000Z",
+    "2026-11-12T20:00:00.000000Z"
+  ],
+  "candidates": {
+    "transfers.csv": 1928,
+    "cache, not listed": 1759,
+    "0xd45e (Blockscout), new": 5,
+    "0xd45e (Blockscout), items since the window start": 5,
+    "0xd45e pages complete back to the window start": true,
+    "0xd45e pages fetched_at": "2026-11-29T10:00:00.000000Z",
+    "traced wallets' own lists read": "28 (1 complete)",
+    "transactions not looked up (call budget)": 2626
+  },
+  "rows": 3692,
+  "transactions": 3284,
+  "out_of_trail_in_window": {
+    "transfers": 3688,
+    "wallets": 45
+  },
+  "by_kind": {
+    "address poisoning (fake token)": {
+      "transfers": 1,
+      "transactions": 1,
+      "transfers_listed": 0,
+      "usd_listed": 0.0,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "minted": {
+      "transfers": 1,
+      "transactions": 1,
+      "transfers_listed": 0,
+      "usd_listed": 0.0,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "moved by a wallet of the trail": {
+      "transfers": 4,
+      "transactions": 1,
+      "transfers_listed": 4,
+      "usd_listed": 1000000.01,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "moved through a service": {
+      "transfers": 2,
+      "transactions": 2,
+      "transfers_listed": 1,
+      "usd_listed": 93170.42,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "not looked up": {
+      "transfers": 2992,
+      "transactions": 2626,
+      "transfers_listed": 1239,
+      "usd_listed": 710933899.65,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "other party, other": {
+      "transfers": 1,
+      "transactions": 1,
+      "transfers_listed": 0,
+      "usd_listed": 0.0,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "own transfer": {
+      "transfers": 687,
+      "transactions": 648,
+      "transfers_listed": 684,
+      "usd_listed": 2332003536.46,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "returned after a take-back": {
+      "transfers": 1,
+      "transactions": 1,
+      "transfers_listed": 0,
+      "usd_listed": 0.0,
+      "usd_unlisted_blockscout_now": 14479.58
+    },
+    "sent in from outside our trail": {
+      "transfers": 1,
+      "transactions": 1,
+      "transfers_listed": 1,
+      "usd_listed": 249852.0,
+      "usd_unlisted_blockscout_now": 0.0
+    },
+    "taken back": {
+      "transfers": 2,
+      "transactions": 2,
+      "transfers_listed": 1,
+      "usd_listed": 2612096.47,
+      "usd_unlisted_blockscout_now": 14479.58
+    }
+  },
+  "by_mover": {
+    "not looked up": 2992,
+    "the holder itself": 688,
+    "another party": 10,
+    "the holder's contract": 1,
+    "mint": 1
+  },
+  "comparison": {
+    "frozen_usdt_usdc": {
+      "USDC": 392000.0,
+      "USDT": 2975000.0
+    },
+    "frozen_total": 3367000.0,
+    "frozen_addresses": 3,
+    "holdings_run": "2026-11-29T09:00:00.000000Z",
+    "taken_back_out_of_trail": {
+      "transfers": 2,
+      "usd_listed_fixed": 2612096.47,
+      "usd_unlisted_blockscout_now": 14479.58
+    },
+    "into_collector": {
+      "transfers": 9,
+      "usd_listed_fixed": 3225191.47,
+      "usd_unlisted_blockscout_now": 14479.58,
+      "by_kind": {
+        "not looked up": 5,
+        "taken back": 1,
+        "sent in from outside our trail": 1,
+        "minted": 1,
+        "returned after a take-back": 1
+      }
+    }
+  },
+  "max_calls": 0,
+  "api_calls": 0,
+  "api_calls_by_purpose": {},
+  "api_retries": 0,
+  "seconds": 0,
+  "finished_at": "2026-12-01T17:12:40.000000Z",
+  "runs": [
+    {
+      "finished_at": "2026-12-01T17:12:40.000000Z",
+      "api_calls": 0,
+      "api_calls_by_purpose": {},
+      "api_retries": 0
+    }
+  ],
+  "api_calls_all_runs": 0
+}

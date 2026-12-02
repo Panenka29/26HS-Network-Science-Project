@@ -1,0 +1,110 @@
+step0_import_fbi_list.py
+  page store dest=page required
+step1_seeds_and_labels.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --no-freezes store_true dest=no_freezes
+  --freezes-only store_true dest=freezes_only
+  --days store dest=days type=float
+  --freezes-out store dest=freezes_out default='freezes.csv'
+step2_trace.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --hops store dest=hops type=int default=3
+  --days store dest=days type=float
+  --tag store dest=tag default=''
+  --cap store dest=cap type=int
+step2_trace_tron.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --hops store dest=hops type=int default=3
+  --days store dest=days type=float
+  --tag store dest=tag default=''
+  --cap store dest=cap type=int
+step2_trace_bitcoin.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --days store dest=days type=float
+  --tag store dest=tag default=''
+  --start-from store dest=start_from
+step3_build_network.py
+  case store dest=case required
+  --snapshot store dest=snapshot
+  --until store dest=until
+  --wallets-only store_true dest=wallets_only
+  --no-via store_true dest=no_via
+  --keep-vaults store_true dest=keep_vaults
+step4_join_chains.py
+  --eth store dest=eth required
+  --eth-swaps store dest=eth_swaps required
+  --tron store dest=tron required
+  --btc store dest=btc required
+  --btc-swaps store dest=btc_swaps required
+  --into-eth store dest=into_eth required
+  --out store dest=out required
+  --to-btc store dest=to_btc
+  --btc-eth-swaps store dest=btc_eth_swaps
+trace_from_addresses.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --tag store dest=tag required
+  --days store dest=days type=float
+  --hops store dest=hops type=int default=3
+  --memos store dest=memos default='tron_until_2026-11-12T20_hops5/bridge_memos.csv'
+  --not-in store dest=not_in default='until_2026-11-12T20_fbi_theft'
+  --cache-from store dest=cache_from
+  --list-only store_true dest=list_only
+  --summary store_true dest=summary
+  --elliptic store dest=elliptic default='<code>/external/elliptic_binance_blocklist_2026-11-12.csv'
+  --funders-back store dest=funders_back default='until_2026-11-04T20_fbi/funders_back.csv'
+trace_tron_back.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --snapshot store dest=snapshot default='until_2026-11-04T20_fbi'
+  --limit store dest=limit type=int
+  --steps store dest=steps type=int default=2
+link_thorchain.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --snapshot store dest=snapshot
+  --deposit store dest=deposit
+  --limit store dest=limit type=int
+link_thorchain_into_eth.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --snapshot store dest=snapshot default='until_2026-11-04T20_fbi'
+  --transfers store dest=transfers default='funders_inflow.csv'
+  --limit store dest=limit type=int
+  --from-bitcoin store dest=from_bitcoin
+link_tron_to_bitcoin.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --snapshot store dest=snapshot required
+  --late-after store dest=late_after default='2026-11-04T20:00:00Z'
+  --limit store dest=limit type=int
+check_tron_contracts.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --snapshot store dest=snapshot
+  --blocklist store dest=blocklist
+  --limit store dest=limit type=int
+check_paid_out_ratio.py
+  folders store dest=folders nargs=*
+  --case store dest=case default='binance'
+compare_holdings.py
+  case store dest=case required
+  --old store dest=old
+  --fbi-list store dest=fbi_list default='seeds/binance_fbi_2026-10-31.csv'
+find_recoveries.py
+  case store dest=case required
+  --snapshot store dest=snapshot default='until_2026-11-12T20_fbi_theft'
+  --max-calls store dest=max_calls type=int default=1500
+  --pages store dest=pages type=int default=2
+  --refresh store_true dest=refresh
+watch_holdings.py
+  case store dest=case choices=['binance', 'bybit'] required
+watch_holdings_tron.py
+  case store dest=case choices=['binance', 'bybit'] required
+  --snapshot store dest=snapshot
+  --edge-snapshot store dest=edge_snapshot default='tron_until_2026-11-12T20_hops7_cap2000'
+  --limit store dest=limit type=int
+  --list-only store_true dest=list_only
+  --summary store_true dest=summary
+  --freezes-only store_true dest=freezes_only
+final_run.py
+  --days store dest=days type=float
+  --suffix store dest=suffix default=''
+  --from-step store dest=from_step type=int default=1 choices=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  --to-step store dest=to_step type=int default=13 choices=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  --swap-cache-from store dest=swap_cache_from
+  --dry-run store_true dest=dry_run

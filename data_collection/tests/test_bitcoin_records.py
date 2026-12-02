@@ -1,0 +1,279 @@
+"""What the code that reads the Bitcoin APIs (Esplora format) makes of hand-made answers: the fallback between the two
+APIs, the pages of an address history, OP_RETURN memos, and the cache entries of the Bitcoin tracer and the THORChain
+linkers. A replay reads only caches, so this code runs only here."""
+from __future__ import annotations
+
+import gzip
+import json
+from pathlib import Path
+
+import pytest
+
+from collect import config, rules
+from collect.api.bitcoin import BitcoinApis
+from collect.api.blockscout import Blockscout
+from collect.csv_files import read_csv
+from collect.records import bitcoin as records
+from collect.snapshots import Seeds, read_seeds, window
+from collect.trace.bitcoin import BitcoinTracer
+
+import fakes
+
+MEMPOOL, BLOCKSTREAM = config.BITCOIN_API, config.BITCOIN_API_FALLBACK
+SINCE = 1_793_304_000          # 2026-10-29T20:00:00Z
+
+
+def output(address: str | None, sats: int, kind: str = "v0_p2wpkh", asm: str = "") -> dict:
+    out = {"scriptpubkey_type": kind, "value": sats, "scriptpubkey_asm": asm}
+    if address:
+        out["scriptpubkey_address"] = address
+    return out
+
+
+def memo_output(text: str) -> dict:
+    data = text.encode().hex()
+    return output(None, 0, "op_return", f"OP_RETURN OP_PUSHBYTES_{len(text)} {data}")
+
+
+def transaction(txid: str, inputs: list[tuple[str, int, str, int]], outputs: list[dict], block_time: int | None,
+                height: int = 920_000) -> dict:
+    """inputs: (spent txid, its output index, address, satoshi)."""
+    status = {"confirmed": block_time is not None}
+    if block_time is not None:
+        status.update(block_height=height, block_time=block_time)
+    return {"txid": txid, "vin": [{"txid": spent_txid, "vout": i, "prevout": {"scriptpubkey_address": address,
+                                                                              "value": value}}
+                                  for spent_txid, i, address, value in inputs], "vout": outputs, "status": status}
+
+
+def read_gz(path: Path) -> object:
+    return json.loads(gzip.decompress(path.read_bytes()))
+
+
+# ---------- the two APIs ----------
+
+def test_get_asks_the_fallback_in_the_same_round_when_the_first_refuses(answers: fakes.Answers,
+                                                                        bitcoin: BitcoinApis) -> None:
+    answers.get(f"{MEMPOOL}/tx/aa", status=429)
+    answers.get(f"{BLOCKSTREAM}/tx/aa", {"txid": "aa"})
+    answers.get(f"{MEMPOOL}/tx/bb", status=400)
+    assert bitcoin.get("tx/aa") == {"txid": "aa"}
+    assert bitcoin.get("tx/bb") is None
+    assert (bitcoin.calls, bitcoin.retries, bitcoin.answers_by_api) == (3, 1, {BLOCKSTREAM: 1, MEMPOOL: 1})
+
+
+def test_address_history_follows_the_last_txid_of_full_pages(answers: fakes.Answers, bitcoin: BitcoinApis) -> None:
+    first = [{"txid": f"t{i:02d}", "status": {"block_time": SINCE + 10_000 - i}} for i in range(25)]
+    second = [{"txid": f"u{i}", "status": {"block_time": SINCE + 100 - i}} for i in range(3)]
+    answers.get(f"{MEMPOOL}/address/bc1qa/txs/chain", first)
+    answers.get(f"{MEMPOOL}/address/bc1qa/txs/chain/t24", second)
+    transactions, complete = bitcoin.address_history("bc1qa", SINCE, 40)
+    assert ([transaction["txid"] for transaction in transactions]
+            == [transaction["txid"] for transaction in first + second] and complete is True)
+    transactions, complete = bitcoin.address_history("bc1qa", SINCE, 1)
+    assert len(transactions) == 25 and complete is False
+
+
+def test_address_history_stops_at_a_full_page_older_than_since(answers: fakes.Answers, bitcoin: BitcoinApis) -> None:
+    older_page = [{"txid": f"t{i:02d}", "status": {"block_time": SINCE + 12 - i}} for i in range(25)]
+    answers.get(f"{MEMPOOL}/address/bc1qb/txs/chain", older_page)
+    assert bitcoin.address_history("bc1qb", SINCE, 40) == (older_page, True)
+
+
+# ---------- memos and transaction shapes ----------
+
+def test_memo_of_reads_the_first_printable_op_return() -> None:
+    binary = output(None, 0, "op_return", "OP_RETURN OP_PUSHBYTES_2 ff00")
+    transaction = {"vout": [output("bc1qa", 5), binary, memo_output("=:ETH.ETH:0xabc:0/1/0"), memo_output("OUT:00")]}
+    assert records.memo_of(transaction) == "=:ETH.ETH:0xabc:0/1/0"
+    assert records.memo_of({"vout": [binary, memo_output("line\nbreak")]}) == ""
+
+
+def test_coinjoin_and_change_rules() -> None:
+    inputs = [("p", i, f"bc1qin{i}", 1_000_000) for i in range(5)]
+    mixed = transaction("cj", inputs, [output(f"bc1qo{i}", 500_000) for i in range(5)] + [memo_output("x")], 1)
+    assert rules.is_coinjoin(mixed) is True
+    assert rules.is_coinjoin(transaction("no", inputs[:4], mixed["vout"], 1)) is False
+    payment = transaction("pay", [("p", 0, "bc1qin", 3_100_000)], [output("bc1qdest", 2_000_000), output("bc1qrest",
+                                                                                                         1_090_000)], 1)
+    assert [rules.change_flag(payment, i, {"bc1qin"}) for i in range(2)] == ["", "round_other"]
+    back = transaction("back", [("p", 0, "bc1qin", 3_000_000)], [output("bc1qdest", 1), output("bc1qin", 2)], 1)
+    assert rules.change_flag(back, 1, {"bc1qin"}) == "same_address"
+
+
+def test_bitcoin_exit_types_and_when_the_count_of_transactions_is_read() -> None:
+    """The roles of the seed files decide first, then a THORChain deposit memo (bridge, but not for the change back to
+    an input address), then more than BUSY_TRANSACTIONS transactions (busy). The count is asked only for the last."""
+    asked = []
+
+    def count(address: str) -> int:
+        asked.append(address)
+        return {"bc1qbusy": config.BUSY_TRANSACTIONS + 1, "bc1qplain": config.BUSY_TRANSACTIONS}[address]
+
+    roles = {"bc1qseed": "seed", "bc1qvictim": "victim", "bc1qexcluded": "excluded",
+             "bc1qcontract": "attacker_contract"}
+    payment = transaction("pay", [("p", 0, "bc1qin", 3_000_000)], [output("bc1qbusy", 1), output("bc1qplain", 2)], 1)
+    deposit = transaction("dep", [("p", 0, "bc1qin", 3_000_000)],
+                          [output("bc1qvault", 1), output("bc1qin", 2), memo_output("=:ETH.ETH:0xabc")], 1)
+    exit_types = {address: rules.bitcoin_exit_type(address, payment, roles, count) for address in roles}
+    assert exit_types == {"bc1qseed": "", "bc1qvictim": "victim", "bc1qexcluded": "excluded",
+                          "bc1qcontract": "attacker_contract"} and asked == []
+    assert rules.bitcoin_exit_type("bc1qvault", deposit, roles, count) == "bridge" and asked == []
+    assert rules.bitcoin_exit_type("bc1qseed", deposit, roles, count) == ""
+    assert [rules.bitcoin_exit_type(address, payment, roles, count) for address in ("bc1qbusy", "bc1qplain")] \
+        == ["busy", ""] and asked == ["bc1qbusy", "bc1qplain"]
+    assert rules.bitcoin_exit_type("bc1qin", deposit, {}, lambda address: 0) == ""
+
+
+# ---------- the Bitcoin tracer's cached downloads ----------
+
+@pytest.fixture
+def tracer(small_data: Path, bitcoin: BitcoinApis) -> BitcoinTracer:
+    from collect.trace import bitcoin as btc
+    start, end = window("binance", 14)
+    snapshot = small_data / "binance" / "bitcoin_until_2026-11-12T20_test"
+    seeds = read_seeds(small_data / "binance" / "seeds.csv", "bitcoin")
+    return btc.BitcoinTracer(start, end, snapshot, bitcoin, btc.BitcoinCaches.in_snapshot(snapshot), seeds)
+
+
+def test_fetch_tx_stores_confirmed_transactions_only(answers: fakes.Answers, tracer: BitcoinTracer) -> None:
+    confirmed = transaction("c1", [("p", 0, "bc1qa", 10)], [output("bc1qb", 9)], SINCE + 60)
+    pending = transaction("p1", [("p", 1, "bc1qa", 10)], [output("bc1qb", 9)], None)
+    answers.get(f"{MEMPOOL}/tx/c1", confirmed)
+    answers.get(f"{MEMPOOL}/tx/p1", pending)
+    answers.get(f"{MEMPOOL}/tx/gone", status=404)
+    assert tracer.fetch_tx("c1") == confirmed and read_gz(tracer.snapshot / "cache" / "tx" / "c1.json.gz") == confirmed
+    assert tracer.fetch_tx("p1") == pending and not (tracer.snapshot / "cache" / "tx" / "p1.json.gz").exists()
+    with pytest.raises(RuntimeError, match="transaction not found: gone"):
+        tracer.fetch_tx("gone")
+    assert tracer.fetch_tx("c1") == confirmed and answers.count(MEMPOOL) == 3
+    assert set(tracer.transactions) == {"c1", "p1"}
+
+
+def test_fetch_tx_takes_payouts_cached_by_the_linker(small_data: Path, bitcoin: BitcoinApis) -> None:
+    from collect.trace import bitcoin as btc
+    start_list = small_data / "binance" / "tron_until_x" / "tron_to_bitcoin_payouts.csv"
+    extra = start_list.parent / "cache" / "thorchain" / "btc_tx"
+    extra.mkdir(parents=True)
+    start_list.write_text("txid,vout,source_label\nk1,0,payout\n")
+    payout = transaction("k1", [("p", 0, "bc1qvault", 10)], [output("bc1qb", 9), memo_output("OUT:AB")], SINCE + 60)
+    (extra / "k1.json.gz").write_bytes(gzip.compress(json.dumps(payout).encode()))
+    start, end = window("binance", 14)
+    snapshot = small_data / "binance" / "bitcoin_until_x"
+    tracer = btc.BitcoinTracer(start, end, snapshot, bitcoin, btc.BitcoinCaches.in_snapshot(snapshot, start_list),
+                               Seeds({}, {}), start_list, read_csv(start_list))
+    assert tracer.fetch_tx("k1") == payout
+    assert read_gz(tracer.snapshot / "cache" / "tx" / "k1.json.gz") == payout
+
+
+def test_outspends_are_asked_again_until_final(answers: fakes.Answers, tracer: BitcoinTracer) -> None:
+    open_spends = [{"spent": True, "txid": "s1", "vin": 0, "status": {"confirmed": True, "block_time": SINCE + 99}},
+                   {"spent": False}]
+    answers.get(f"{MEMPOOL}/tx/o1/outspends", open_spends)
+    path = tracer.snapshot / "cache" / "outspends" / "o1.json.gz"
+    path.write_bytes(gzip.compress(json.dumps({"fetched_at": "2026-11-01T00:00:00.000000Z",
+                                               "spends": [{"spent": False}, {"spent": False}]}).encode()))
+    assert tracer.outspends("o1") == open_spends
+    stored = read_gz(path)
+    assert stored["spends"] == open_spends and stored["fetched_at"] >= tracer.end
+
+    final = [{"spent": True, "status": {"confirmed": True}}]
+    for txid, answer in (("o2", {"fetched_at": "2026-11-01T00:00:00.000000Z", "spends": final}),
+                         ("o3", {"fetched_at": tracer.end, "spends": [{"spent": False}]})):
+        (tracer.snapshot / "cache" / "outspends" / f"{txid}.json.gz").write_bytes(
+            gzip.compress(json.dumps(answer).encode()))
+        assert tracer.outspends(txid) == answer["spends"]
+    assert answers.count(MEMPOOL) == 1
+
+
+def test_address_info_and_history_of_a_seed(answers: fakes.Answers, tracer: BitcoinTracer) -> None:
+    answers.get(f"{MEMPOOL}/address/bc1qa", {"chain_stats": {"tx_count": 6001}})
+    info = tracer.address_info("bc1qa")
+    assert info["n_tx"] == 6001 and json.loads(
+        (tracer.snapshot / "cache" / "address_info.json").read_text()) == {"bc1qa": info}
+
+    inside = {"txid": "h1", "status": {"block_time": tracer.start_s + 5}}
+    after = {"txid": "h2", "status": {"block_time": tracer.end_s}}
+    answers.get(f"{MEMPOOL}/address/bc1qa/txs/chain", [after, inside])
+    assert tracer.history("bc1qa") == [inside]
+    stored = read_gz(tracer.snapshot / "cache" / "history" / "bc1qa.json.gz")
+    assert stored["complete"] is True and stored["txs"] == [inside] and list(stored) == ["fetched_at", "complete", "txs"]
+    assert tracer.incomplete_seeds == set()
+
+
+# ---------- the Bitcoin walk ----------
+
+def spent(txid: str, block_time: int) -> dict:
+    return {"spent": True, "txid": txid, "vin": 0, "status": {"confirmed": True, "block_time": block_time}}
+
+
+def test_next_spenders_follow_the_outputs_worth_following(answers: fakes.Answers, tracer: BitcoinTracer) -> None:
+    """An output of at least min_expand stolen value to an address that is no exit is followed through the
+    transaction that spends it inside the window, the most stolen value first (outputs spent by the same transaction
+    add up). Not followed: small outputs, a busy address, a spender already read, a spend after the window."""
+    big = int(tracer.min_expand) + 1
+    t0 = transaction("t0", [("p", 0, "bc1qthief", 20 * big)],
+                     [output("bc1qa", 3 * big), output("bc1qb", 2 * big), output("bc1qsmall", big // 2),
+                      output("bc1qbusy", 2 * big), output("bc1qc", 2 * big), output("bc1qe", 4 * big),
+                      output("bc1qf", 2 * big)], SINCE + 10)
+    r1 = transaction("r1", [("t0", 4, "bc1qc", 2 * big)], [output("bc1qd", 2 * big)], SINCE + 30)
+    tracer.transactions.update({"t0": t0, "r1": r1})
+    tracer.start_outputs.update(("t0", i) for i in range(7))
+    answers.get(f"{MEMPOOL}/tx/t0/outspends", [spent("sa", SINCE + 20), spent("late", tracer.end_s),
+                                               spent("ssmall", SINCE + 20), spent("sbusy", SINCE + 20),
+                                               spent("r1", SINCE + 30), spent("se", SINCE + 20), spent("sa", SINCE + 20)])
+    answers.get(f"{MEMPOOL}/tx/r1/outspends", [{"spent": False}])
+    for address in ("bc1qa", "bc1qb", "bc1qc", "bc1qd", "bc1qe", "bc1qf"):
+        answers.get(f"{MEMPOOL}/address/{address}", {"chain_stats": {"tx_count": 3}})
+    answers.get(f"{MEMPOOL}/address/bc1qbusy", {"chain_stats": {"tx_count": config.BUSY_TRANSACTIONS + 1}})
+
+    assert tracer.next_spenders() == ["sa", "se"]
+
+
+def test_within_cap_keeps_the_first_transactions_up_to_btc_max_txs(tracer: BitcoinTracer) -> None:
+    tracer.followed.update(f"f{i}" for i in range(config.BTC_MAX_TXS - 2))
+    assert tracer.within_cap(["a", "b", "c"]) == ["a", "b"] and tracer.cut == {"c"}
+    assert tracer.within_cap(["d"]) == ["d"] and tracer.cut == {"c"}
+
+
+# ---------- the THORChain linkers' Bitcoin reads ----------
+
+def test_bitcoin_deposit_caches_found_and_unknown_transactions(answers: fakes.Answers, bitcoin: BitcoinApis,
+                                                               tmp_path: Path) -> None:
+    from collect.cache import GzipJsonFiles
+    from collect.thorchain import into_ethereum
+    deposits = GzipJsonFiles(tmp_path / "btc", damaged_is_missing=True)
+    deposit = transaction("d1", [("p", 0, "bc1qa", 10)], [output("bc1qvault", 9)], SINCE)
+    answers.get(f"{MEMPOOL}/tx/d1", deposit)
+    answers.get(f"{MEMPOOL}/tx/d2", status=404)
+    answers.get(f"{MEMPOOL}/tx/d3", transaction("d3", [], [], None))
+    assert into_ethereum.bitcoin_deposit(bitcoin, deposits, "d1") == deposit
+    assert into_ethereum.bitcoin_deposit(bitcoin, deposits, "d2") is None
+    assert into_ethereum.bitcoin_deposit(bitcoin, deposits, "d3")["txid"] == "d3"
+    assert read_gz(tmp_path / "btc" / "d1.json.gz") == {"found": True, "tx": deposit}
+    assert read_gz(tmp_path / "btc" / "d2.json.gz") == {"found": False, "tx": None}
+    assert not (tmp_path / "btc" / "d3.json.gz").exists()
+
+
+def test_payout_history_keeps_short_records_and_the_full_payouts(answers: fakes.Answers, blockscout: Blockscout,
+                                                                 bitcoin: BitcoinApis, tmp_path: Path) -> None:
+    from collect.thorchain.linker import Linker, LinkerCaches
+    linker = Linker("2026-10-29T20:00:00.000000Z", "2026-11-12T20:00:00.000000Z", blockscout, bitcoin,
+                    LinkerCaches.in_snapshot(tmp_path))
+    h = "ab" * 32
+    payout = transaction("x1", [("p", 0, "bc1qvault", 5_000)], [output("bc1qme", 3_000), output("bc1qme", 1_000),
+                                                                 memo_output(f"OUT:{h.upper()}")], SINCE + 50, 920_001)
+    other = transaction("x2", [("p", 1, "bc1qme", 900)], [output("bc1qelse", 800)], SINCE + 40, 920_000)
+    answers.get(f"{MEMPOOL}/address/bc1qme/txs/chain", [payout, other])
+
+    history = linker.payout_history("bc1qme", SINCE)
+
+    assert history["since"] == SINCE and history["complete"] is True
+    assert history["txs"] == [{"txid": "x1", "block_time": SINCE + 50, "block": 920_001, "memo": f"OUT:{h.upper()}",
+                               "outs": [[0, 3_000], [1, 1_000]]},
+                              {"txid": "x2", "block_time": SINCE + 40, "block": 920_000, "memo": "", "outs": []}]
+    stored = tmp_path / "cache" / "thorchain"
+    assert read_gz(stored / "btc" / "bc1qme.json.gz") == history
+    assert read_gz(stored / "btc_tx" / "x1.json.gz") == payout
+    assert not (stored / "btc_tx" / "x2.json.gz").exists()
+    assert linker.payout_history("bc1qme", SINCE + 10) == history and answers.count(MEMPOOL) == 1

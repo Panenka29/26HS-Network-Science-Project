@@ -1,0 +1,21 @@
+final run, case binance: window 2026-10-29T20:00Z to 2026-11-12T20:00Z (--days 14), suffix rehearsal14, steps 2 to 9; python <python>
+step 2 ethereum: python -u step2_trace.py binance --days 14 --hops 20 --tag fbi_theft_rehearsal14
+step 2 ethereum: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft_rehearsal14
+step 3 tron: [waits for TronGrid] python -u step2_trace_tron.py binance --days 14 --hops 7 --cap 2000 --tag hops7_cap2000_rehearsal14
+step 3 tron: python -u step3_build_network.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_rehearsal14
+step 4 bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --tag fbi_rehearsal14
+step 4 bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_fbi_rehearsal14
+step 5 tron->bitcoin: python -u link_tron_to_bitcoin.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_rehearsal14
+step 5 tron->bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --start-from tron_until_2026-11-12T20_hops7_cap2000_rehearsal14/tron_to_bitcoin_payouts.csv --tag tron_swaps_rehearsal14
+step 5 tron->bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_tron_swaps_rehearsal14
+step 6 tron->ethereum: python -u trace_from_addresses.py binance --days 14 --tag tron_swaps_rehearsal14 --memos tron_until_2026-11-12T20_hops7_cap2000_rehearsal14/bridge_memos.csv --not-in until_2026-11-12T20_fbi_theft_rehearsal14 --cache-from until_2026-11-12T20_tron_swaps
+step 6 tron->ethereum: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_tron_swaps_rehearsal14
+step 7 ethereum->bitcoin: python -u link_thorchain.py binance --snapshot until_2026-11-12T20_fbi_theft_rehearsal14
+step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft_rehearsal14
+step 7 ethereum->bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --start-from until_2026-11-12T20_fbi_theft_rehearsal14/thorchain_payouts.csv --tag eth_swaps_rehearsal14
+step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_eth_swaps_rehearsal14
+step 8 checks: [waits for TronGrid] python -u check_tron_contracts.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_rehearsal14
+step 8 checks: python -u find_recoveries.py binance --snapshot until_2026-11-12T20_fbi_theft_rehearsal14
+step 9 joined: python -u step4_join_chains.py --eth until_2026-11-12T20_fbi_theft_rehearsal14 --eth-swaps until_2026-11-12T20_tron_swaps_rehearsal14 --tron tron_until_2026-11-12T20_hops7_cap2000_rehearsal14 --btc bitcoin_until_2026-11-12T20_fbi_rehearsal14 --btc-swaps bitcoin_until_2026-11-12T20_tron_swaps_rehearsal14 --btc-eth-swaps bitcoin_until_2026-11-12T20_eth_swaps_rehearsal14 --into-eth until_2026-11-04T20_fbi/thorchain_into_eth.csv --out joined_until_2026-11-12T20_rehearsal14
+log: <code>/data/binance/final_run_2026-11-12T20_rehearsal14.log
+output: <code>/data/binance/final_run_2026-11-12T20_rehearsal14_output.log

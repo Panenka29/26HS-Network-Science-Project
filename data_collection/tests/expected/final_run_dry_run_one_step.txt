@@ -1,0 +1,4 @@
+final run, case binance: window 2026-10-29T20:00Z to 2026-11-28T20:00Z (config window), suffix -, steps 12 to 12; python <python>
+step 12 paid-out ratio: python -u check_paid_out_ratio.py tron_until_2026-11-28T20_hops7_cap2000
+log: <code>/data/binance/final_run_2026-11-28T20.log
+output: <code>/data/binance/final_run_2026-11-28T20_output.log
