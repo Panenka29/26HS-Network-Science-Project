@@ -240,6 +240,17 @@ Next to them are `seeds/`, `raw_pages/`, `tokens.csv` (the followed tokens and t
   receivers of its Tron deposits, read from that snapshot's `cache/thorchain_into_eth/tron/`. The cache folders are not
   part of the repository, so without them those receivers are not known as vaults (`thorchain_vaults.known` in the Tron
   `run_info.json` counts the known vaults, `tron_inflow_info.json` lists them).
+- **Swaps paid out after the window end.** A swap into Bitcoin whose first payout came at or after the end of the
+  window is not a link of the joined network, from Ethereum and from Tron alike; a deposit is kept or left out as a
+  whole. No Bitcoin trace follows such a payout (the Bitcoin tracer starts only from payouts inside the window). A
+  deposit left out stays in the trace of its chain (Ethereum or Tron) as a payment into THORChain; a swap from Tron left
+  out counts under `without` in `memo_coverage_7_hop_tron`. `joined_info.json` counts the swaps left out under
+  `details.swap_links`, in `paid_out_after_the_window_end` of `ethereum_to_bitcoin_links` (whenever those swaps are
+  joined) and of `tron_to_bitcoin_links` (when there are any); next to it, `status` counts every row of the input
+  file, `btc_of_the_linked` (from Ethereum) and `groups` (from Tron) only the swaps that became links. A linked swap
+  without a full time of its first payout (date, time of day, time zone) stops the build. The swaps into Ethereum are
+  not filtered by the time of their payout; in the 14- and 30-day Binance data none was paid out at or after the
+  window end, and no deposit into Bitcoin has payouts on both sides of the window end.
 - **Mixers and exchanges.** The trace stops at exits. Nothing ties what leaves a mixer (a Tornado Cash pool, a
   CoinJoin) to what went in. Inside an exchange the money of all customers is pooled, so no withdrawal can be tied to
   a deposit.

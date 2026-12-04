@@ -39,11 +39,14 @@ def deposit_record(item: dict[str, Any]) -> dict[str, str]:
 def payouts_in(history: dict, address: str, deposits: set[str], prefix: str = "") -> list[tuple[str, dict]]:
     """The payouts in the Bitcoin history of a payout address (Linker.payout_history): each transaction with an output
     to the address whose memo is OUT:<hash of one of `deposits`>, as (that hash, the transaction with the address). The
-    memo gives the hash in hex; `prefix` ("0x" on Ethereum) comes before it in `deposits`."""
-    found = []
+    memo gives the hash in hex; `prefix` ("0x" on Ethereum) comes before it in `deposits`. A transaction that the
+    history lists more than once is returned once."""
+    found, seen = [], set()
     for transaction in history["txs"]:
         match = OUT_MEMO.match(transaction["memo"])
-        if match and prefix + match.group(1).lower() in deposits and transaction["outs"]:
+        if (match and prefix + match.group(1).lower() in deposits and transaction["outs"]
+                and transaction["txid"] not in seen):
+            seen.add(transaction["txid"])
             found.append((prefix + match.group(1).lower(), {**transaction, "address": address}))
     return found
 

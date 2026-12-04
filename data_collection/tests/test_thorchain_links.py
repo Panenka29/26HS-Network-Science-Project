@@ -5,6 +5,7 @@ linker that answers from tables."""
 from __future__ import annotations
 
 from collections import Counter
+from types import SimpleNamespace
 
 import pandas as pd
 
@@ -135,6 +136,48 @@ def test_a_payout_names_its_deposit_in_its_memo_and_pays_the_address() -> None:
                                          payout("p4", "REFUND:" + "cd" * 32, 1_793_330_300, [[0, 7]])]}
     assert payouts_in(history, BTC_PAYOUT, {deposit}, "0x") == [(deposit, {**history["txs"][0], "address": BTC_PAYOUT})]
     assert payouts_in(history, BTC_PAYOUT, {"cd" * 32}) == [("cd" * 32, {**history["txs"][0], "address": BTC_PAYOUT})]
+
+
+class HistoryLinker:
+    """The payout histories of the linker, answered from a table; no API is asked."""
+
+    def __init__(self, histories: dict[str, dict]) -> None:
+        self.histories, self.bitcoin, self.started = histories, SimpleNamespace(calls=0), 0.0
+
+    def payout_history(self, address: str, since: int) -> dict:
+        return self.histories[address]
+
+
+def test_a_payout_that_the_history_lists_twice_counts_once() -> None:
+    """A payout history whose pages overlap (as stored by older runs) can list one transaction twice. The payout then
+    counts once, with all its outputs: in payouts_in, in the links from Ethereum and in those from Tron. A second
+    payout of the same deposit (another transaction) still counts."""
+    from collect.thorchain import tron_to_bitcoin as tron
+    deposit, swap = "0x" + "cd" * 32, "ab" * 32
+    to_deposit = payout("p1", "OUT:" + "CD" * 32, 1_793_330_000, [[0, 100_000_000], [2, 50_000_000]])
+    again_to_deposit = payout("p3", "OUT:" + "cd" * 32, 1_793_330_200, [[0, 10_000_000]])
+    to_swap = payout("p2", "OUT:" + "AB" * 32, 1_793_330_100, [[1, 20_000_000]])
+    history = {"since": 0, "complete": True,
+               "txs": [to_deposit, to_swap, {**to_deposit}, again_to_deposit, {**to_swap}]}
+    linker = HistoryLinker({BTC_PAYOUT: history})
+    row = swap_row(deposit, SWAP, "2026-10-30T01:00:00.000000Z")
+
+    assert payouts_in(history, BTC_PAYOUT, {deposit}, "0x") == [
+        (deposit, {**to_deposit, "address": BTC_PAYOUT}), (deposit, {**again_to_deposit, "address": BTC_PAYOUT})]
+    paid, incomplete = eth.bitcoin_payouts(linker, {BTC_PAYOUT: [row]})
+    links, out_rows = eth.link([row], eth.Payouts(bitcoin=paid, incomplete=incomplete, refunds={}, ethereum={},
+                                                  refunds_unchecked=set()), {"BTC"})
+    assert {key: links[0][key] for key in ("status", "btc_txids", "n_payouts", "btc")} == {
+        "status": "linked", "btc_txids": "p1|p3", "n_payouts": 2, "btc": 1.6}
+    assert [(out["txid"], out["vout"], out["btc"]) for out in out_rows] == [("p1", 0, 1.0), ("p1", 2, 0.5),
+                                                                            ("p3", 0, 0.1)]
+    tron_row = {"tron_tx": swap, "timestamp": row["timestamp"], "group": "early", "sender": "TS1",
+                **{key: value for key, value in parse_memo(SWAP).items() if key != "memo_type"}}
+    tron_paid, tron_incomplete = tron.bitcoin_payouts(linker, {BTC_PAYOUT: [tron_row]})
+    tron_links, tron_rows = tron.link([tron_row], tron_paid, tron_incomplete, 1_793_400_000)
+    assert {key: tron_links[0][key] for key in ("status", "btc_txids", "n_payouts", "vouts", "btc")} == {
+        "status": "linked", "btc_txids": "p2", "n_payouts": 1, "vouts": "p2:1", "btc": 0.2}
+    assert [(out["txid"], out["vout"], out["btc"]) for out in tron_rows] == [("p2", 1, 0.2)]
 
 
 def test_links_fill_the_status_payouts_and_refunds_of_each_deposit() -> None:

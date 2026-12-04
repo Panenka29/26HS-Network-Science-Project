@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 
 from collect import config, rules
-from collect.api.bitcoin import BitcoinApis
+from collect.api.bitcoin import ATTEMPTS, LATER_PAGE_ATTEMPTS, BitcoinApis
 from collect.api.blockscout import Blockscout
 from collect.csv_files import read_csv
 from collect.records import bitcoin as records
@@ -78,6 +78,136 @@ def test_address_history_stops_at_a_full_page_older_than_since(answers: fakes.An
     older_page = [{"txid": f"t{i:02d}", "status": {"block_time": SINCE + 12 - i}} for i in range(25)]
     answers.get(f"{MEMPOOL}/address/bc1qb/txs/chain", older_page)
     assert bitcoin.address_history("bc1qb", SINCE, 40) == (older_page, True)
+
+
+def history_tx(txid: str, block_time: int) -> dict:
+    return {"txid": txid, "status": {"block_time": block_time}}
+
+
+def test_address_history_takes_every_page_from_one_api(answers: fakes.Answers, bitcoin: BitcoinApis,
+                                                       waits: list[float]) -> None:
+    """The two APIs list the transactions x, y, z of one block in another order here. When the first API refuses the
+    second page in all its LATER_PAGE_ATTEMPTS rounds (with the waits of RETRIES), the scan starts again on the
+    fallback and takes both pages from it: each transaction comes once (a second page from the fallback after the first
+    API's page would repeat x and leave out z)."""
+    newer = [history_tx(f"t{i:02d}", SINCE + 10_000 - i) for i in range(23)]
+    block, older = SINCE + 5_000, [history_tx("u0", SINCE + 100), history_tx("u1", SINCE + 99)]
+    answers.get(f"{MEMPOOL}/address/bc1qc/txs/chain", newer + [history_tx("x", block), history_tx("y", block)])
+    answers.get(f"{MEMPOOL}/address/bc1qc/txs/chain/y", status=429)
+    answers.get(f"{BLOCKSTREAM}/address/bc1qc/txs/chain", newer + [history_tx("z", block), history_tx("y", block)])
+    answers.get(f"{BLOCKSTREAM}/address/bc1qc/txs/chain/y", [history_tx("x", block)] + older)
+
+    transactions, complete = bitcoin.address_history("bc1qc", SINCE, 40)
+
+    assert [transaction["txid"] for transaction in transactions] == [f"t{i:02d}" for i in range(23)] + [
+        "z", "y", "x", "u0", "u1"] and complete is True
+    assert bitcoin.answers_by_api == {MEMPOOL: 1, BLOCKSTREAM: 2}
+    assert (bitcoin.calls, bitcoin.retries) == (3 + LATER_PAGE_ATTEMPTS, LATER_PAGE_ATTEMPTS)
+    assert waits == [15 * 2 ** attempt for attempt in range(LATER_PAGE_ATTEMPTS)]
+
+
+def test_address_history_asks_a_refused_later_page_again_on_the_same_api(answers: fakes.Answers,
+                                                                         bitcoin: BitcoinApis,
+                                                                         waits: list[float]) -> None:
+    """A later page that the first API refuses once is asked there again after a wait (its retry-after): the scan
+    stays on that API and the fallback is not asked."""
+    first = [history_tx(f"t{i:02d}", SINCE + 10_000 - i) for i in range(25)]
+    answers.get(f"{MEMPOOL}/address/bc1qi/txs/chain", first)
+    answers.in_turn("GET", f"{MEMPOOL}/address/bc1qi/txs/chain/t24",
+                    [(503, None, {"retry-after": "20"}), (200, [history_tx("u0", SINCE + 100)], {})])
+
+    transactions, complete = bitcoin.address_history("bc1qi", SINCE, 40)
+
+    assert len(transactions) == 26 and complete is True and waits == [20]
+    assert bitcoin.answers_by_api == {MEMPOOL: 2} and (bitcoin.calls, bitcoin.retries) == (3, 1)
+
+
+def test_address_history_lists_a_transaction_once_when_pages_overlap(answers: fakes.Answers,
+                                                                     bitcoin: BitcoinApis) -> None:
+    """Page 2 repeats the last transaction of page 1 and one of its own, and is still full: each transaction counts
+    once, the page counts as full, and page 3 starts after its own last transaction."""
+    first = [history_tx(f"t{i:02d}", SINCE + 10_000 - i) for i in range(25)]
+    own = [history_tx(f"u{i:02d}", SINCE + 5_000 - i) for i in range(23)]
+    second = [first[24]] + own + [own[-1]]
+    answers.get(f"{MEMPOOL}/address/bc1qd/txs/chain", first)
+    answers.get(f"{MEMPOOL}/address/bc1qd/txs/chain/t24", second)
+    answers.get(f"{MEMPOOL}/address/bc1qd/txs/chain/u22", [history_tx("v0", SINCE + 100)])
+
+    transactions, complete = bitcoin.address_history("bc1qd", SINCE, 40)
+
+    assert [transaction["txid"] for transaction in transactions] == [
+        transaction["txid"] for transaction in first + own] + ["v0"] and complete is True
+
+
+@pytest.mark.parametrize("status", [400, 404])
+def test_address_history_starts_again_on_the_fallback_when_a_later_page_is_missing(answers: fakes.Answers,
+                                                                                   bitcoin: BitcoinApis,
+                                                                                   status: int) -> None:
+    """The first API misses page 2; the scan starts again on the fallback, whose first page (x and y of one block in
+    the other order) replaces the first API's."""
+    newer = [history_tx(f"t{i:02d}", SINCE + 10_000 - i) for i in range(23)]
+    block = SINCE + 5_000
+    answers.get(f"{MEMPOOL}/address/bc1qe/txs/chain", newer + [history_tx("x", block), history_tx("y", block)])
+    answers.get(f"{MEMPOOL}/address/bc1qe/txs/chain/y", status=status)
+    answers.get(f"{BLOCKSTREAM}/address/bc1qe/txs/chain", newer + [history_tx("y", block), history_tx("x", block)])
+    answers.get(f"{BLOCKSTREAM}/address/bc1qe/txs/chain/x", [history_tx("u0", SINCE + 100)])
+
+    transactions, complete = bitcoin.address_history("bc1qe", SINCE, 40)
+
+    assert [transaction["txid"] for transaction in transactions] == [f"t{i:02d}" for i in range(23)] + [
+        "y", "x", "u0"] and complete is True
+    assert bitcoin.answers_by_api == {MEMPOOL: 2, BLOCKSTREAM: 2} and bitcoin.retries == 0
+
+
+@pytest.mark.parametrize("status", [400, 404])
+def test_address_history_raises_at_once_when_every_api_misses_a_later_page(answers: fakes.Answers,
+                                                                           bitcoin: BitcoinApis,
+                                                                           waits: list[float], status: int) -> None:
+    """Every API answers, but each misses page 2: RuntimeError names the missing page, without a wait; with one API
+    too."""
+    first = [history_tx(f"t{i:02d}", SINCE + 10_000 - i) for i in range(25)]
+    for api in (MEMPOOL, BLOCKSTREAM):
+        answers.get(f"{api}/address/bc1qj/txs/chain", first)
+        answers.get(f"{api}/address/bc1qj/txs/chain/t24", status=status)
+    with pytest.raises(RuntimeError, match="no page"):
+        bitcoin.address_history("bc1qj", SINCE, 40)
+    assert (bitcoin.calls, bitcoin.retries, waits) == (4, 0, [])
+
+    single = BitcoinApis(bitcoin.transport, first=MEMPOOL, fallback="")
+    with pytest.raises(RuntimeError, match="no page"):
+        single.address_history("bc1qj", SINCE, 40)
+    assert (single.calls, waits) == (6, [])
+
+
+def test_address_history_waits_after_a_round_without_an_answer(answers: fakes.Answers, bitcoin: BitcoinApis,
+                                                               waits: list[float]) -> None:
+    """A round asks the first page of both APIs once; after a round without an answer it waits (the longest
+    retry-after, else 15 s doubling up to 600 s) and starts again, and it raises RuntimeError after ATTEMPTS rounds.
+    With one API, a refused page is asked again (RETRIES). The transport's waits of 0 s after a single round are left
+    out of the comparisons."""
+    answers.get(f"{MEMPOOL}/address/bc1qf/txs/chain", status=429)
+    answers.in_turn("GET", f"{BLOCKSTREAM}/address/bc1qf/txs/chain",
+                    [(429, None, {"retry-after": "45"}), (200, [history_tx("u0", SINCE + 100)], {})])
+    assert bitcoin.address_history("bc1qf", SINCE, 40) == ([history_tx("u0", SINCE + 100)], True)
+    assert (bitcoin.calls, bitcoin.retries) == (4, 3) and [wait for wait in waits if wait] == [45]
+
+    waits.clear()
+    answers.get(f"{MEMPOOL}/address/bc1qg/txs/chain", status=429)
+    answers.get(f"{BLOCKSTREAM}/address/bc1qg/txs/chain", status=503)
+    with pytest.raises(RuntimeError, match="no answer"):
+        bitcoin.address_history("bc1qg", SINCE, 40)
+    assert bitcoin.calls == 4 + 2 * ATTEMPTS
+    assert [wait for wait in waits if wait] == [min(15 * 2 ** attempt, 600) for attempt in range(ATTEMPTS)]
+
+    waits.clear()
+    single = BitcoinApis(bitcoin.transport, first=MEMPOOL, fallback="")
+    first = [history_tx(f"t{i:02d}", SINCE + 10_000 - i) for i in range(25)]
+    answers.get(f"{MEMPOOL}/address/bc1qh/txs/chain", first)
+    answers.in_turn("GET", f"{MEMPOOL}/address/bc1qh/txs/chain/t24",
+                    [(429, None, {}), (200, [history_tx("u0", SINCE + 100)], {})])
+    calls = single.calls
+    transactions, complete = single.address_history("bc1qh", SINCE, 40)
+    assert len(transactions) == 26 and complete is True and single.calls - calls == 3 and waits == [15]
 
 
 # ---------- memos and transaction shapes ----------

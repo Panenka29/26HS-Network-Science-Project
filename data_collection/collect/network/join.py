@@ -169,9 +169,47 @@ def bitcoin_links(inputs: JoinInputs) -> tuple[pd.DataFrame, dict]:
     return links, info
 
 
-def swap_links(inputs: JoinInputs) -> tuple[pd.DataFrame, dict]:
-    """One row per swap payout: sender on Tron or Ethereum -> recipient on Ethereum or Bitcoin. weight = USD paid out,
-    first = the deposit, last = the payout. A swap from Ethereum into Bitcoin counts its BTC at config.BTC_PRICE_USD."""
+RULE_FOR_THE_PAYOUT_TIME = "a deposit is a link only when its first payout came before the window end"
+FULL_TIME = r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:?\d{2})"   # date, time of day and time zone
+
+
+def paid_out_before(end: pd.Timestamp, first_payout_at: pd.Series) -> pd.Series:
+    """True for each linked swap into Bitcoin whose first payout came before `end`; a deposit is kept or left out as a
+    whole. A linked swap without a full time of its first payout (date, time of day and time zone, ISO 8601) stops the
+    build, and so does an `end` without a time zone."""
+    if end.tz is None:
+        raise SystemExit(f"the window end {end} has no time zone")
+    full = first_payout_at.fillna("").astype(str).str.fullmatch(FULL_TIME).astype(bool)
+    times = pd.to_datetime(first_payout_at, utc=True, format="ISO8601", errors="coerce")
+    missing = ~full | times.isna()
+    if missing.any():
+        raise SystemExit(f"{int(missing.sum())} linked swaps into Bitcoin have no full time of their first payout "
+                         "(date, time of day and time zone)")
+    return times < end
+
+
+def paid_out_after_the_window(late: pd.DataFrame) -> dict:
+    """The deposits that no link carries because their payout came at or after the window end."""
+    return {"deposits": len(late), "usd_of_the_deposits": round(float(late.usd.astype(float).sum()), 2),
+            "btc_of_the_payouts": round(float(late.btc.astype(float).sum()), 8),
+            "pairs": len(late[["sender", "payout_address"]].drop_duplicates()),
+            "payout_addresses": int(late.payout_address.nunique())}
+
+
+def swap_links(inputs: JoinInputs, end: pd.Timestamp) -> tuple[pd.DataFrame, dict]:
+    """The swap links: one link per pair sender -> recipient (aggregate), the sender on Tron or Ethereum, the recipient
+    on Ethereum or Bitcoin. They are formed from one row per payout into Ethereum and one row per deposit into Bitcoin
+    (all payouts of a deposit in one row). weight = USD paid out, first = the deposit, last = the payout, for a deposit
+    into Bitcoin the first of its payouts. A swap from Ethereum into Bitcoin counts its BTC at config.BTC_PRICE_USD.
+
+    Limit of the data: a swap into Bitcoin is a link only when its first payout came before the window end (`end`),
+    from Ethereum and from Tron alike (paid_out_before); a deposit is kept or left out as a whole. No Bitcoin trace
+    starts from a payout at or after the window end (the Bitcoin tracer starts only from payouts inside the window).
+    For a swap from Ethereum left out, the deposit stays in the Ethereum trace as a payment into THORChain.
+    joined_info.json counts the swaps left out under details.swap_links, in paid_out_after_the_window_end of
+    ethereum_to_bitcoin_links, and of tron_to_bitcoin_links when there are any. There `status` counts every row of the
+    input file; `btc_of_the_linked` (from Ethereum) and `groups` (from Tron) count only the swaps that are links. The
+    swaps into Ethereum are not filtered by the time of their payout."""
     rows, info = [], {}
     into_eth = pd.read_csv(inputs.into_eth, dtype=str, keep_default_na=False)
     into_eth = into_eth[into_eth.deposit_chain == "tron"]
@@ -211,21 +249,30 @@ def swap_links(inputs: JoinInputs) -> tuple[pd.DataFrame, dict]:
                                                                  .astype(float).sum()), 2)}
     to_btc = pd.read_csv(inputs.to_btc, dtype=str, keep_default_na=False)
     linked = to_btc[to_btc.status == "linked"]
+    inside = paid_out_before(end, linked.first_payout_at)
+    late, linked = linked[~inside], linked[inside]
     rows.append(pd.DataFrame({"src": linked.sender, "dst": linked.payout_address, "usd": linked.btc_usd.astype(float),
                               "first": linked.timestamp, "last": linked.first_payout_at, "asset": "BTC",
                               "source": "tron_to_bitcoin_links", "payout": linked.btc_txids}))
     info["tron_to_bitcoin_links"] = {"rows": len(to_btc), "status": to_btc.status.value_counts().to_dict(),
                                      "groups": linked.group.value_counts().to_dict()}
+    if len(late):
+        info["tron_to_bitcoin_links"].update({"rule_for_the_payout_time": RULE_FOR_THE_PAYOUT_TIME,
+                                              "paid_out_after_the_window_end": paid_out_after_the_window(late)})
     if inputs.eth_to_btc:
         eth_to_btc = pd.read_csv(inputs.eth_to_btc, dtype=str, keep_default_na=False)
         linked = eth_to_btc[eth_to_btc.status.isin(["linked", "linked_and_refund"])]
+        inside = paid_out_before(end, linked.first_payout_at)
+        late, linked = linked[~inside], linked[inside]
         btc = linked.btc.astype(float)
         rows.append(pd.DataFrame({"src": linked.sender, "dst": linked.payout_address, "usd": btc * config.BTC_PRICE_USD,
                                   "first": linked.timestamp, "last": linked.first_payout_at, "asset": "BTC",
                                   "source": "ethereum_to_bitcoin_links", "payout": linked.btc_txids}))
         info["ethereum_to_bitcoin_links"] = {"rows": len(eth_to_btc),
                                              "status": eth_to_btc.status.value_counts().to_dict(),
-                                             "btc_of_the_linked": round(float(btc.sum()), 8)}
+                                             "btc_of_the_linked": round(float(btc.sum()), 8),
+                                             "rule_for_the_payout_time": RULE_FOR_THE_PAYOUT_TIME,
+                                             "paid_out_after_the_window_end": paid_out_after_the_window(late)}
     swaps = pd.concat(rows, ignore_index=True)
     info["payouts_in_two_files"] = int(swaps.duplicated(["payout", "dst"]).sum())
     swaps = swaps.drop_duplicates(["payout", "dst"])
@@ -235,7 +282,7 @@ def swap_links(inputs: JoinInputs) -> tuple[pd.DataFrame, dict]:
     return links, info
 
 
-def memo_coverage(inputs: JoinInputs, pairs: set[tuple[str, str]]) -> dict:
+def memo_coverage(inputs: JoinInputs, pairs: set[tuple[str, str]], end: pd.Timestamp) -> dict:
     """Swap memos of the 7-hop Tron trace into Ethereum (e) and Bitcoin (b), against the deposits the swap links use.
     The destination is the part of the memo's destination before '/' (lower case on Ethereum)."""
     memos = pd.read_csv(inputs.tron_memos, dtype=str, keep_default_na=False)
@@ -243,6 +290,7 @@ def memo_coverage(inputs: JoinInputs, pairs: set[tuple[str, str]]) -> dict:
     out_links = pd.read_csv(inputs.out_links, dtype=str, keep_default_na=False)
     to_btc = pd.read_csv(inputs.to_btc, dtype=str, keep_default_na=False)
     to_btc = to_btc[to_btc.status == "linked"]
+    to_btc = to_btc[paid_out_before(end, to_btc.first_payout_at)]
     used = (set(into_eth.deposit_hash.str.lower())
             | set(out_links.memo.str.replace("OUT:", "", regex=False).str.lower())
             | set(to_btc.tron_tx.str.lower()))
@@ -338,13 +386,13 @@ RULES = {
 }
 
 
-def joined_links(inputs: JoinInputs, payouts: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+def joined_links(inputs: JoinInputs, payouts: pd.DataFrame, end: pd.Timestamp) -> tuple[pd.DataFrame, dict]:
     """The links of each chain and the swap links between the chains in one table with the columns of
-    joined_edges.csv (chain names the part), and the numbers each part reports."""
+    joined_edges.csv (chain names the part), and the numbers each part reports. `end` is the end of the window."""
     ethereum, ethereum_info = ethereum_links(inputs, payouts)
     tron, tron_info = tron_links(inputs)
     bitcoin, bitcoin_info = bitcoin_links(inputs)
-    swaps, swaps_info = swap_links(inputs)
+    swaps, swaps_info = swap_links(inputs, end)
     links = pd.concat([ethereum.assign(chain="ethereum"), tron.assign(chain="tron"), bitcoin.assign(chain="bitcoin"),
                        swaps.assign(chain="thorchain")], ignore_index=True)[fields.JOINED_EDGES]
     return links, {"ethereum": ethereum_info, "tron": tron_info, "bitcoin": bitcoin_info, "swap_links": swaps_info}
@@ -478,7 +526,7 @@ def build(inputs: JoinInputs) -> tuple[pd.DataFrame, pd.DataFrame]:
                   f"({inputs.start.day} {inputs.start:%b %H:%M} to {end.day} {end:%b %H:%M} UTC)")
     payouts = pd.read_csv(inputs.out_links, dtype=str, keep_default_na=False)[["tx_hash", "src"]]
     trace_nodes = load_nodes(inputs)
-    links, link_details = joined_links(inputs, payouts)
+    links, link_details = joined_links(inputs, payouts, end)
     loops = int((links.src == links.dst).sum())
     links = links[links.src != links.dst].reset_index(drop=True)
     duplicates = int(links.duplicated(["src", "dst"]).sum())
@@ -502,7 +550,7 @@ def build(inputs: JoinInputs) -> tuple[pd.DataFrame, pd.DataFrame]:
         "rules": {**RULES, "self_loops_removed": loops},
         "counts": counts_of(G, nodes, links, duplicates, victims, direct, timed, fbi),
         "details": {**link_details, "nodes": node_details,
-                    "memo_coverage_7_hop_tron": memo_coverage(inputs, set(zip(links.src, links.dst)))},
+                    "memo_coverage_7_hop_tron": memo_coverage(inputs, set(zip(links.src, links.dst)), end)},
     }
     (inputs.out / "joined_info.json").write_text(json.dumps(info, indent=2, default=int) + "\n")
     print_report(inputs, info)

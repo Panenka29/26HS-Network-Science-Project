@@ -55,7 +55,9 @@ BTC_PRICE_USD = 79500.0     # used by watch_holdings.py and step2_trace_bitcoin.
 # Bitcoin tracer (step2_trace_bitcoin.py): follows each stolen output to the transaction that spends it.
 # It reuses MIN_USD_TO_EXPAND, MIN_USD_EDGE, BUSY_TRANSACTIONS and MAX_PAGES from above.
 # Bitcoin APIs: both answer the same Esplora-style requests (mempool.space adds a field "sigops" that no script
-# reads). The scripts ask BITCOIN_API first and BITCOIN_API_FALLBACK when it refuses or does not answer.
+# reads); they can list the transactions of one block in a different order. The scripts ask BITCOIN_API first and
+# BITCOIN_API_FALLBACK when it refuses or does not answer; the pages of one address history all come from the same
+# API, and a scan also moves to the other API when a later page is missing (collect/api/bitcoin.py, address_history).
 MEMPOOL_API = "https://mempool.space/api"
 BLOCKSTREAM_API = "https://blockstream.info/api"   # without a key: at most 700 calls an hour per IP address
 BITCOIN_API = MEMPOOL_API

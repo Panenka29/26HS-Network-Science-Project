@@ -11,7 +11,8 @@ import pytest
 
 import step4_join_chains
 from collect.folders import Folders
-from collect.network.join import (aggregate, counts_of, inputs_of, inputs_record, joined_graph, merge_nodes,
+from collect.network.join import (JoinInputs, aggregate, counts_of, inputs_of, inputs_record, joined_graph,
+                                  memo_coverage, merge_nodes, paid_out_after_the_window, paid_out_before, swap_links,
                                   with_degrees)
 from collect.network.reach import reach, reach_in_time
 
@@ -199,3 +200,107 @@ def test_counts_of_the_joined_network() -> None:
         "fbi_listed": {"ethereum": {"listed": 3, "in_network": 2, "path_by_direction": 1, "path_in_time_order_at_most": 1,
                                     "path_by_direction_on_ethereum_links_alone": 1},
                        "tron": {"listed": 1, "in_network": 1, "path_by_direction": 1, "path_in_time_order_at_most": 0}}}
+
+
+def test_a_swap_into_bitcoin_paid_out_at_or_after_the_window_end_is_no_link() -> None:
+    end = pd.Timestamp("2026-11-28T20:00:00Z")
+    linked = pd.DataFrame({"sender": ["0xa", "0xa", "0xb", "0xa", "0xc"],
+                           "payout_address": ["bc1x", "bc1x", "bc1y", "bc1x", "bc1x"],
+                           "usd": ["100.5", "200", "50", "10", "1"], "btc": ["0.001", "0.002", "0.0005", "0.0001", "0.00001"],
+                           "first_payout_at": ["2026-11-28T19:59:59.000000Z", "2026-11-28T20:00:00.000000Z",
+                                               "2026-11-28T21:38:54.000000Z", "2026-11-28T20:07:05Z",
+                                               "2026-11-29T00:00:00.000000Z"]})
+
+    inside = paid_out_before(end, linked.first_payout_at)
+
+    assert inside.tolist() == [True, False, False, False, False]
+    assert paid_out_after_the_window(linked[~inside]) == {
+        "deposits": 4, "usd_of_the_deposits": 261.0, "btc_of_the_payouts": 0.00261, "pairs": 3, "payout_addresses": 2}
+
+
+@pytest.mark.parametrize("payout_time", ["", "2026-11-28", "2026-11-28T19:30:00", "2026-11-28T25:00:00Z"])
+def test_a_linked_swap_into_bitcoin_without_a_full_payout_time_stops_the_build(payout_time: str) -> None:
+    """No time, a date alone, no time zone, no valid time."""
+    with pytest.raises(SystemExit, match=r"^1 linked swaps into Bitcoin have no full time of their first payout "
+                                         r"\(date, time of day and time zone\)$"):
+        paid_out_before(pd.Timestamp("2026-11-28T20:00:00Z"), pd.Series(["2026-11-28T19:59:59.000000Z", payout_time]))
+
+
+def test_a_window_end_without_a_time_zone_stops_the_build() -> None:
+    with pytest.raises(SystemExit, match=r"^the window end 2026-11-28 20:00:00 has no time zone$"):
+        paid_out_before(pd.Timestamp("2026-11-28T20:00:00"), pd.Series(["2026-11-28T19:59:59.000000Z"]))
+
+
+def write_csv(path: Path, rows: list[dict]) -> Path:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows).to_csv(path, index=False)
+    return path
+
+
+def swap_inputs(tmp_path: Path, eth_payout_time: str = "2026-11-28T19:00:00.000000Z") -> JoinInputs:
+    """Two swaps from Tron into Ethereum (one in thorchain_into_eth.csv, one by its memo in thorchain_out_links.csv),
+    and swaps into Bitcoin from Tron and from Ethereum: one paid out inside the window, one at the window end or later,
+    one never paid out (no payout time)."""
+    case = tmp_path / "binance"
+    write_csv(case / "tron_until_E" / "transfers.csv", [{"tx_hash": "th", "src": "TX", "dst": "TY", "timestamp": "t"}])
+    write_csv(case / "tron_until_E" / "network_nodes.csv", [{"address": "TY", "role": "traced", "exit_type": ""}])
+    into_eth = write_csv(case / "thorchain_into_eth.csv", [
+        {"deposit_chain": "tron", "deposit_senders": "TE", "recipient": "0xr", "usd": "5", "deposit_time": "d",
+         "timestamp": "2026-10-30T01:00:00Z", "eth_tx": "0xp", "deposit_hash": "de"}])
+    out_links = write_csv(case / "until_E_tron_swaps" / "thorchain_out_links.csv", [
+        {"memo": "OUT:DO", "tron_src": "TO", "tron_time": "d", "dst": "0xo", "usd": "7", "timestamp": "t",
+         "symbol": "ETH", "tx_hash": "0xq", "status": "tron_memo"}])
+    bitcoin = {"timestamp": "d", "btc_txids": "", "usd": "", "btc": "", "btc_usd": "", "first_payout_at": ""}
+    to_btc = write_csv(case / "tron_until_E" / "tron_to_bitcoin_links.csv", [
+        {**bitcoin, "tron_tx": "T1", "group": "g", "sender": "TA", "payout_address": "bc1a", "status": "linked",
+         "btc_txids": "b1", "usd": "10", "btc": "0.0001", "btc_usd": "9", "first_payout_at": "2026-11-28T19:59:59.000000Z"},
+        {**bitcoin, "tron_tx": "T2", "group": "g", "sender": "TB", "payout_address": "bc1c", "status": "linked",
+         "btc_txids": "b2", "usd": "20", "btc": "0.0002", "btc_usd": "19", "first_payout_at": "2026-11-28T20:00:00.000000Z"},
+        {**bitcoin, "tron_tx": "T3", "group": "g", "sender": "TC", "payout_address": "bc1e", "status": "no_payout_found"}])
+    eth_to_btc = write_csv(case / "until_E_fbi_theft" / "thorchain_links.csv", [
+        {**bitcoin, "sender": "0xs1", "payout_address": "bc1b", "status": "linked", "btc_txids": "b3", "usd": "50",
+         "btc": "0.5", "first_payout_at": eth_payout_time},
+        {**bitcoin, "sender": "0xs2", "payout_address": "bc1d", "status": "linked_and_refund", "btc_txids": "b4",
+         "usd": "100", "btc": "0.25", "first_payout_at": "2026-11-28T20:07:05Z"},
+        {**bitcoin, "sender": "0xs3", "payout_address": "bc1f", "status": "refunded"}])
+    memos = write_csv(case / "tron_until_E" / "bridge_memos.csv", [
+        {"asset": "b", "tx_hash": "T1", "destination": "bc1a", "src": "TA", "usd": "10"},
+        {"asset": "b", "tx_hash": "T2", "destination": "bc1c", "src": "TB", "usd": "20"},
+        {"asset": "e", "tx_hash": "DE", "destination": "0xR/1", "src": "TE", "usd": "5"}])
+    return JoinInputs(folder=case, traces={"tron": ("tron", "tron_until_E")}, out=case / "joined_until_E",
+                      into_eth=into_eth, out_links=out_links, to_btc=to_btc, tron_memos=memos, eth_to_btc=eth_to_btc,
+                      fbi_list=tmp_path / "fbi.csv", start=START, root=tmp_path)
+
+
+def test_swap_links_and_memo_coverage_leave_out_the_swaps_into_bitcoin_paid_out_at_or_after_the_window_end(
+        tmp_path: Path) -> None:
+    end = pd.Timestamp("2026-11-28T20:00:00Z")
+    inputs = swap_inputs(tmp_path)
+
+    links, info = swap_links(inputs, end)
+
+    assert sorted(zip(links.src, links.dst, links.source)) == [
+        ("0xs1", "bc1b", "ethereum_to_bitcoin_links"), ("TA", "bc1a", "tron_to_bitcoin_links"),
+        ("TE", "0xr", "thorchain_into_eth"), ("TO", "0xo", "thorchain_out_links")]
+    assert info["tron_to_bitcoin_links"] == {
+        "rows": 3, "status": {"linked": 2, "no_payout_found": 1}, "groups": {"g": 1},
+        "rule_for_the_payout_time": "a deposit is a link only when its first payout came before the window end",
+        "paid_out_after_the_window_end": {"deposits": 1, "usd_of_the_deposits": 20.0, "btc_of_the_payouts": 0.0002,
+                                          "pairs": 1, "payout_addresses": 1}}
+    assert info["ethereum_to_bitcoin_links"] == {
+        "rows": 3, "status": {"linked": 1, "linked_and_refund": 1, "refunded": 1}, "btc_of_the_linked": 0.5,
+        "rule_for_the_payout_time": "a deposit is a link only when its first payout came before the window end",
+        "paid_out_after_the_window_end": {"deposits": 1, "usd_of_the_deposits": 100.0, "btc_of_the_payouts": 0.25,
+                                          "pairs": 1, "payout_addresses": 1}}
+    assert memo_coverage(inputs, set(zip(links.src, links.dst)), end)["into_bitcoin"] == {
+        "memos": 2, "with_a_swap_link": 1, "without": 1, "usd_without": 20.0, "pairs_named_by_those_without": 1,
+        "of_them_already_a_link": 0}
+
+    on_time = swap_links(swap_inputs(tmp_path / "later"), pd.Timestamp("2026-11-29T00:00:00Z"))[1]
+    assert list(on_time["tron_to_bitcoin_links"]) == ["rows", "status", "groups"]
+
+
+def test_a_linked_swap_from_ethereum_into_bitcoin_without_a_payout_time_stops_swap_links(tmp_path: Path) -> None:
+    with pytest.raises(SystemExit, match=r"^1 linked swaps into Bitcoin have no full time of their first payout "
+                                         r"\(date, time of day and time zone\)$"):
+        swap_links(swap_inputs(tmp_path, eth_payout_time=""), pd.Timestamp("2026-11-28T20:00:00Z"))
