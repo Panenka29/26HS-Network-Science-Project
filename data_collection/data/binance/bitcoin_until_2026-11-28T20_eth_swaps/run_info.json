@@ -1,0 +1,60 @@
+{
+  "case": "binance",
+  "chain": "bitcoin",
+  "start": "2026-10-29T20:00:00.000000Z",
+  "end": "2026-11-28T20:00:00.000000Z",
+  "preview": false,
+  "tag": "eth_swaps",
+  "seed_files": [
+    "seeds/binance_public_reports.csv",
+    "seeds/binance_fbi_2026-10-31.csv"
+  ],
+  "bitcoin_seeds_by_role": {
+    "seed": 25,
+    "victim": 1
+  },
+  "start_from": "until_2026-11-28T20_fbi_theft/thorchain_payouts.csv",
+  "start_outputs": 7046,
+  "finished_at": "2026-12-04T14:59:45.000000Z",
+  "seconds": 54,
+  "api_calls": 98,
+  "api_retries": 0,
+  "api_answers_by_api": {
+    "https://blockstream.info/api": 98
+  },
+  "transactions": 14040,
+  "followed_transactions": 6964,
+  "transfers": 20572,
+  "addresses": 8390,
+  "addresses_by_role": {
+    "traced": 7725,
+    "exit": 640,
+    "seed": 25
+  },
+  "stolen_btc_by_output_state": {
+    "exit": 55.7249,
+    "followed": 15174.9854,
+    "held": 273.6592,
+    "small": 94.2979
+  },
+  "btc_into_exits_by_type": {
+    "bridge": 0.1665,
+    "busy": 9.7856,
+    "coinjoin": 4772.5884
+  },
+  "clusters_with_2_or_more": 987,
+  "bridge_memos": 3,
+  "incomplete": false,
+  "settings": {
+    "MIN_USD_TO_EXPAND": 10000,
+    "MIN_USD_EDGE": 1,
+    "BUSY_TRANSACTIONS": 5000,
+    "MAX_PAGES": 40,
+    "BTC_PRICE_USD": 79500.0,
+    "BTC_MAX_TXS": 50000,
+    "BTC_COINJOIN_MIN_INPUTS": 5,
+    "BTC_COINJOIN_EQUAL_OUTPUTS": 5,
+    "BITCOIN_API": "https://blockstream.info/api",
+    "BITCOIN_API_FALLBACK": "https://mempool.space/api"
+  }
+}

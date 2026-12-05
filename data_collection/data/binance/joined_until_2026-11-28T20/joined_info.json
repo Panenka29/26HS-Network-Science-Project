@@ -1,0 +1,279 @@
+{
+  "built_by": "data_collection/step4_join_chains.py",
+  "built_at": "2026-12-04T22:54:38Z",
+  "window": {
+    "start": "2026-10-29T20:00:00Z",
+    "end": "2026-11-28T20:00:00Z"
+  },
+  "inputs": {
+    "traces": {
+      "eth_fbi": {
+        "chain": "ethereum",
+        "snapshot": "data_collection/data/binance/until_2026-11-28T20_fbi_theft"
+      },
+      "eth_swaps": {
+        "chain": "ethereum",
+        "snapshot": "data_collection/data/binance/until_2026-11-28T20_tron_swaps"
+      },
+      "tron": {
+        "chain": "tron",
+        "snapshot": "data_collection/data/binance/tron_until_2026-11-28T20_hops7_cap2000"
+      },
+      "btc_fbi": {
+        "chain": "bitcoin",
+        "snapshot": "data_collection/data/binance/bitcoin_until_2026-11-28T20_fbi"
+      },
+      "btc_swaps": {
+        "chain": "bitcoin",
+        "snapshot": "data_collection/data/binance/bitcoin_until_2026-11-28T20_tron_swaps"
+      },
+      "btc_eth_swaps": {
+        "chain": "bitcoin",
+        "snapshot": "data_collection/data/binance/bitcoin_until_2026-11-28T20_eth_swaps"
+      }
+    },
+    "swap_links": {
+      "tron_into_ethereum_first_6_days": "data_collection/data/binance/until_2026-11-04T20_fbi/thorchain_into_eth.csv",
+      "tron_into_ethereum": "data_collection/data/binance/until_2026-11-28T20_tron_swaps/thorchain_out_links.csv",
+      "tron_into_bitcoin": "data_collection/data/binance/tron_until_2026-11-28T20_hops7_cap2000/tron_to_bitcoin_links.csv",
+      "ethereum_into_bitcoin": "data_collection/data/binance/until_2026-11-28T20_fbi_theft/thorchain_links.csv"
+    },
+    "fbi_list": "data_collection/seeds/binance_fbi_2026-10-31.csv",
+    "memos_for_the_coverage_check": "data_collection/data/binance/tron_until_2026-11-28T20_hops7_cap2000/bridge_memos.csv"
+  },
+  "rules": {
+    "link": "one per pair src -> dst; weight = summed USD at the fixed prices of each snapshot; first, last = first and last transfer",
+    "ethereum": "transfers of both Ethereum traces, each counted once, limited to the pairs step 3 kept; THORChain payouts listed in thorchain_out_links.csv dropped (the swap links carry them)",
+    "bitcoin": "links out of the THORChain vaults (payouts of swaps) dropped (the swap links carry them)",
+    "swap_link": "chain = thorchain; sender of the deposit (on Tron or Ethereum) -> recipient of the payout; weight = USD of the payout; first = deposit, last = payout; the source column names the file of the link",
+    "role": "an address in two traces gets the first of victim, seed, excluded, exit, traced, funder, depositor",
+    "hop": "counted per trace (hop_trace names it); an address in two traces takes the hop of the first trace in the order of inputs.traces",
+    "followed": "expanded in any trace (its outgoing transfers were downloaded); on Bitcoin also held_only (every traced output still unspent at the window end)",
+    "from_theft": "a directed path from a drained wallet (role victim)",
+    "from_theft_in_time": "the same, with every link usable only if the money reached its source no later than the link's last transfer (link level, an upper bound)",
+    "self_loops_removed": 0
+  },
+  "counts": {
+    "N": 17959,
+    "L": 29750,
+    "duplicate_pairs_after_merging": 0,
+    "weakly_connected_components": 150,
+    "largest_weakly_connected_component": 17449,
+    "nodes_by_chain": {
+      "bitcoin": 8848,
+      "tron": 7708,
+      "ethereum": 1403
+    },
+    "links_by_chain": {
+      "bitcoin": 14157,
+      "tron": 13796,
+      "ethereum": 1504,
+      "thorchain": 293
+    },
+    "nodes_by_role": {
+      "traced": 15986,
+      "exit": 1037,
+      "seed": 650,
+      "funder": 258,
+      "depositor": 20,
+      "victim": 5,
+      "excluded": 3
+    },
+    "followed": 11139,
+    "followed_wallets_seed_or_traced": 11139,
+    "links_between_followed_wallets": 14540,
+    "links_between_followed_wallets_by_chain": {
+      "bitcoin": 8211,
+      "tron": 5587,
+      "ethereum": 571,
+      "thorchain": 171
+    },
+    "drained_wallets_by_chain": {
+      "ethereum": 3,
+      "tron": 1,
+      "bitcoin": 1
+    },
+    "chains_of_the_weakly_connected_components_that_hold_a_drained_wallet": [
+      [
+        "bitcoin",
+        "ethereum",
+        "tron"
+      ],
+      [
+        "bitcoin"
+      ]
+    ],
+    "nodes_with_a_path_from_a_drained_wallet": {
+      "by_direction": 17409,
+      "in_time_order_at_most": 17360
+    },
+    "fbi_listed": {
+      "bitcoin": {
+        "listed": 19,
+        "in_network": 19,
+        "path_by_direction": 19,
+        "path_in_time_order_at_most": 19
+      },
+      "ethereum": {
+        "listed": 608,
+        "in_network": 608,
+        "path_by_direction": 299,
+        "path_in_time_order_at_most": 275,
+        "path_by_direction_on_ethereum_links_alone": 6
+      },
+      "solana": {
+        "listed": 1,
+        "in_network": 0,
+        "path_by_direction": 0,
+        "path_in_time_order_at_most": 0
+      }
+    }
+  },
+  "details": {
+    "ethereum": {
+      "transfers_read": 14063,
+      "transfers_after_removing_doubles": 13975,
+      "thorchain_payout_transfers_dropped": 799,
+      "thorchain_payout_links_dropped": 76,
+      "pairs_in_both_traces": 88,
+      "pairs_whose_usd_differs_from_their_trace": 0
+    },
+    "tron": {
+      "links": 13796
+    },
+    "bitcoin": {
+      "btc_fbi": {
+        "links": 51,
+        "vault_payout_links_dropped": 0,
+        "vault_links_in": 0
+      },
+      "btc_swaps": {
+        "links": 665,
+        "vault_payout_links_dropped": 101,
+        "vault_links_in": 0
+      },
+      "btc_eth_swaps": {
+        "links": 13853,
+        "vault_payout_links_dropped": 311,
+        "vault_links_in": 1
+      },
+      "pairs_in_both_traces": 0
+    },
+    "swap_links": {
+      "thorchain_into_eth": {
+        "rows": 1355,
+        "from_tron": 1340,
+        "senders_with_separator": 0,
+        "payouts_last": "2026-10-31T12:27:23.000000Z"
+      },
+      "thorchain_out_links": {
+        "rows": 799,
+        "status": {
+          "tron_memo": 735,
+          "deposit_not_in_memos": 64
+        },
+        "linked_by_memo": 735,
+        "linked_by_the_deposit_hash_in_the_tron_transfers": 32,
+        "not_linked": 32,
+        "usd_not_linked": 552119.98
+      },
+      "tron_to_bitcoin_links": {
+        "rows": 151,
+        "status": {
+          "linked": 150,
+          "no_payout_found": 1
+        },
+        "groups": {
+          "early": 142,
+          "late": 8
+        }
+      },
+      "ethereum_to_bitcoin_links": {
+        "rows": 7638,
+        "status": {
+          "linked": 5878,
+          "linked_and_refund": 1198,
+          "refunded": 562
+        },
+        "btc_of_the_linked": 5069.04981639,
+        "rule_for_the_payout_time": "a deposit is a link only when its first payout came before the window end",
+        "paid_out_after_the_window_end": {
+          "deposits": 30,
+          "usd_of_the_deposits": 2534238.3,
+          "btc_of_the_payouts": 29.21749274,
+          "pairs": 8,
+          "payout_addresses": 8
+        }
+      },
+      "payouts_in_two_files": 0,
+      "links_by_source": {
+        "thorchain_into_eth": 120,
+        "thorchain_out_links": 67,
+        "tron_to_bitcoin_links": 51,
+        "ethereum_to_bitcoin_links": 46,
+        "thorchain_out_links|thorchain_out_links_by_hash": 9
+      },
+      "swaps_by_source": {
+        "ethereum_to_bitcoin_links": 7046,
+        "thorchain_into_eth": 1340,
+        "thorchain_out_links": 735,
+        "tron_to_bitcoin_links": 150,
+        "thorchain_out_links_by_hash": 32
+      }
+    },
+    "nodes": {
+      "addresses_in_two_traces": 133,
+      "of_them_with_another_hop_in_each_trace": 133,
+      "their_hops_first_trace|second_trace": {
+        "0|2": 81,
+        "-1|1": 12,
+        "0|3": 7,
+        "5|2": 6,
+        "4|2": 6,
+        "8|2": 3,
+        "6|2": 3,
+        "-1|2": 2,
+        "7|2": 2,
+        "-1|3": 1,
+        "12|1": 1,
+        "12|3": 1,
+        "3|0": 1,
+        "2|1": 1,
+        "3|2": 1,
+        "7|10": 1,
+        "7|5": 1,
+        "6|4": 1,
+        "10|2": 1,
+        "4|10": 1
+      },
+      "role_pairs_of_those_with_two_roles": {
+        "funder|traced": 15
+      },
+      "depositors_not_in_the_tron_trace": 20,
+      "bitcoin_held_only_counted_as_followed": 225
+    },
+    "memo_coverage_7_hop_tron": {
+      "into_ethereum": {
+        "memos": 2106,
+        "with_a_swap_link": 1865,
+        "without": 241,
+        "usd_without": 11093090.56,
+        "pairs_named_by_those_without": 32,
+        "of_them_already_a_link": 29
+      },
+      "into_bitcoin": {
+        "memos": 151,
+        "with_a_swap_link": 150,
+        "without": 1,
+        "usd_without": 81348.48,
+        "pairs_named_by_those_without": 1,
+        "of_them_already_a_link": 1
+      },
+      "bitcoin_into_ethereum_left_out": {
+        "swaps": 13,
+        "bitcoin_senders": 3,
+        "senders_in_a_bitcoin_trace": 0
+      }
+    }
+  }
+}

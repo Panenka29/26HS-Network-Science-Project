@@ -1,0 +1,57 @@
+{
+  "snapshot": "tron_until_2026-11-28T20_hops7_cap2000",
+  "window_start": "2026-10-29T20:00:00.000000Z",
+  "window_end": "2026-11-28T20:00:00.000000Z",
+  "late_after": "2026-11-04T20:00:00Z",
+  "finished_at": "2026-12-01T20:21:58.000000Z",
+  "seconds": 204,
+  "bitcoin_api_calls": 113,
+  "bitcoin_api_retries": 12,
+  "bitcoin_api_answers": {
+    "https://mempool.space/api": 89,
+    "https://blockstream.info/api": 12
+  },
+  "trongrid_calls": 0,
+  "swap_memos": 2275,
+  "swaps_into_bitcoin": 151,
+  "trx": 32804845.597814,
+  "usd": 10497550.62,
+  "by_status": {
+    "linked": 150,
+    "no_payout_found": 1
+  },
+  "by_group": {
+    "early": {
+      "swaps": 143,
+      "trx": 25538193.597814,
+      "usd": 8172221.98,
+      "tron_senders": 40,
+      "payout_addresses": 47,
+      "linked": 142,
+      "payout_transactions": 142,
+      "payout_outputs": 142,
+      "payout_btc": 89.10736316
+    },
+    "late": {
+      "swaps": 8,
+      "trx": 7266652.0,
+      "usd": 2325328.64,
+      "tron_senders": 2,
+      "payout_addresses": 3,
+      "linked": 8,
+      "payout_transactions": 8,
+      "payout_outputs": 8,
+      "payout_btc": 27.45265677
+    }
+  },
+  "payout_outputs_after_window": 0,
+  "payout_histories_incomplete": [],
+  "refunds_checked": false,
+  "settings": {
+    "MAX_PAGES": 40,
+    "BITCOIN_API": "https://mempool.space/api",
+    "BITCOIN_API_FALLBACK": "https://blockstream.info/api",
+    "BTC_PRICE_USD": 79500.0,
+    "TRX_PRICE_USD": 0.32
+  }
+}

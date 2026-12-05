@@ -1,0 +1,58 @@
+{
+  "case": "binance",
+  "chain": "bitcoin",
+  "start": "2026-10-29T20:00:00.000000Z",
+  "end": "2026-11-28T20:00:00.000000Z",
+  "preview": false,
+  "tag": "tron_swaps",
+  "seed_files": [
+    "seeds/binance_public_reports.csv",
+    "seeds/binance_fbi_2026-10-31.csv"
+  ],
+  "bitcoin_seeds_by_role": {
+    "seed": 25,
+    "victim": 1
+  },
+  "start_from": "tron_until_2026-11-28T20_hops7_cap2000/tron_to_bitcoin_payouts.csv",
+  "start_outputs": 150,
+  "finished_at": "2026-12-01T23:42:08.000000Z",
+  "seconds": 12010,
+  "api_calls": 1138,
+  "api_retries": 73,
+  "api_answers_by_api": {
+    "https://mempool.space/api": 992,
+    "https://blockstream.info/api": 73
+  },
+  "transactions": 512,
+  "followed_transactions": 362,
+  "transfers": 745,
+  "addresses": 512,
+  "addresses_by_role": {
+    "traced": 414,
+    "seed": 25,
+    "exit": 73
+  },
+  "stolen_btc_by_output_state": {
+    "followed": 420.5046,
+    "held": 48.8004,
+    "small": 9.1056
+  },
+  "btc_into_exits_by_type": {
+    "coinjoin": 60.9713
+  },
+  "clusters_with_2_or_more": 40,
+  "bridge_memos": 0,
+  "incomplete": false,
+  "settings": {
+    "MIN_USD_TO_EXPAND": 10000,
+    "MIN_USD_EDGE": 1,
+    "BUSY_TRANSACTIONS": 5000,
+    "MAX_PAGES": 40,
+    "BTC_PRICE_USD": 79500.0,
+    "BTC_MAX_TXS": 5000,
+    "BTC_COINJOIN_MIN_INPUTS": 5,
+    "BTC_COINJOIN_EQUAL_OUTPUTS": 5,
+    "BITCOIN_API": "https://mempool.space/api",
+    "BITCOIN_API_FALLBACK": "https://blockstream.info/api"
+  }
+}

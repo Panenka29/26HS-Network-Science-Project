@@ -1,0 +1,57 @@
+{
+  "case": "binance",
+  "chain": "bitcoin",
+  "start": "2026-10-29T20:00:00.000000Z",
+  "end": "2026-11-28T20:00:00.000000Z",
+  "preview": false,
+  "tag": "fbi",
+  "seed_files": [
+    "seeds/binance_public_reports.csv",
+    "seeds/binance_fbi_2026-10-31.csv"
+  ],
+  "bitcoin_seeds_by_role": {
+    "seed": 25,
+    "victim": 1
+  },
+  "start_from": "",
+  "start_outputs": 51,
+  "finished_at": "2026-12-01T20:18:33.000000Z",
+  "seconds": 31,
+  "api_calls": 61,
+  "api_retries": 1,
+  "api_answers_by_api": {
+    "https://mempool.space/api": 59,
+    "https://blockstream.info/api": 1
+  },
+  "transactions": 126,
+  "followed_transactions": 0,
+  "transfers": 62,
+  "addresses": 42,
+  "addresses_by_role": {
+    "funder": 11,
+    "seed": 25,
+    "traced": 5,
+    "victim": 1
+  },
+  "stolen_btc_by_output_state": {
+    "followed": 56656.6997,
+    "held": 18270.1999,
+    "small": 0.0002
+  },
+  "btc_into_exits_by_type": {},
+  "clusters_with_2_or_more": 2,
+  "bridge_memos": 0,
+  "incomplete": false,
+  "settings": {
+    "MIN_USD_TO_EXPAND": 10000,
+    "MIN_USD_EDGE": 1,
+    "BUSY_TRANSACTIONS": 5000,
+    "MAX_PAGES": 40,
+    "BTC_PRICE_USD": 79500.0,
+    "BTC_MAX_TXS": 5000,
+    "BTC_COINJOIN_MIN_INPUTS": 5,
+    "BTC_COINJOIN_EQUAL_OUTPUTS": 5,
+    "BITCOIN_API": "https://mempool.space/api",
+    "BITCOIN_API_FALLBACK": "https://blockstream.info/api"
+  }
+}

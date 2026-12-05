@@ -1,0 +1,513 @@
+address,role,exit_type,label,hop,first_seen,expanded,complete,is_contract,name,tags,seed_source,n_tx,received_btc,held_btc
+bc1q704ak5tqw547nql6m65rjyaqgryq6h54d6ks2s,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,True,False,,,,,0,0
+bc1qd5gsu875lekewcel0p6wvuev25ynn7ee79g3lf,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,True,False,,,,,0,0
+bc1qghejl6tasu04dxg5v9zz44gx4fuy3l7jvdpmrv,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,True,False,,,,,0,0
+bc1qh2aq97wafs7px4jnajnpleu0njaqmque8dku3p,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,True,False,,,,,0,0
+bc1qrqrefwzvtv50r539hn7umufj84gm2xx9vz7ykw,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,True,False,,,,,0,0
+bc1qup236qj2mr87ml9388ydm33tuhtdckk33j68qx,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,True,False,,,,,0,0
+bc1q0dp04uxz7ld03nldxttwks7tsq32n695mskr5y,traced,,,0,2026-11-03T22:36:36.000000Z,False,True,False,,,,,0.25397735,0
+bc1q0mtc2f5agpkvlq6hhahmfr3hlr55kyfjhl2mnm,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode,,0,0
+bc1q0ts8gaf9ht0rr4u02hr56f8thndqsc4kmkmfv3,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode;fbi_alert_2026-10-31,,0,0
+bc1q2wvz0kcsn4hqmajwtey30ud27fl25w8pveznn6,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1q3ed0rksnsze0x5cuqvf0x0wehxgkp74clf6kxm,traced,,,0,2026-10-31T12:58:42.000000Z,True,True,False,,,,3,0.37132223,0
+bc1q3vg4krmf5lsmup2tdntqdwadpy9s0s3ex6dmzs,traced,,,0,2026-11-03T23:17:14.000000Z,True,True,False,,,,10,3.11886939,0
+bc1q3zctfkmq3yuzhg9ps7vte9fkfwzsvy32r68v9x,traced,,,0,2026-11-03T22:27:49.000000Z,True,True,False,,,,15,1.18887418,0
+bc1q42flhayrzy3zh8lkyevw8qcjduurt9a35wlsyx,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1q5prm6nxzkzy893kt0rc3wlcxh7dyvh4w9edgfr,traced,,,0,2026-11-03T23:17:14.000000Z,True,True,False,,,,2,0.14386932,0
+bc1q63qrfrpsg5hh0zzn3kp2xx9vljl7dq7tatsjxp,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1q74mszd7kvr8wpj07x75f62zd9hd6s5kuzw9g4s,traced,,,0,2026-10-30T18:03:53.000000Z,True,True,False,,,,11,8.16191177,0
+bc1q76ge6d3yf53uavd3hgkwzm9xec7ppc82lrmscn,traced,,,0,2026-10-31T10:32:47.000000Z,True,True,False,,,,3,1.00159548,0
+bc1q82cksuj36wfc2khdpmhlk0szxv7u8fe894t4zw,traced,,,0,2026-11-03T20:17:43.000000Z,True,True,False,,,,113,3.32439307,0
+bc1q8429ezw27wne3z0eurr2d4l6t8nfw6c0ydq9ls,traced,,,0,2026-11-03T20:17:43.000000Z,True,True,False,,,,13,1.18718504,0
+bc1q8x70u6flzfpxp36cpc6gsshqhtnalgmkkq778j,traced,,,0,2026-10-31T12:58:42.000000Z,True,True,False,,,,5,2.06821089,0
+bc1q96qkjsye5qruf9yksqdqg09lzdmur7wau2ga6u,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode,,0,0
+bc1q9ex0zzdv7qxae6kj70dyapcewsqm9pjwaszmwn,traced,,,0,2026-10-30T19:37:26.000000Z,True,True,False,,,,13,7.02185942,0
+bc1qa0thyd82hs6k94lu3gmf2ya20v8ks2z3qgf6hh,traced,,,0,2026-11-04T21:14:29.000000Z,True,True,False,,,,3,5.95260202,0
+bc1qa2y6p2skafdrme0m5ra04e3m9pdp5fu76ysmu5,traced,,,0,2026-11-04T12:34:04.000000Z,True,True,False,,,,2,0.8111708,0
+bc1qa5n7qryprtttd65nm4tjyq4gkvnglf79t92dxr,traced,,,0,2026-11-03T21:21:27.000000Z,True,True,False,,,,521,1.72955021,0
+bc1qah90uu0pkh5zqnmrf08eulyw5hcmm5saa8cam4,traced,,,0,2026-10-30T23:51:38.000000Z,True,True,False,,,,7,3.96917798,0
+bc1qalwnl7dtaa73fsq5tyn0ghfy3fgfpqkt69tca8,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qcd73spuf64g7q4rcdz0e58h8egsv67kdj4mhqm,traced,,,0,2026-11-04T18:47:38.000000Z,True,True,False,,,,3,2.61220366,0
+bc1qdfhmlrdvg4tm87zjl0vyf0xflp5ql50q3g88gw,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qdhqr97zuynhaler7eazktj0zzp5xmaxr7n5hh4,traced,,,0,2026-10-30T18:24:06.000000Z,True,True,False,,,,2,0.29923893,0
+bc1qdlvpjhjxwn8u9zyn782t472rz4eumdm9slwzzy,traced,,,0,2026-10-31T08:04:37.000000Z,True,True,False,,,,4,1.96974581,0
+bc1qdqpznnf85lr6jfxdmtfpup6h96rczenw4vyenc,traced,,,0,2026-10-30T18:24:06.000000Z,True,True,False,,,,13,7.82687131,0
+bc1qdrj6cs5gdq7dmuem56ptlqznmcs26rgtcj2qcv,traced,,,0,2026-10-31T12:58:42.000000Z,False,True,False,,,,,0.56388071,0
+bc1qdylx7wn3xcwn965svr6zqlwd3yyldzeuzj36gf,traced,,,0,2026-10-30T22:19:32.000000Z,True,True,False,,,,12,5.48481297,0
+bc1qepc70u3u476vgvg3hfcwjgu4mecxe2uchs4lag,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qezcf3qqgfad366k3kfu95pdn8p9fjnxmdeavy5,traced,,,0,2026-11-16T06:58:42.000000Z,True,True,False,,,,3,0.90443453,0
+bc1qf5cyvv9w50tx9xx9s3xwsne0z87wvjj9l8a35u,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qfes5d8sfrrdgepz4nz4zhu28ekm5zkxktjd5cg,traced,,,0,2026-10-31T10:57:42.000000Z,True,True,False,,,,3,0.98833075,0
+bc1qg3nrzpuvq2pxqx74tcrywr09dc208ze96n3t53,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qhuq4genel5cuj00p7ggn30dwnzzjsw8mz3z2je,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode,,0,0
+bc1qj68j8t233pjf73wearjv5v7la60nrhxhpuj9t6,traced,,,0,2026-11-04T02:07:21.000000Z,True,True,False,,,,4,0.50114264,0
+bc1qjwdw6vrzq4vf6hckutvx4ucj86awwv99mxnz7w,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode;fbi_alert_2026-10-31,,0,0
+bc1qkdfgpe9avpkrlz4h3xdlh80kg0wegs6ks3wxcu,traced,,,0,2026-11-04T02:07:21.000000Z,True,True,False,,,,117,2.55954002,0
+bc1qkdpvuvc8q6t2xrs037kg8ecgtmqg22fd8sq0eu,traced,,,0,2026-10-31T10:32:47.000000Z,True,True,False,,,,3,0.99961101,0
+bc1qktkqpsn8jscdqastdvs6d2sntjrdtlz2u9z75j,traced,,,0,2026-11-04T12:18:04.000000Z,True,True,False,,,,2,0.60882359,0
+bc1qkwdfypl37nnx4z0n3wg3xlw359l9c6ymfgkkcg,traced,,,0,2026-11-07T15:31:34.000000Z,True,True,False,,,,9,7.57621864,0
+bc1qm2j6v3247khlwzxl7p9vqnfkghcllyhv9wjaat,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qm8v88m5fy6kuq9myva2eemwycxqd3e0zcrs2l8,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qmnslcwllmq3ttfrt0eftsmsf7m0sj5d33mkzv6,traced,,,0,2026-10-31T09:38:41.000000Z,True,True,False,,,,2,0.63457529,0
+bc1qn43ejagzgxgle394ynmv5sv3f9ydc48qme7t02,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode,,0,0
+bc1qnlgzpsgfuwu5eerjlvfr0wjykecjh3n8nc6jzw,traced,,,0,2026-11-03T23:17:14.000000Z,True,True,False,,,,2,1.16013551,0
+bc1qnq6jj9jmlf3945m3l8s0kxnqehrsga300k8t3s,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode;fbi_alert_2026-10-31,,0,0
+bc1qnzc3ca5lsql9jfj9jjg3lhw3xr4aq6xy3nxx33,traced,,,0,2026-10-31T00:11:02.000000Z,True,True,False,,,,5,2.72275369,0
+bc1qp967zhkknvyn2ahr5krja04npr9jgmy9f0u30c,traced,,,0,2026-11-04T02:42:44.000000Z,True,True,False,,,,16,1.65450231,0
+bc1qpgsju2n99ta5l5xp0rly3mka57uv66cxt64cuv,traced,,,0,2026-11-04T03:27:04.000000Z,False,True,False,,,,,0.1957902,0
+bc1qpl4la2ceac95xjvj5xy889qjxvy4x92urkeex8,traced,,,0,2026-11-04T12:23:27.000000Z,True,True,False,,,,2,0.64489016,0
+bc1qqlx6urekwau7h97gfm9sfz590dqdyus5m364dx,traced,,,0,2026-11-05T07:19:14.000000Z,True,True,False,,,,6,18.9720036,0
+bc1qqnd3wwqm5ay60puxexvsr5qw67cnj8pnhk2yj7,traced,,,0,2026-11-03T23:17:14.000000Z,True,True,False,,,,2,1.00681933,0
+bc1qrg025e2pgx0rwya2kpgtj30972p64jt0hn6zyt,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qrghgvytt2e8ll6xye2qvuqqjq943at505rqg0e,traced,,,0,2026-11-04T12:23:27.000000Z,True,True,False,,,,2,0.40499229,0
+bc1qrsrh56k4rpal88w0xpjuul0m78ud62akcwue5e,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode,,0,0
+bc1qs05p5g5hph9w0fy4r4xz72c3ul0x23qun5ns87,traced,,,0,2026-11-04T00:44:10.000000Z,True,True,False,,,,3,1.04303189,0
+bc1qs3aej5tmcdz0vctz8y9rjcxtxg8v5385577s56,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode;fbi_alert_2026-10-31,,0,0
+bc1qs6xnmhar38z44g2za93pv8ygdcwurrh8l87w3v,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qt2adlrgjxjx48urs5a9kjupwcl27y8vzgf38j5,traced,,,0,2026-11-03T23:17:14.000000Z,True,True,False,,,,2,1.24843856,0
+bc1qt8mrl9uchasf7pqhwlz6ezm9g44x7xj0vs6zqz,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode,,0,0
+bc1qtey9rtdavyuaytl7wyc6pppdsgrhxp8wdp3c6x,traced,,,0,2026-11-03T22:44:46.000000Z,True,True,False,,,,26,2.75770004,0
+bc1qtgk7s4t5m04h2dxgzedey9gzvp50rwpzj35vqs,traced,,,0,2026-11-03T21:27:33.000000Z,True,True,False,,,,28,0.44667644,0
+bc1qtqzas2s64qlm0446dsqsntr0e2khqe4v06sur4,traced,,,0,2026-11-03T22:20:03.000000Z,False,True,False,,,,,0.12382341,0
+bc1qu0xy0zx9kn8r6ymajen2fgyzr62azlg3ayu7jr,traced,,,0,2026-11-03T22:53:34.000000Z,True,True,False,,,,12,0.93671588,0
+bc1quz5t2ysldqcd6uh7k949t3mu5u0pmxf2eqpt3x,traced,,,0,2026-10-30T18:24:06.000000Z,True,True,False,,,,3,1.0392921,0
+bc1qvtare2u3dy6clzv6jgplyxdyxpjqyvrretg95r,traced,,,0,2026-10-30T22:19:32.000000Z,True,True,False,,,,11,7.91241615,0
+bc1qwh9qvk959njratsssrfa3a4ncv78jdg2phv844,traced,,,0,2026-10-31T10:57:42.000000Z,True,True,False,,,,8,4.00610374,0
+bc1qxg0l4p6xc50zuv9cl5f0l0wmaxjpg8wcy7s9ra,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode;fbi_alert_2026-10-31,,0,0
+bc1qxrxujwxfnvz040jw76d26zhjdg5jura7hs968s,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,hackmd_kethcode;fbi_alert_2026-10-31,,0,0
+bc1qy7m4hjhswv0qarey7nycmufjzedhdh6z595aef,traced,,,0,2026-10-30T17:19:46.000000Z,True,True,False,,,,3,0.42266825,0
+bc1qymu6yudwuqem8pcggvyx5qepemunu4fd2yh5j5,traced,,,0,2026-11-03T23:17:14.000000Z,True,True,False,,,,11,2.20545897,0
+bc1qz8hdwv8gmml0u96dsvnzsagz6krjyzxmgxupdp,seed,,,0,2026-10-29T20:00:00.000000Z,False,True,False,,,fbi_alert_2026-10-31,,0,0
+bc1qzjygtttjxrrajclnmxmgkxmjhuahz8uphsejsz,traced,,,0,2026-10-30T18:24:06.000000Z,True,True,False,,,,3,1.04102729,0
+bc1qzp7uyj2y9g9hjqc7g8wplad3vgksjlaxdt6zfu,traced,,,0,2026-11-03T22:43:52.000000Z,True,True,False,,,,15,1.09522175,0
+bc1pnyefhzp7c9kmpu2pa5an64qdatm58zcwd3aq7gu665k5wgnp8nasjdrc4t,traced,,,1,2026-11-03T12:59:38.000000Z,True,True,False,,,,2,1.01657634,0
+bc1pup8yp30n74ker5u7pfulgahvl7q46sdpdn293lpc54xw96qjzhqq7wge7h,traced,,,1,2026-11-03T12:16:53.000000Z,True,True,False,,,,2,1.0292272,0
+bc1q27zy9mwl94308zr96sp49heka57lc2m5lhc3hq,traced,,,1,2026-11-04T02:21:24.000000Z,True,True,False,,,,3,0.207489,0
+bc1q4e94ha09aux8qwcydwudrgegk63r4zeycw7xkx,traced,,,1,2026-11-05T14:54:39.000000Z,True,True,False,,,,3,5.36455206,0
+bc1q4ld540wajnsgj25tx3gsgggrj75ul4na938nk3,traced,,,1,2026-11-05T14:54:39.000000Z,True,True,False,,,,3,5.00831394,0
+bc1q523lnrhg8q80qx5ncpu37l0zk22kjy6w7lym07,traced,,,1,2026-11-13T08:50:19.000000Z,True,True,False,,,,3,3.11886475,0
+bc1q89ul3duplf2tz3zsfnscpmf0qe46jh4hl4csvr,traced,,,1,2026-11-05T15:13:42.000000Z,True,True,False,,,,48,0.93674744,0
+bc1q8gx7p84zlzcq07uefwnfkc8yfrdnww397yeu7c,traced,,,1,2026-11-04T05:39:51.000000Z,True,True,False,,,,3,0.32110759,0
+bc1q8lfh59ylyhhumtf5nrc55tshvxg42gen5266ak,traced,,,1,2026-11-05T15:13:42.000000Z,True,True,False,,,,3,4.31239574,0
+bc1q9aeqggswz3wtgsc708lpd5wr7u2amyaah7ukup,traced,,,1,2026-11-04T06:49:47.000000Z,True,True,False,,,,3,0.77501338,0
+bc1qa6kflmvd365njnmmytfze4x5mht7zv65073p8p,traced,,,1,2026-11-05T15:13:42.000000Z,True,True,False,,,,3,2.8,0
+bc1qcd46f5jn29d9grcyvpe74vanz952u8zdt7zh97,traced,,,1,2026-11-04T04:11:13.000000Z,True,True,False,,,,3,0.50114046,0
+bc1qercmknx0hhfjn086xqmkzemal0effg542u0auh,traced,,,1,2026-11-04T04:11:13.000000Z,True,True,False,,,,3,1.65449689,0
+bc1qmyywpztld0sdm6djfm4y4p8g5r8upjsktqkq9k,traced,,,1,2026-11-05T14:54:39.000000Z,True,True,False,,,,3,1.8595819,0
+bc1qpfcke8fufxhuxglq8wg6c5wayapwm2x7qckh6a,traced,,,1,2026-11-06T05:34:27.000000Z,False,True,False,,,,,3.017e-05,0
+bc1qpgugetz2pks6rcnappqvm833vue8veslk5evf4,traced,,,1,2026-11-03T22:36:36.000000Z,True,True,False,,,,3,0.64401165,0
+bc1qq4ez63ttj898vmgmfk9vtsfqrkl3ed7xurq3yd,traced,,,1,2026-11-05T14:54:39.000000Z,False,True,False,,,,,0.05149989,0
+bc1qqjvps2qe8tva6zjev0un4qrwhv62pxghgnj9we,traced,,,1,2026-10-30T17:38:40.000000Z,True,True,False,,,,78,52.27892826,0
+bc1qqn38mkmpljk6zv6ucptmds0tyxazu5fmw23qgl,traced,,,1,2026-11-05T15:59:09.000000Z,True,True,False,,,,7,0.30724339,0
+bc1qslsep75r09fku2jevaeec7q2e7q6gvxlsnsaql,traced,,,1,2026-11-03T21:43:35.000000Z,True,True,False,,,,3,1.08202413,0
+bc1qtx2jgq5kl5nhhl4m5cd8mau7zxr43fkrl0p2zp,traced,,,1,2026-11-04T02:07:21.000000Z,True,True,False,,,,3,2.20537236,0
+bc1qugnrjdj585xpdmzgy7nt2hqxnhyufxpdequcr7,traced,,,1,2026-11-04T02:42:44.000000Z,True,True,False,,,,3,0.24985652,0
+bc1quxxxd0390797sf49all5s4ght725flumdr40aq,traced,,,1,2026-11-05T14:54:39.000000Z,True,True,False,,,,3,0.94428117,0
+bc1qvcm6grwn84nm5ap0yd7ck3mjujtqcx8f92pwm3,traced,,,1,2026-11-06T05:34:27.000000Z,True,True,False,,,,3,1.33813566,0
+bc1qvhyvexhdmtsnqzjpzq7l5qxg7yzyq6f9ac2w3a,traced,,,1,2026-11-04T07:53:33.000000Z,True,True,False,,,,3,0.81419003,0
+bc1qvjs09r8a0tx26x75h0u4x54nmqsw8xkpsa50tj,traced,,,1,2026-11-03T23:21:57.000000Z,True,True,False,,,,3,0.44289196,0
+bc1qvsev7hkq7pnfmakq8uv4smhscjrtrc7u957lw6,traced,,,1,2026-11-05T18:43:50.000000Z,True,True,False,,,,3,1.14587846,0
+bc1qw6fd0rt3ejc82ezh0m73lmaj6fhh2qh6ucaymc,traced,,,1,2026-11-06T06:11:34.000000Z,True,True,False,,,,2,0.64083262,0
+bc1qy003w5kx6y66enycnmgyl0r2vpfxx7v8n3wqp4,traced,,,1,2026-11-06T06:35:45.000000Z,True,True,False,,,,3,1.88171784,0
+bc1qy6szswslzcggxa8v65muf9r3wnpcs4rntjxyqk,traced,,,1,2026-11-05T14:54:39.000000Z,True,True,False,,,,3,10.0,0
+coinjoin:19326ec40c0ba7c06ee17f351387d1728e2ff93322cc58e366b84cfb36376ccd,exit,coinjoin,"CoinJoin-like: 291 inputs, 322 outputs",1,2026-11-04T13:23:01.000000Z,False,True,False,,,,,0,0
+coinjoin:2d37297187b7fc844de7830f2bc96ea0fe101b4013ac9167cbede0db8b43b83d,exit,coinjoin,"CoinJoin-like: 299 inputs, 363 outputs",1,2026-11-08T05:11:40.000000Z,False,True,False,,,,,0,0
+coinjoin:3d565f5b661e9e11eed66f2950c358f7ae854865b4b2985606b2cd94a6dae5a1,exit,coinjoin,"CoinJoin-like: 132 inputs, 195 outputs",1,2026-11-07T18:28:25.000000Z,False,True,False,,,,,0,0
+coinjoin:559d02ff3c01b78d8aa4803e256a38af61f4062419b087d10440cec79ee4dc01,exit,coinjoin,"CoinJoin-like: 189 inputs, 201 outputs",1,2026-11-04T00:27:46.000000Z,False,True,False,,,,,0,0
+coinjoin:6467c45e55230e58e8c14207ea3ab4595fd0ec651a3aff19cb93658e1da639d7,exit,coinjoin,"CoinJoin-like: 171 inputs, 216 outputs",1,2026-11-04T13:58:58.000000Z,False,True,False,,,,,0,0
+coinjoin:805e20c9b5f00dc3329f1656a236273b3e62f634c458fac244aa0219d4462aa8,exit,coinjoin,"CoinJoin-like: 333 inputs, 387 outputs",1,2026-11-08T05:11:40.000000Z,False,True,False,,,,,0,0
+coinjoin:83fc692fb7e21562f712872481ccac3ebe21267152ad4c8fc7ea54f8bcd8122a,exit,coinjoin,"CoinJoin-like: 197 inputs, 244 outputs",1,2026-11-17T21:38:45.000000Z,False,True,False,,,,,0,0
+coinjoin:beeff60b3398619d08631a93b656a5194137e0d2106fff9a45ca8b45a62bcc7a,exit,coinjoin,"CoinJoin-like: 130 inputs, 163 outputs",1,2026-11-08T16:04:16.000000Z,False,True,False,,,,,0,0
+bc1p0j6scplt6673sq6ndqsdqs6g28282j0t66gvzx9uzwpd8sgjyddqxpdpvy,traced,,,2,2026-11-03T12:16:53.000000Z,True,True,False,,,,2,2.92394408,0
+bc1p528r2ga0n5ycm0aze89jfwjd9988kynzfad668r324t8eu8d0wwsqus4k7,traced,,,2,2026-11-18T15:08:57.000000Z,True,True,False,,,,3,0.30526069,0
+bc1pnvkp074gy7hv82apg5qv25dhxr4tz0xhzgtz0s6ktsr55lr0v84spmp40x,traced,,,2,2026-11-19T09:39:01.000000Z,True,True,False,,,,6,1.88350758,0
+bc1q0p2c47yl2s760vgs9p03nttgws8muzc26z6ynf,traced,,,2,2026-11-06T07:46:29.000000Z,True,True,False,,,,3,0.33338355,0
+bc1q2hhyfpwhxqnr5x7f2nxmcyvzjwklrwefn0p2yd,traced,,,2,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,3.56862527,0
+bc1q36kzfaam4dtyt45v6a00gs7f0jma8esy8evar2,traced,,,2,2026-11-18T02:46:40.000000Z,True,True,False,,,,5,0.42424875,0
+bc1q4a27xjvmx00tg6cj3caas3pnxq74fy6cmewjfd,traced,,,2,2026-11-19T03:35:33.000000Z,False,True,False,,,,,0.08252702,0
+bc1q4nae45uh69vgy4w7v0rm5tx63uc9kve5vsjsar,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,5,0.69248597,0
+bc1q5fmfw3r7dpu9vxejsrf49z8zlvlync6d36gutu,traced,,,2,2026-11-05T15:27:47.000000Z,False,True,False,,,,,0.00179091,0
+bc1q5vwsdvjc6aue76x7u4hxpegzjt695hz02wryhr,traced,,,2,2026-10-31T06:20:20.000000Z,False,True,False,,,,2,9.92611269,9.92611269
+bc1q62n2nez6xcypcmwtlygu6kp0l0ktn6dguppqgp,traced,,,2,2026-11-20T01:10:04.000000Z,True,True,False,,,,3,3.18956908,0
+bc1q62ttdcvavxmhr343dxjqv7jaauv6wfwv49tamp,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,5,0.13099711,0
+bc1q6xq2ekzfwdkklyw02ds4gzff04j7dwjc3w729u,traced,,,2,2026-10-30T20:28:40.000000Z,False,True,False,,,,2,4.13608547,4.13608547
+bc1q828qwk38zen7ytx4ev4pk69xg7w59m6dw24svz,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,6,0.14362812,0
+bc1q9j296zuazkj9zh3nyq4d432yhqjvykp8g6wxry,traced,,,2,2026-11-06T05:13:19.000000Z,True,True,False,,,,3,0.51371393,0
+bc1qczac6l6rku03c7ha95j5x97np4nt6jja467ewv,traced,,,2,2026-11-18T02:46:40.000000Z,True,True,False,,,,5,0.88546649,0
+bc1qf2nn5kxl7cz4vsyjqlgg4aj3gmmxl67ma5wufj,traced,,,2,2026-11-19T03:35:33.000000Z,False,True,False,,,,,0.00083371,0
+bc1qf4q0nclcy2gldfvz89n65g3j8nllm82fexmdrf,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,3,2.33010941,0
+bc1qflq724hc7sjrzjnqv7e8902z4uvcsjc9uhex55,traced,,,2,2026-10-31T19:54:00.000000Z,False,True,False,,,,2,9.73817583,9.73817583
+bc1qfsd0nctkrerdd6wet3qll9prt0uq4l5cae6jww,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,5,0.50030615,0
+bc1qga2v7x8uh7g0lmgzd3kff4a23q3mukejm8hept,traced,,,2,2026-11-05T15:27:47.000000Z,True,True,False,,,,3,3.0,0
+bc1qgdg082dd5pznl5p63zfc2fdf5ffnjcv698cs39,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,4,0.62538867,0
+bc1qh9svjj208esdcj2ntdyz4wwjhtdkcquylra43r,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,3,3.57636804,0
+bc1qhkkhtqhsp5x7ywtykht3jwkdlqfeljac76s7hk,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,3,0.14086827,0
+bc1qhr9jf50sugs74ykwczud6yr982hupwyjxagu3w,traced,,,2,2026-11-06T05:13:19.000000Z,True,True,False,,,,3,1.61175916,0
+bc1qj5ad0d8mfc8206t5p4crj9ftvuhatnwuzk2zrt,traced,,,2,2026-11-18T02:46:40.000000Z,True,True,False,,,,7,0.19655727,0
+bc1qjeu7px4lr6xa29c7ww5kcdh9e8eadtjsx58zkm,traced,,,2,2026-10-30T20:23:34.000000Z,False,True,False,,,,2,5.0,5.0
+bc1qjthngayx63fg6qal23yw62k5qxx68t9qgzsr28,traced,,,2,2026-11-05T15:27:47.000000Z,True,True,False,,,,3,1.31238023,0
+bc1qk09ys3yzd9g3zl75n7qurwc33szxkf8qmcpr38,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,5,0.39410914,0
+bc1qkslg7ugp33k720qtdhmkp0p87r7ens5lgtr05t,traced,,,2,2026-11-06T05:33:41.000000Z,True,True,False,,,,123,1.14915288,0
+bc1ql9qjjmw7g2srd4syljr6qg83j5j553plss46v4,traced,,,2,2026-10-31T02:18:04.000000Z,False,True,False,,,,2,10.0,10.0
+bc1qm0fll4aujwwd3yv4l7uj28mjvd6sdxnpdwdkjg,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,3,2.50415647,0
+bc1qm2utzldjh506quy6fk2a6gtankqtzcerm6q9r2,traced,,,2,2026-11-18T15:08:57.000000Z,False,True,False,,,,,0.00198166,0
+bc1qmawttyl2eulsguhglygflvx8ccv849xhcaky4e,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,5,0.20286514,0
+bc1qnl00gj5m7lcehulhaupsaxurwfynwsz97yakyj,traced,,,2,2026-11-21T00:10:59.000000Z,True,True,False,,,,8,0.26696481,0
+bc1qnqatyck09l0y2nnzxtavlgj4vk5hpdsx87rp99,traced,,,2,2026-11-19T09:39:01.000000Z,False,True,False,,,,,0.02259738,0
+bc1qny39vtvvfvhy2jav3h3evl3s2t88590k4wdl2q,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,3,1.19450705,0
+bc1qq3vq67nt565u3r7zs0utplyzj9ecefvzwunned,traced,,,2,2026-11-19T03:35:33.000000Z,False,True,False,,,,,0.00462372,0
+bc1qqhuy89cu5attmydfntqku06cvhytz6dm85e3rl,traced,,,2,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,1.09541131,0
+bc1qs4cuz2ka3myexdzs7e5nk9sx4t3lmr6qazm96m,traced,,,2,2026-11-05T15:27:47.000000Z,True,True,False,,,,3,1.36206859,0
+bc1qsygcpnzqyvcnrykgr76m5l8q4ka67awkdu587e,traced,,,2,2026-11-18T02:46:40.000000Z,False,True,False,,,,,0.01864302,0
+bc1qtdppqa5vxkrt3t83ue54gx448v6yk8ad2fq3pt,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,6,1.78818331,0
+bc1qtltg6ls330xukryjwd7e8nj8de45xu3h3s2aww,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,4,0.46988963,0
+bc1qv42q5wsp5nscz5snrztjpckfn29m0gtn0y6lz8,traced,,,2,2026-11-21T00:10:59.000000Z,False,True,False,,,,,0.09430141,0
+bc1qvkmc3cm8djq7f6gjcufapuqr539l8vgssfmt42,traced,,,2,2026-11-21T00:10:59.000000Z,True,True,False,,,,4,1.67490887,0
+bc1qw20kwrpdpgqx7tnpkyd6atlkt7uvfywa3g56r0,traced,,,2,2026-11-19T03:35:33.000000Z,False,True,False,,,,,0.05230439,0
+bc1qx0kmsyz7gxmpvqa32wjkgrd9399m7kvy4r35ce,traced,,,2,2026-11-20T01:10:04.000000Z,True,True,False,,,,3,6.81042901,0
+bc1qxqgcqu4z0c7zeuarsvhdc8yflt623ea7r5dmkq,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,4,1.84460625,0
+bc1qy0cmk9ssue57kkdgwu7dpsvxh7wc32nk73ky6j,traced,,,2,2026-11-20T01:04:33.000000Z,True,True,False,,,,3,2.50415697,0
+bc1qy7asphw3zjxdwkl6zk0f43vq2arrx36jyf3wjq,traced,,,2,2026-11-19T03:35:33.000000Z,False,True,False,,,,,0.01862264,0
+bc1qym6wx86ght5qcvekt3y7xfk6xsyrhy9mckwuer,traced,,,2,2026-11-19T03:35:33.000000Z,True,True,False,,,,5,2.06450312,0
+bc1qzfgdvuhfu28gd0klfftuuuqs2z0j42yarpxee7,traced,,,2,2026-10-31T00:11:02.000000Z,False,True,False,,,,2,10.0,10.0
+coinjoin:3a2dfd5ad0f453d5ecf2e2233e4a632fb1cd8c57588b1da15f904d38ec9b4c0e,exit,coinjoin,"CoinJoin-like: 197 inputs, 235 outputs",2,2026-11-03T14:32:56.000000Z,False,True,False,,,,,0,0
+coinjoin:70f48834fb2723891415c58ada15ddbeb049a4b099d12452a281a9b3b77364b1,exit,coinjoin,"CoinJoin-like: 166 inputs, 212 outputs",2,2026-11-03T13:03:48.000000Z,False,True,False,,,,,0,0
+coinjoin:a71545036e51541f979c12d6a6a58d338b030ab2635e58c89b073f9e9d8b902b,exit,coinjoin,"CoinJoin-like: 329 inputs, 370 outputs",2,2026-11-13T10:30:17.000000Z,False,True,False,,,,,0,0
+bc1p0436c8w8hhh2c9gjd83r4e388taqctqqeez28gnt6atrsq848fps662gwh,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.1788184,0
+bc1p0zjgyfml2t4g52vwlja5wc73gwmdkjehrg0hw8h8qr5e6lr64vdsweqx62,traced,,,3,2026-11-18T03:18:01.000000Z,True,True,False,,,,3,0.12727463,0
+bc1p2tmun3s7eg5hgv7a2vkpxjp8c26x43z8e6a7f98gzl7zpxyz4gxsyaejus,traced,,,3,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.20774579,0
+bc1p4d7kpj57q2j9vzup8rczd76f2yzy256wmzfna8tny4w9u9st8y6q2qj6k7,traced,,,3,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.20645031,0
+bc1p4gxpcuj7ejcr2umj20r6rn8suh2z2mq9gle7hpzj5v4ngvc0vf8s3s6jne,traced,,,3,2026-11-20T03:55:48.000000Z,True,True,False,,,,14,11.8877908,0
+bc1p6c8hfkhp6rph8pw6s0adsr2qfen3c2luuhdmz8gr4a5gcsk66kfs86tdug,traced,,,3,2026-11-21T01:41:32.000000Z,False,True,False,,,,,0.05946055,0
+bc1pd2yqqmmglhmxq6zjvfstnnygln6um4ma8p27wg2xy36pjf34v95qhk3u7m,traced,,,3,2026-11-19T04:14:13.000000Z,False,True,False,,,,,0.12507654,0
+bc1pgzhjmd7fxy948782afe4g0yfvga8rul85acupr4lmmzuu8ec63uq5j7tqf,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.62603924,0
+bc1pjmqu5kqj947c43u7gxzeja889k77pjnvg075ae3ufqaerjt32easnrvj34,traced,,,3,2026-11-19T04:09:53.000000Z,False,True,False,,,,,0.04057303,0
+bc1pkdetr9lkcf8ydns2luau48ea8sugutkg3e5kuctuuh7nvdutljzs2jkyye,traced,,,3,2026-11-18T05:57:10.000000Z,True,True,False,,,,3,0.3541866,0
+bc1pvwephsddna9zwxy4cdg940auhyq8tkl2xw89y9y6sqhu00gfxf6q4vaavx,traced,,,3,2026-11-21T02:35:26.000000Z,True,True,False,,,,3,0.21908226,0
+bc1pyvdv5z92hgp9t4gkjamxnuhf5p9dg54u7qe3nsc3xe8hanpjulaq57ccce,traced,,,3,2026-11-19T04:02:21.000000Z,False,True,False,,,,,0.06118201,0
+bc1q0a5vtax70ef5thrq6wa0njzcjjsugf653nadvk,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.68103808,0
+bc1q2desq2rjx3x58376tpns02mc9anhjpkahgvhc2,traced,,,3,2026-11-22T01:04:28.000000Z,True,True,False,,,,5,0.30897456,0
+bc1q34qxx6ew8dur42nw92stagq2ru9gk30h6p6gey,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1q3v523slgr4kpx7vymq4crgypmj9wn7dcqc8hf8,traced,,,3,2026-11-19T04:14:13.000000Z,True,True,False,,,,3,0.37522923,0
+bc1q4ecx5642dwsuewcqwqycvpprzwpxazajeszspq,traced,,,3,2026-11-22T01:04:28.000000Z,False,True,False,,,,,0.0244088,0
+bc1q4wz795z3e2a069lnu92llmjp3lkphg2gqt7tal,traced,,,3,2026-11-21T00:10:59.000000Z,False,True,False,,,,,0.05404058,0
+bc1q5cj3mr0mrlkdc6e5ut3fnxuaal2fg2gtrlaz4k,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1q5kl826434c69m0d5u8j4tqeh0yqwjhjkjvp9sq,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,7,0.45879155,0
+bc1q5lz50e4g0wukchpjhaqv9nvmm6xk7wfftv7f3k,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,2.72788157,0
+bc1q6a05j5lp74rk24gu3enfag8hj8acazcjwq5le4,traced,,,3,2026-11-19T04:02:21.000000Z,True,True,False,,,,3,0.18354584,0
+bc1q844l64uwe7eg3hdwjup9560qpqm5x50a96k74s,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,1.56368256,0
+bc1q8nt2lkr2ux9hml2teradyq0489mlfh4xd86m8h,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,1.36207616,0
+bc1q8qrj9u0mv8n6k5dpky7g6v8eav8hanft350j32,traced,,,3,2026-11-20T02:31:25.000000Z,False,True,False,,,,,3.827e-05,0
+bc1q8vgm60tj9wwrh3t87xr29tad774kqk8x49m57n,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,1.36207616,0
+bc1q9055wmlu8s9t22wr8dq3mw4tv9y49fcsy3jmqx,traced,,,3,2026-11-19T04:47:51.000000Z,True,True,False,,,,7,0.75422872,0
+bc1q99v4wv7pmd2d3z4ky26sm9f00qqsamfh5trwlu,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1q9jpkg9stjewrveky98casv6ccceqx37hxmg2qk,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,0.46019624,0
+bc1q9y8twkhsjjtstjv74n6wljt0jhftnqzrv8suz3,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1qecvsvp5gpq3vp4ecywsj56k7xqw7azts0zesnf,traced,,,3,2026-11-18T05:57:10.000000Z,True,True,False,,,,3,0.53127922,0
+bc1qf29fdc095zzv2n0hu3yfkrj9rxl4sn79hn4mwq,traced,,,3,2026-11-19T05:35:33.000000Z,True,True,False,,,,77,13.96188324,0
+bc1qf5rvj5yuwh09q0laa0ln05akczc5hj3negkpzq,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,4,0.50194478,0
+bc1qg3tf3ea7xnr9nstq5fvnmztj3la3u52uwe0xu0,traced,,,3,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.48473965,0
+bc1qh6fcwltu0ehc9770yy9m23zra2a9e8vls9c0zh,traced,,,3,2026-11-06T06:16:03.000000Z,False,True,False,,,,,7.461e-05,0
+bc1qjga8c8fu4x9lf4ykd4c7mn600j6levq7xcuhzy,traced,,,3,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.53514453,0
+bc1qju0mykmzamdlzv4lly0fjfm9pw7dt3cvd8c48x,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,4,2.72415232,0
+bc1qk4fqpm9qlex5s3vsgegsdklejxqz4t0nehmx0l,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1qkcvax5rlmcjlrecdrql6h62sw20zxx8qft40q4,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,4,0.28312482,0
+bc1qkhagq5cdnpg70zq5es99uey6e32q6mp9rah232,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,0.46168495,0
+bc1qla0ve6kwnnkjjak87jgl6r3tqecfusxeqjf5n4,traced,,,3,2026-11-18T03:18:01.000000Z,True,True,False,,,,3,0.29697088,0
+bc1qljxelmspclrlsj52me2ene2xjvgu370athsaw3,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1qll8zrdw3yee3gv8l9n2ds2ew2wcx8et86z3wq9,traced,,,3,2026-11-19T04:09:53.000000Z,True,True,False,,,,3,0.16229196,0
+bc1qlv5k2l770s0g8974c9u0d23e3d7lqv6kzwmxl8,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,0.89220324,0
+bc1qm04msmgmcvn70axeywgu6tflk5nekals4z5ph4,traced,,,3,2026-11-21T02:35:26.000000Z,True,True,False,,,,3,0.87632821,0
+bc1qmav8pd8839f3q74df02y9nkkkjhyfzv69yg3ca,traced,,,3,2026-11-20T04:37:45.000000Z,True,True,False,,,,32,13.56896528,0
+bc1qmmv80733tppjkn6kjxtqg4qhp8m3hvpze2h8gm,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,0.1309589,0
+bc1qmuxfxgygefj38578hcra5cxw5ncrhxa6e3aw5y,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1qpqnwqvfjpdg4gf5hrt3lkpfad9lhxqdkt9gr0p,traced,,,3,2026-11-19T06:57:59.000000Z,True,True,False,,,,3,0.83007185,0
+bc1qq603js7gf26mp9cwkq3v3mjwheq0hgtc9wtcqt,traced,,,3,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,1.85805123,0
+bc1qrav9ypa5ekj7fygv34sf4jkymzxfm8w4txdm2a,traced,,,3,2026-11-21T00:10:59.000000Z,False,True,False,,,,,0.02724637,0
+bc1qrqncgx6lku9cspjw24rkev9n7npfj0dpngjjsg,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1qrt23nm56nn8fwjzqqat53h0xr8ephqtrn3zd5h,traced,,,3,2026-11-19T03:35:33.000000Z,True,True,False,,,,3,0.27732217,0
+bc1qt6j0z5nhhzjhj0yue4xlegy7dtmcd0a9ugsq6m,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.68103808,0
+bc1qtqu0hr7xa3anw8efvpx4ypeswrsyshmvzxlwx8,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,3.3975469,0
+bc1qwu9lmlmza6txfgx7w6zk70ymev0yl07qxkgz3h,traced,,,3,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,1.87811581,0
+bc1qx8xcvrdhwdxql5rdtpetju5l75nlzg8zq9my8p,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1qxrdud5420ty6hsfxrmz3am380tjj6rtxph94m5,traced,,,3,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.16749049,0
+bc1qy03qjxmnux3tqygr3fcel95tcm6y45ddwpdyum,traced,,,3,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,2.54120562,0
+bc1qy8pt7y5k9llr9dx58mx3m3vgxaksg4gy5kqy0t,traced,,,3,2026-11-20T03:55:48.000000Z,False,True,False,,,,,0.01013899,0
+coinjoin:3f4f33c3c17f5b92dcff1f0f7eb78c49fe42579f7a116aa27c8c505f46e4b3e9,exit,coinjoin,"CoinJoin-like: 136 inputs, 205 outputs",3,2026-11-18T17:46:55.000000Z,False,True,False,,,,,0,0
+coinjoin:cc15d258a5b566bf7688baae5c2a3b31d305d8afa48ce27b215fa5835711edbe,exit,coinjoin,"CoinJoin-like: 232 inputs, 260 outputs",3,2026-11-03T14:18:58.000000Z,False,True,False,,,,,0,0
+bc1p2ffudrtrs4v5wzeyvw93wyh6nvak3zulc3q098vw5sqvd3h9n0esj55gdk,traced,,,4,2026-11-19T04:09:53.000000Z,False,True,False,,,,,0.05071629,0
+bc1p44ycjve6lsndx8mjlrrsfe48w4vnf4vkcjy4psllyc4akwz29zzqa2d4zq,traced,,,4,2026-11-19T04:14:13.000000Z,False,True,False,,,,,0.12507654,0
+bc1p7dz8sucxfssme9t5xusy7ka5fzztsjqwf77jyl68e3l9teqhvf2qzfe09w,traced,,,4,2026-11-21T01:41:32.000000Z,False,True,False,,,,,0.03928767,0
+bc1p7rewhre8pl0up35w3wem9czyj6r8m5c08cu7u2x74hzfm8wgmxvq9mqww8,traced,,,4,2026-11-18T05:57:10.000000Z,True,True,False,,,,3,0.3541866,0
+bc1p7u6u37887sw5r7dzpf73lgwgu4av7pgg2q3srndcwhc42etw6hhqawvlnv,traced,,,4,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1p7xwtqyf72m4ag6zl5tgurhkyq2r0j40dlkz5jgfjakujcxgnduaqtz4wck,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.13805887,0
+bc1p824pmrk7gjgm7kz0efjjynvte9wulr2mjhr9fvgpnewz6qm2shlqt7m7hj,traced,,,4,2026-11-19T03:56:44.000000Z,False,True,False,,,,,0.03734528,0
+bc1pd463eu6ye4hjn5k74lktamrty667v25j86zlqyczm2k69j0fn88stalyvm,traced,,,4,2026-11-20T04:46:13.000000Z,True,True,False,,,,3,0.34951641,0
+bc1pe03mm0ansztq4tsazecxdjtjhau38pkqesyjvynqun9dn78r66sqyhc3lf,traced,,,4,2026-11-18T03:18:01.000000Z,True,True,False,,,,3,0.12727463,0
+bc1pe3vl4f0uk4jj46yjgwcpsy2x8k66knnv7f7ae4jcs263hmpzq4eqhl6mjn,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.59480395,0
+bc1pe9tnsdc2uz8vjck29ulsgeqkm3c2y0c6m9em7sjp8qrk77jenyysx2f6vz,traced,,,4,2026-11-21T01:58:29.000000Z,True,True,False,,,,3,0.81836447,0
+bc1pjccx7f5fcxfjxj368lmgk4rh8f7uqz2evns2qlzjspx7vv8jcv8sxsx0j5,traced,,,4,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.62603924,0
+bc1pk66rzg0d27ah2wy2pxs8csasyllwu5255nyyenu984m8unz5a73sa7e50k,traced,,,4,2026-11-22T03:26:46.000000Z,False,True,False,,,,,0.09269237,0
+bc1pkah47um66mqll5mfurnulez0vyvp7kxksmjlrr2ju47elvmy8m2sayhgkf,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.17838166,0
+bc1plceswj56yvmgnfreeydw0s0s8uzg293ksusja80sx9efwyfel98s4sud94,traced,,,4,2026-11-21T02:35:26.000000Z,True,True,False,,,,3,0.32862339,0
+bc1pm43daft6un4jlslsk3qw0xug7ym6pwleau3gxlcjqzgqhn79umdscult50,traced,,,4,2026-11-19T04:02:21.000000Z,False,True,False,,,,,0.0244728,0
+bc1psgpt2pr2xc7r4nvqgsq5a9jc7dtprzvgnr3k5s8mkfy32hlwmhrqzygq23,traced,,,4,2026-11-19T06:57:59.000000Z,True,True,False,,,,3,0.36892125,0
+bc1psqef034z6pfx82g0uzzqwpmajlugvpj98pte3hmev3h3us6m23xsj60jpu,traced,,,4,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.20645031,0
+bc1psqr79kvnk85smjmd96hcqqxf0fl4uprt8n6m28j5f3k9mrhwqlhq7u4ecj,traced,,,4,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.20774579,0
+bc1ptx4s42ll5gy93a3pk2ztkvl04pff4chyvswwqga94chz03pmwtjqs23x9m,traced,,,4,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.31273651,0
+bc1puetmywy9vmtfq797lwf52asgvmd0sgj9puh7psmptur5ky0uru2qu92lcs,traced,,,4,2026-11-20T05:23:31.000000Z,True,True,False,,,,3,0.17917606,0
+bc1pv63lguzx88n62zv2dg3dtljxdz95wm5pfq5xsyem940elrzdxewsnc5cmz,traced,,,4,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.89409201,0
+bc1pxwlq77dy834hjvfanrn8akrm96xun7fsx33fugmhavnutt4t862qyl2y5s,traced,,,4,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.76236169,0
+bc1q0xrz60clw95gkjdrmans0l27g4z4hhp50c4js7,traced,,,4,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,1.25094485,0
+bc1q3l5f8h6ywa5f3qedgmrpf90tyz9gnwa87vehde,traced,,,4,2026-11-19T03:56:44.000000Z,False,True,False,,,,,0.11203571,0
+bc1q3yv2x84zmn0n495qh2svg9nj25pxhd28ypq5av,traced,,,4,2026-11-20T04:18:26.000000Z,True,True,False,,,,7,1.04001894,0
+bc1q4tyah6a0k6epyxl7hcpua8jncgd6fy704lepqx,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,20,1.88671823,0
+bc1q5dz2v2qugxfd2s0zhr4xt4a2rmq22ncm5s2fnj,traced,,,4,2026-11-22T03:26:46.000000Z,True,True,False,,,,3,0.21628195,0
+bc1q6s9g466f5xa0dqd2uzsr4vffcrhvz9l3s5ggye,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.25097213,0
+bc1q8sclxhx77c7aymnhkd4a98g3gzu2nw466e3rdr,traced,,,4,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,1.25207465,0
+bc1q93074zamdfuqsteqn54fr3cm8z59v9hzf8m3ll,traced,,,4,2026-11-18T03:18:01.000000Z,True,True,False,,,,3,0.16969593,0
+bc1q960ntrqq0um794qkyt5uzjsv7ymulsvfm0pgr8,traced,,,4,2026-11-18T05:57:10.000000Z,True,True,False,,,,3,0.17709194,0
+bc1qch8389gqzzgs8mrvp7rzlvp3krj783vmgczhve,traced,,,4,2026-11-21T02:35:26.000000Z,True,True,False,,,,3,0.54770398,0
+bc1qdd58p3elqkwzz8qrxex2xf7cq3jegqyvm5hwlk,traced,,,4,2026-11-19T04:09:53.000000Z,False,True,False,,,,,0.02055234,0
+bc1qeawg5wjcw6mhj9gdhev5pamafru4euytp9as3s,traced,,,4,2026-11-19T09:57:32.000000Z,True,True,False,,,,3,0.50341779,0
+bc1qf0pc3mws4elq9pwfz4wqeapvq6ywtm80l7hgs9,traced,,,4,2026-11-19T04:09:53.000000Z,True,True,False,,,,12,0.93712395,0
+bc1qgar4l223k0tssgdhf7v8fa4lcyfgj8u9derzaz,traced,,,4,2026-11-21T01:41:32.000000Z,False,True,False,,,,,0.09167113,0
+bc1qhavgxv5kn53uh9xguu9790lsptw0znazuqwdqw,traced,,,4,2026-11-19T11:25:35.000000Z,True,True,False,,,,3,0.27668932,0
+bc1qkak2kv3x8xmy3jsm8cpungh5hns2n7y8u34qt2,traced,,,4,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,1.77884199,0
+bc1qn27fd8le5ldpq8g4jgw5mgkv5hgnc6rzg9qv9a,traced,,,4,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,2.50345216,0
+bc1qnjmly50ev2fyzv20jh4e4mcjz555p2lamac98z,traced,,,4,2026-11-19T09:57:32.000000Z,True,True,False,,,,3,0.13766825,0
+bc1qp0n29t7xnrrnzy002udqyn8cl8e6rtxecxvhyw,traced,,,4,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,1.65159934,0
+bc1qp6gegunvfv62mjxmf9ydwh8hfzjpdf7qazejtf,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.32213702,0
+bc1qqf2p4yqft5altmsr0y5vj6dtvhxc78g2f23ph2,traced,,,4,2026-11-21T03:20:25.000000Z,True,True,False,,,,3,0.14156226,0
+bc1qqtxxlk7svkqvjsj52gte8xk558au02029uxudw,traced,,,4,2026-11-21T00:10:59.000000Z,True,True,False,,,,5,1.35209485,0
+bc1qqxedch6el5k5muuuj4a038uy84ukeqcs3cga8d,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,2.37921351,0
+bc1qrkj4tfkg89tptn4tdataydr0m66nsz7ehf8m4e,traced,,,4,2026-11-19T04:02:21.000000Z,True,True,False,,,,3,0.15907285,0
+bc1qrqfck244hvn0l3yj06fcjxexn0lhfrx5lll583,traced,,,4,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.35676241,0
+bc1qsht2n40ycavpwr9jrwsy75e5q3g0etv3cy5h3a,traced,,,4,2026-11-19T04:09:53.000000Z,False,True,False,,,,,0.11157552,0
+bc1qv4g3es9gk48ux8dlatgcswsvvvxa55m3fvg8ee,traced,,,4,2026-11-21T01:58:29.000000Z,True,True,False,,,,3,1.90951501,0
+bc1qvp8eje7ndscrwggzuafx0qv5f7zdua8crnwp2j,traced,,,4,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.27699333,0
+bc1qy2jyuwxwvq23zzl40z43av9gv9r5hlz6z4c6uw,traced,,,4,2026-11-19T04:14:13.000000Z,True,True,False,,,,3,0.25015231,0
+coinjoin:258aaf1b1f8dbce6bac259407c30b8c9ec7e7d49b681edefdd499f851b6b6d8c,exit,coinjoin,"CoinJoin-like: 154 inputs, 296 outputs",4,2026-11-21T04:27:11.000000Z,False,True,False,,,,,0,0
+coinjoin:2b86a80f2da455478c81c88709ce3571a4f714ece55cf64c7953d7a36e3b1ca5,exit,coinjoin,"CoinJoin-like: 300 inputs, 451 outputs",4,2026-11-20T04:37:45.000000Z,False,True,False,,,,,0,0
+coinjoin:33e45ec31b7d485757a0133a1b17c12831e5200aed0a607be0ce5a8fb6dffd81,exit,coinjoin,"CoinJoin-like: 346 inputs, 453 outputs",4,2026-11-20T06:02:58.000000Z,False,True,False,,,,,0,0
+coinjoin:3402185d7dd4957f655a13baa67bab51fbe9bf00b89d7ae3ba18ce9486f9322b,exit,coinjoin,"CoinJoin-like: 240 inputs, 333 outputs",4,2026-11-21T11:18:30.000000Z,False,True,False,,,,,0,0
+coinjoin:4f8821961dc1e02751dfdf4a270ca93f00d318b14a6555a5223467c7d465ba13,exit,coinjoin,"CoinJoin-like: 182 inputs, 235 outputs",4,2026-11-21T18:48:36.000000Z,False,True,False,,,,,0,0
+coinjoin:5f20f3f38d93b0ee68c1580fc6533315b7cb4d844a08ee78183048eb3be9e132,exit,coinjoin,"CoinJoin-like: 157 inputs, 237 outputs",4,2026-11-20T03:55:48.000000Z,False,True,False,,,,,0,0
+coinjoin:6676c4d8d580d1d446863beaa9c18acbafcc8353b4704272fd83b2ae3dc4ae58,exit,coinjoin,"CoinJoin-like: 209 inputs, 460 outputs",4,2026-11-19T05:34:04.000000Z,False,True,False,,,,,0,0
+coinjoin:7afd87dc01cd9557649313f939a2b3eb4aaa4660c2010281c21d85fbb2f665af,exit,coinjoin,"CoinJoin-like: 187 inputs, 225 outputs",4,2026-11-21T15:27:42.000000Z,False,True,False,,,,,0,0
+coinjoin:80a65bfd14238beae6a0460a60959575ec285b39075c9a6c0b5a1201d507ab71,exit,coinjoin,"CoinJoin-like: 201 inputs, 355 outputs",4,2026-11-21T03:42:24.000000Z,False,True,False,,,,,0,0
+coinjoin:8d71e01980f207bb60040c7ebfa1bdf4608fb59e8f310e83bf7aec55587268be,exit,coinjoin,"CoinJoin-like: 205 inputs, 323 outputs",4,2026-11-19T05:40:26.000000Z,False,True,False,,,,,0,0
+coinjoin:9d230906913ab9f8a58a1a8b66f52af56938dd5598077443e476f647c21d3d4c,exit,coinjoin,"CoinJoin-like: 184 inputs, 363 outputs",4,2026-11-18T06:46:14.000000Z,False,True,False,,,,,0,0
+coinjoin:9efcc0b06c776f394a11cb1704c70f28ec39fad9cb3b85f810e7197ab02b98cb,exit,coinjoin,"CoinJoin-like: 116 inputs, 180 outputs",4,2026-11-18T04:16:25.000000Z,False,True,False,,,,,0,0
+coinjoin:a0bfa2396fcc8b41baa9aeb026cb91c8c6874a6d278e5e6766b172dac335c926,exit,coinjoin,"CoinJoin-like: 147 inputs, 219 outputs",4,2026-11-21T06:03:03.000000Z,False,True,False,,,,,0,0
+coinjoin:a627192f970cdacdcd0bf6a13ac388a9bd6faf35795b73564951db099c175735,exit,coinjoin,"CoinJoin-like: 177 inputs, 310 outputs",4,2026-11-21T07:01:27.000000Z,False,True,False,,,,,0,0
+coinjoin:b97ec7ca8158769076b4d4576efa6f2d294de4ad599825d261ece7aa58fbe23d,exit,coinjoin,"CoinJoin-like: 118 inputs, 185 outputs",4,2026-11-21T04:34:18.000000Z,False,True,False,,,,,0,0
+coinjoin:bc610c23b3dd9a4a047887396d1167a078077e295a2ecd699b43bd940e150152,exit,coinjoin,"CoinJoin-like: 178 inputs, 297 outputs",4,2026-11-21T05:03:27.000000Z,False,True,False,,,,,0,0
+coinjoin:f1cb557a448b729cd8fe216c2af2d9b944072002eb1c7ab026152c88eaa1623e,exit,coinjoin,"CoinJoin-like: 173 inputs, 268 outputs",4,2026-11-20T08:52:11.000000Z,False,True,False,,,,,0,0
+coinjoin:face28848b368518b61eee6626ac9c738caeba8bf84d9d88c94fa8ad3665be59,exit,coinjoin,"CoinJoin-like: 140 inputs, 290 outputs",4,2026-11-20T03:55:37.000000Z,False,True,False,,,,,0,0
+bc1p23mwem546w9deyuyynthe4g5y2q8lwzptfveersyy4t9wtfh34gqpva9yk,traced,,,5,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.13805887,0
+bc1p24u30j2c8sn8j42mnxmx3pqe06w77kyugj5nxl57ha55703jfz0suzuax4,traced,,,5,2026-11-19T06:57:59.000000Z,True,True,False,,,,3,0.13834547,0
+bc1p2fma5cnyclxd7l8tz35av52mxqqp9x535nqcv0mwwm7lscmfdq6sa6qarv,traced,,,5,2026-11-21T02:19:10.000000Z,False,True,False,,,,,0.10038896,0
+bc1p2lhlsl2zhde7cu652e3m922z6zg2tgnfwyz9akcqrnxs9030fcfsl6aeu6,traced,,,5,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.20774579,0
+bc1p446mxzq4k6rdp3jehp43qc0pdh7hewce2we2smgtuarkmcm9e5hqzjged2,traced,,,5,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.32862339,0
+bc1p4p6dc75uyxmrr8xufqsxp9mx80lllq6jrmzxnxp7xslsa5dd0hmqevznyv,traced,,,5,2026-11-18T05:57:10.000000Z,True,True,False,,,,3,0.17709152,0
+bc1p6hzjxljrx34k0p7h68u0hqn44a60jzxjs3d6luzwyv2d4p7hj6vqd0uqcd,traced,,,5,2026-11-21T03:08:46.000000Z,True,True,False,,,,3,0.6353014,0
+bc1p8zqg0umvetzwumxfuhtrsy5hlkp8mlhy35umrku5ra3asn2msx8swq5l9q,traced,,,5,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.31273651,0
+bc1pawqe7dx70lq5w73rygev5ktuu3xclkjvefzzwc0kpju7enmpcg8qx0t0tk,traced,,,5,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.2504157,0
+bc1pd429nje3ta8z246272p8mf9ahdh0g86gxzz7qvfr2xlsc9dzfxjs0cu2al,traced,,,5,2026-11-18T03:18:01.000000Z,True,True,False,,,,3,0.12727463,0
+bc1pmd3rsk2g43rzhp6f8n6jlu9n6hj267acq46ly3qhxq85mej4q69ssr35vu,traced,,,5,2026-11-21T02:01:47.000000Z,True,True,False,,,,3,0.68197039,0
+bc1pnpn95mshwunpny2depmfgyym922c0p24c264mk625yr67lvq3dmqactnm2,traced,,,5,2026-11-22T03:26:46.000000Z,False,True,False,,,,,0.09269237,0
+bc1pq4ahu4vjzfdem7xdfv80rrv6k29rt8rvlpccu8wpvfk0cdazw6pqz344d9,traced,,,5,2026-11-21T03:08:46.000000Z,True,True,False,,,,3,0.27041897,0
+bc1prajue8657xqxvr2hddnaps944w3x2l952kn2rhc9qrtcsx3e9d4qcpcy2s,traced,,,5,2026-11-21T01:55:01.000000Z,True,True,False,,,,3,0.14865139,0
+bc1prxcuvw35396wjykue7w0mktjgp7hcc3wae2vs92d4nm2zl8d7j3q8ac6hu,traced,,,5,2026-11-19T04:14:13.000000Z,False,True,False,,,,,0.12507654,0
+bc1pth5u3pagvgh0g7r6734rkduzdxrnzzue7cpdje7eeky8a00sge5s4w843f,traced,,,5,2026-11-19T11:25:35.000000Z,True,True,False,,,,3,0.13834547,0
+bc1ptxm00hlqtgp0k27w90cgxqpet3lel7sezd978jd023hjweyug0qsvpzuqw,traced,,,5,2026-11-21T03:42:24.000000Z,False,True,False,,,,,0.02052655,0
+bc1pv7m5824cjx9vdn7esufe4azdyctucxpm2uz42ejlydgs0rq6ar3sm66ann,traced,,,5,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.89409201,0
+bc1pwn34n4cevrrk2e7w0pg6hxx77aa7h8lq35rd5cdqgfhjzse4u7fs45atjx,traced,,,5,2026-11-19T04:02:21.000000Z,False,True,False,,,,,0.0244728,0
+bc1px7pnqwe7l35gfggxd74tg6uranfzyjk38gjlwkmyxxgenklven8qm8d94c,traced,,,5,2026-11-20T05:23:31.000000Z,True,True,False,,,,3,0.17917606,0
+bc1pxskurdkslgfl3rvxeca8wtx39228wdaqk6lyl2cckjtk3knhpt7qju0620,traced,,,5,2026-11-20T04:46:13.000000Z,True,True,False,,,,3,0.34951641,0
+bc1py8u9mctdvwzfcqw76c7jgpugwjr6vc387sjgz2gxlp7q24ez4s6q2ndyh4,traced,,,5,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pz5wtwa6kal7lzrazzlfan92d5ka4rccq2qt3msrs54fhwuzuezesz9gd6q,traced,,,5,2026-11-21T01:48:05.000000Z,True,True,False,,,,3,0.89220592,0
+bc1pz65zwqre57d5yw682a52n6cd83v8avz45kwg36zlcwyu33senylqyfjn38,traced,,,5,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.61935094,0
+bc1q45plsx647zsyh7gdefhrspux3ptxp95qg5nhkg,traced,,,5,2026-11-21T01:55:01.000000Z,True,True,False,,,,3,0.20811057,0
+bc1q4azjywmrr9fws64cau5snf27qqxuyrdpgdc0m2,traced,,,5,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,1.60935741,0
+bc1q4lc48selfgn93mhdhfhqzualddx3edve7ag8zx,traced,,,5,2026-11-19T04:02:21.000000Z,True,True,False,,,,3,0.13459986,0
+bc1q530ypvjyvfcpw9x93aqkpgag8arggd7z26fh0k,traced,,,5,2026-11-19T04:14:13.000000Z,False,True,False,,,,,0.12507539,0
+bc1q6dpwxcuk7ny8qfnxpq5juxtlq5248mgla4ncz3,traced,,,5,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.21907975,0
+bc1q6g04m2pvj03m5sfrumaega5fec8tcxqtelcrzj,traced,,,5,2026-11-19T04:21:15.000000Z,False,True,False,,,,,0.07780903,0
+bc1q7d8j7w0n9a3nr7uts2r988a8sepgptnlsulqsw,traced,,,5,2026-11-19T10:23:32.000000Z,True,True,False,,,,4,0.15050549,0
+bc1q7wrfe3v4ptc8r23nsdntqqlq0p6tc68v4ernyw,traced,,,5,2026-11-21T02:01:47.000000Z,True,True,False,,,,3,1.22754253,0
+bc1q7yufa39agr3aes0f3g40s5gln4kfuzs305rtdk,traced,,,5,2026-11-21T03:08:46.000000Z,True,True,False,,,,3,1.08167484,0
+bc1qa0r2qsn3d6lgc2mseaq3wz8jyml6ku6yjr4jea,traced,,,5,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.93820714,0
+bc1qdfddw45va6d0m4hy2hxf54rh8c58zd64c2k9wx,traced,,,5,2026-11-19T09:57:32.000000Z,True,True,False,,,,3,0.36574911,0
+bc1qntjjxl0a2y9pkvjst4crwmht5aatejexpchywt,traced,,,5,2026-11-19T09:57:32.000000Z,True,True,False,,,,3,0.13766825,0
+bc1qpa962tjf4p2rvjc2z0ths5n0w5j4l3pydzfege,traced,,,5,2026-11-20T06:10:59.000000Z,True,True,False,,,,3,0.38275694,0
+bc1qr0z784cmp9ngg8qnrznwk63yc5dz9u59yvrrzm,traced,,,5,2026-11-21T03:08:46.000000Z,True,True,False,,,,3,1.14353864,0
+bc1qrf9s0eal3jgus3cxdm662n2p894auv6fz3jzef,traced,,,5,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,1.00165704,0
+bc1qsm4wvkq4wcyug3qvxnftz3atp9y80f3mm3samt,traced,,,5,2026-11-22T03:26:46.000000Z,False,True,False,,,,,0.12358935,0
+bc1qte20sk7fh860hlekdkl9x46ea9wg2x0fmn690y,traced,,,5,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.18407779,0
+bc1qtrcu9073y9x2m25r57vqy25ksv7j7dcmaj0a9s,traced,,,5,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,1.03224682,0
+bc1qvk39dxarck8dz2vpmtfp5s9a2pt6v7uhw3x6l8,traced,,,5,2026-11-19T04:46:58.000000Z,False,True,False,,,,,0.06924701,0
+bc1qwkyy9yjvg0fmdl0tnfqwh8kytax8wehjdfac33,traced,,,5,2026-11-21T01:48:05.000000Z,True,True,False,,,,3,1.48700532,0
+bc1qx9ttlvzntfu7a8yhmek5eeznugzgxtqxc2mmkr,traced,,,5,2026-11-18T03:18:01.000000Z,False,True,False,,,,,0.04242098,0
+bc1qxwe9s0wpn3d28u5x0gnavmftcrd73y7zldxdvk,traced,,,5,2026-11-20T06:10:59.000000Z,True,True,False,,,,3,0.13677261,0
+bc1qzqpjt047c60hf0f8cvkt0u6wkcgv4z76kwsjg2,traced,,,5,2026-11-20T04:18:26.000000Z,True,True,False,,,,4,0.34193153,0
+coinjoin:1a5a232885c9317a6d9953961aa82b3798a7682ca8cf16b827804275f02e2038,exit,coinjoin,"CoinJoin-like: 123 inputs, 191 outputs",5,2026-11-21T03:08:46.000000Z,False,True,False,,,,,0,0
+coinjoin:2bdedce05d7e183b536353f42f7c34fc5ba4317e534b585c7522925e39b1d972,exit,coinjoin,"CoinJoin-like: 222 inputs, 304 outputs",5,2026-11-20T04:37:45.000000Z,False,True,False,,,,,0,0
+coinjoin:3459c89afcaa361eca70c958e7b4916398e99853a465ee0065bacc79b06c5a07,exit,coinjoin,"CoinJoin-like: 217 inputs, 360 outputs",5,2026-11-21T04:42:22.000000Z,False,True,False,,,,,0,0
+coinjoin:4641a89ede73cadf36032abded98cb49f710a4755c84c6b190ae1bb029269c79,exit,coinjoin,"CoinJoin-like: 243 inputs, 336 outputs",5,2026-11-20T03:55:48.000000Z,False,True,False,,,,,0,0
+coinjoin:5f2996193423c3caca42f732c71ecd456857ce4ffaf227bfd3c9a36b357535c3,exit,coinjoin,"CoinJoin-like: 204 inputs, 514 outputs",5,2026-11-18T07:23:40.000000Z,False,True,False,,,,,0,0
+coinjoin:60e4f698c542a2808d0704530f686acc17ca5947f88123d3a36fa09c3102835a,exit,coinjoin,"CoinJoin-like: 217 inputs, 259 outputs",5,2026-11-21T03:47:33.000000Z,False,True,False,,,,,0,0
+coinjoin:6ad42592cba1be59fc0a0043ba9fb6a4eaba97a2970d88bc9cce318d504b0ded,exit,coinjoin,"CoinJoin-like: 192 inputs, 331 outputs",5,2026-11-21T03:42:24.000000Z,False,True,False,,,,,0,0
+coinjoin:8f45979c6d72c5255772c0fe047eab4a585457d8f3faeff7e6e37175ead04927,exit,coinjoin,"CoinJoin-like: 169 inputs, 223 outputs",5,2026-11-20T08:50:59.000000Z,False,True,False,,,,,0,0
+coinjoin:aaa9ee6a35d58020317c0527802286893cdb1e6adaf152a9cb97147f9c95c64d,exit,coinjoin,"CoinJoin-like: 229 inputs, 292 outputs",5,2026-11-20T10:37:56.000000Z,False,True,False,,,,,0,0
+coinjoin:e8c753ebe124ac26ec9a3091f8f8d7d813d79ccfa240766015ed9e7260aad527,exit,coinjoin,"CoinJoin-like: 194 inputs, 289 outputs",5,2026-11-21T04:16:29.000000Z,False,True,False,,,,,0,0
+coinjoin:f3c5924b7b99ca536e3b600998a5a3d71cd1de6463326715d09c3583a1b5a8be,exit,coinjoin,"CoinJoin-like: 119 inputs, 171 outputs",5,2026-11-19T10:37:04.000000Z,False,True,False,,,,,0,0
+bc1p0v8506x398r99hvsrdz4jasndjtpxyg20duxuasstn9tynj3jvqs4a0mmx,traced,,,6,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.89409201,0
+bc1p4f067768tra3p92pmmyrxzyxzlfq2zn2zq0j4urcd84fdnwvsals37x24y,traced,,,6,2026-11-20T04:53:27.000000Z,True,True,False,,,,3,0.34951641,0
+bc1p50z0ch3nxv8uam8gyt947lr0spqtqekx4rrrw6kkq4d8z9d7lkws9wqcgc,traced,,,6,2026-11-21T01:55:01.000000Z,True,True,False,,,,3,0.14865139,0
+bc1p5j39gngw7sxxdq545tr9ka074lxhlp7vmeajvwuny2vn7dclst0qres33r,traced,,,6,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.61935094,0
+bc1pcna7cnwj343al304d502axr527sawudtuux38h52pzmeudv5clvq44r9l9,traced,,,6,2026-11-21T03:08:46.000000Z,True,True,False,,,,3,0.6353014,0
+bc1pdlze87ardfqwqsmu6gch2cls4zn8yzfkn83ygj5kaxz64hmzjrqqrttd00,traced,,,6,2026-11-19T06:57:59.000000Z,True,True,False,,,,3,0.13834547,0
+bc1pe2pkrcag4vt606k6mt9nae5dum9ym3vhrn0n2x2w2lr8kakduwlq0d4rat,traced,,,6,2026-11-19T06:57:59.000000Z,False,True,False,,,,,0.07378425,0
+bc1pe7acu476nvtresyl44z032duppdlfaugvsc8d0ahnhp84nl4wgvqk9z3q5,traced,,,6,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pf8agq4qfkedwuw29nqv9ejrj5hyugphpwem2wmaf3p8uqh5z732slcp4w9,traced,,,6,2026-11-19T04:02:21.000000Z,False,True,False,,,,,0.0244728,0
+bc1pglzd3tu2dsx8ycx9vvgn8zm4cxwvs0afhef4ahsekgph9le9pdrsy8f82f,traced,,,6,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.62603924,0
+bc1pju9mfcm2xnp9lxurk8gqvykgvqja53kpnmhsquwp9mc8lqp56azqcljswe,traced,,,6,2026-11-19T12:26:01.000000Z,True,True,False,,,,3,0.13834547,0
+bc1pklunjj8k9squ75dvx5w0shzvrpq4hg0cnrze005natfgvl64e52qvmrhyr,traced,,,6,2026-11-21T02:01:47.000000Z,True,True,False,,,,3,0.54557631,0
+bc1pm452r9jgay66pcy70l67s40mm0z57j52g2mect90p7als3spuqwsuptlsu,traced,,,6,2026-11-19T11:25:35.000000Z,True,True,False,,,,3,0.13834547,0
+bc1pq0vnwgeekvh9nj4qznqjuz2f07teflqc8l8knpgdcpyxu4rn2twqrlmy3l,traced,,,6,2026-11-21T01:41:32.000000Z,True,True,False,,,,3,0.13805887,0
+bc1pqw2vplqgeg5lrszl26t09pfz7l4r6lp2ygjnqymglx5kvva2ctrskfzp9t,traced,,,6,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.39092064,0
+bc1prdxs5kka8perq82rvthys00sf0hfd3cumk0z90ukpudqj0fc92sszkfagk,traced,,,6,2026-11-20T05:23:31.000000Z,True,True,False,,,,3,0.17917606,0
+bc1prxmpluc46tdgs2mxwq0jqsh8v8lmu5qrxeewgesxtvw4hcucy5rqahtsf4,traced,,,6,2026-11-21T01:55:01.000000Z,True,True,False,,,,3,0.89220592,0
+bc1pxgef3l6ptzhnznzdzr27j40r4qmrzt83edm9j6wk803ssj9c4rpqq0z5mp,traced,,,6,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.21907906,0
+bc1q06pwycdv2ammqlejqxvhgmjg90ntu2guj8pxnn,traced,,,6,2026-11-21T01:55:01.000000Z,True,True,False,,,,3,0.59479712,0
+bc1q3a3trfsew3lj8m7mhncs4v2lzkqtv3c49zd2j8,traced,,,6,2026-11-21T05:56:49.000000Z,True,True,False,,,,3,0.67221901,0
+bc1q5557h3qx9sguwhfr7agpw75pz03qxcecd8xny5,traced,,,6,2026-11-19T10:23:32.000000Z,False,True,False,,,,,0.10163305,0
+bc1q60ezq4wfg2uukg9u4gtyt6kluyudgdmwualf7t,traced,,,6,2026-11-21T01:55:01.000000Z,False,True,False,,,,,0.05945873,0
+bc1q8a2t0cpj7s97mr2vw634puw5z432x230z3fhzp,traced,,,6,2026-11-19T09:57:32.000000Z,True,True,False,,,,3,0.18333819,0
+bc1q9d08f36uk5emr30eajpsl8lz74kgatj69r9wef,traced,,,6,2026-11-21T02:01:47.000000Z,True,True,False,,,,3,0.68196413,0
+bc1q9wqgt80fwrk8d3vw6f5l69qq5r3pchql5znl3d,traced,,,6,2026-11-21T02:55:25.000000Z,True,True,False,,,,21,1.35109511,0
+bc1qakwgms8jrl0dyrxgl4vkhpqmvtyx0z92glgg2u,traced,,,6,2026-11-19T04:02:21.000000Z,False,True,False,,,,,0.11012687,0
+bc1qaugd8ulldt09932n0s22g7af03x37wurq3zlw5,traced,,,6,2026-11-21T01:41:32.000000Z,False,True,False,,,,,0.04601857,0
+bc1qcgnledk805eetsxvve59gjkzw8z93gnauvehpq,traced,,,6,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.54728531,0
+bc1qcpk5shjhtw94f2sgjwqgvqjngdh4fzlwzulv0c,traced,,,6,2026-11-20T04:21:26.000000Z,False,True,False,,,,,0.08548288,0
+bc1qcplducz7g99c2avwhhfa0gw88t360rep37v400,traced,,,6,2026-11-20T06:10:59.000000Z,True,True,False,,,,3,0.26308004,0
+bc1qdy94tvepnqenyukcj0xjccvhctu78lkrxrd34t,traced,,,6,2026-11-21T03:08:46.000000Z,True,True,False,,,,3,0.50823529,0
+bc1qeg5lzwm5dh0c6qsgx5jeze8vrjmt95q60p3mgz,traced,,,6,2026-11-19T09:57:32.000000Z,True,True,False,,,,3,0.18241043,0
+bc1qel0kyxdzdrf5ya8qg036g85v46lvud6fl77pl2,traced,,,6,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.37561588,0
+bc1qklqhp7g5x0hspe4nd0cn9y6dj55cy0a5a0l6zw,traced,,,6,2026-11-20T06:10:59.000000Z,False,True,False,,,,,0.11967604,0
+bc1qrac5xz50c6gfa78evqrwgejyd4tr022x2exrjv,traced,,,6,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.71526266,0
+bc1qscdqya7sknjfxyyevq6957venda4dnuag4tehr,traced,,,6,2026-11-20T04:21:26.000000Z,True,True,False,,,,3,0.25644829,0
+bc1qwuwwq6ta4jjhdd6rnn4ryh880p9tq4pulghw6e,traced,,,6,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.41289431,0
+bc1qxmqc9d2qlvyg70hnptsyze0wcjyt2ahd8kfq04,traced,,,6,2026-11-19T10:23:32.000000Z,False,True,False,,,,,0.04887223,0
+coinjoin:2101d9968031dfe2897e14ac04e879ece5718a7026563c1bc59badc642905d45,exit,coinjoin,"CoinJoin-like: 120 inputs, 308 outputs",6,2026-11-18T06:54:34.000000Z,False,True,False,,,,,0,0
+coinjoin:47e0f7d01bf1e79d981264b99c18ecedcbbf8e8741a7c11ae988c9bc8f3fd85a,exit,coinjoin,"CoinJoin-like: 232 inputs, 289 outputs",6,2026-11-20T10:13:03.000000Z,False,True,False,,,,,0,0
+coinjoin:5fe5019d4896c9543b7053d368c18dcec921cc5429af2fe647544baba68a101c,exit,coinjoin,"CoinJoin-like: 197 inputs, 492 outputs",6,2026-11-19T07:59:00.000000Z,False,True,False,,,,,0,0
+coinjoin:60293327ff87bc9c0e55ffeb2312012b7b427c38c983aa19563126e7cf9f261b,exit,coinjoin,"CoinJoin-like: 118 inputs, 266 outputs",6,2026-11-20T09:04:48.000000Z,False,True,False,,,,,0,0
+coinjoin:ad9e47c4201ac03ec348fe2639051dfbaa0b15aad97702d4ca9103ec8b5e34e7,exit,coinjoin,"CoinJoin-like: 126 inputs, 218 outputs",6,2026-11-20T07:21:22.000000Z,False,True,False,,,,,0,0
+coinjoin:e68eb8ebc76924fa0493d23b5eab832a02ed7a2d51246d2b62d9debaabe079fd,exit,coinjoin,"CoinJoin-like: 178 inputs, 288 outputs",6,2026-11-19T13:43:22.000000Z,False,True,False,,,,,0,0
+bc1p0lsn8v74vsygshx3sf5wdlg6n6uzc3plazt8t48acj6qx7ghulrqd8570z,traced,,,7,2026-11-20T04:53:27.000000Z,True,True,False,,,,3,0.34951641,0
+bc1p5g2rt4sm8ypt9lksnfgd6p5pspm8psqu2zwkj292zcvwhlg8a3gqgeue9u,traced,,,7,2026-11-21T07:45:23.000000Z,False,True,False,,,,,0.07953563,0
+bc1p7nhj07c6g4wy9pxqag3avhawdh53y7wkjza7czpummgw2jzurvvsx0smwx,traced,,,7,2026-11-19T06:57:59.000000Z,True,True,False,,,,3,0.13834547,0
+bc1p86fc9c4c6zhgj6eq0t4mvym7ktxergxpdky0ryu8vwwnsuzc2c9q8wm3g3,traced,,,7,2026-11-21T03:42:24.000000Z,False,True,False,,,,,0.03262641,0
+bc1p9a07sz3dvfrtl22n43kuzp2skgl874cd4axsk06nvtpsnvucfswq7phnvq,traced,,,7,2026-11-21T01:55:01.000000Z,True,True,False,,,,3,0.65425378,0
+bc1p9wdduujx3pu2vy9cgt3lmuhhpgqhvp7v9cy9nuenymtkhdp536gs6f0qh0,traced,,,7,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.71526048,0
+bc1pc9yn8an25kp0tsn9zq3ajxkjtxhfmk4a4ck3kfkf6k95fnqx3hsqh8kx44,traced,,,7,2026-11-19T06:57:59.000000Z,False,True,False,,,,,0.07378425,0
+bc1pchkw3jfrzdj5x39tv6cfz3edkvvsrj4hv0mc6utl23wv7vyehc0qdkspqx,traced,,,7,2026-11-21T03:08:46.000000Z,True,True,False,,,,3,0.50823368,0
+bc1peu6hzmcjtn6ac5c993djqr5jja3kd08j3llfk3uj3syyjmvqej6q53zd8w,traced,,,7,2026-11-21T02:55:25.000000Z,True,True,False,,,,3,0.46910477,0
+bc1pmw6y93u292rtd9p0y46gfs43kp84v9hwhmygcjcnavhqtrh6tjjskelkpq,traced,,,7,2026-11-19T11:25:35.000000Z,True,True,False,,,,3,0.13834547,0
+bc1pns2c28xmcgxurkztkr5zy72kpw3t0zvny22jj2l8n8a8p3whwlrqvn3u7l,traced,,,7,2026-11-20T02:31:25.000000Z,True,True,False,,,,3,0.37561436,0
+bc1pqlzwa564tczu8ewydqum8xrhhz05dv3wxnxpja6klswswumxrzrsm7c6u9,traced,,,7,2026-11-19T04:46:58.000000Z,True,True,False,,,,3,0.30967547,0
+bc1pr6l3zfa5dv98p3qjtug9zejaz783y3rws9mxpz5ldftegh6gssdsng5j2t,traced,,,7,2026-11-21T02:01:47.000000Z,True,True,False,,,,3,0.51147897,0
+bc1ps3leg3qq7gnf4n6vgec77yyhlctzsczhapylv6ngcy9ww3r8s0ysh73a76,traced,,,7,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pt2dymlfhmcewdwq7vqetemfjk3wps50nfqrvxk6w2fv64hyj4pkq9h6sj5,traced,,,7,2026-11-20T05:27:14.000000Z,True,True,False,,,,3,0.17917606,0
+bc1pu8zxcufr5jflenvp5fhgrz9cesah7fpamwhcj5cl5allpmvaq25qvl5n49,traced,,,7,2026-11-21T05:34:01.000000Z,False,True,False,,,,,0.07076705,0
+bc1pu952dsutaey32hye4h0jqxs5azc99tk76e8lyv0plk4f0h4cafnqud4axu,traced,,,7,2026-11-19T12:26:01.000000Z,True,True,False,,,,3,0.13833994,0
+bc1q2xpjzqhe70rqnffgzed4t7kq9xadcg2wks7tvl,traced,,,7,2026-11-20T04:21:26.000000Z,False,True,False,,,,,0.08548288,0
+bc1q338phvgjgzzrytmkr7gy4ak84gm7xgqxvkhlxn,traced,,,7,2026-11-20T06:10:59.000000Z,True,True,False,,,,3,0.13998396,0
+bc1q9sxrzfyw6s0fmgcexhj2t5tt8fd6t50frz69vd,traced,,,7,2026-11-20T06:10:59.000000Z,False,True,False,,,,,0.12309535,0
+bc1q9tv8f0tza9tcde2pj0ep5yj6p34242fhdjpqec,traced,,,7,2026-11-21T03:20:25.000000Z,False,True,False,,,,,0.05019448,0
+bc1qf62gzeklmx6e3mpfs5v3uwemzyutwktucjwy5f,traced,,,7,2026-11-19T04:46:58.000000Z,False,True,False,,,,,0.1032177,0
+bc1qmn3z39g5yycc9wwt6gm82pryue97adjjuagjkh,traced,,,7,2026-11-21T02:01:47.000000Z,True,True,False,,,,3,0.17048328,0
+bc1qnqea6ualjdnncn9f53gausg3d8pyglvexf0yc5,traced,,,7,2026-11-20T04:21:26.000000Z,True,True,False,,,,3,0.17096493,0
+bc1qqtf8xcd680n3j8gms3lkapjnh9xfhma2rsqve2,traced,,,7,2026-11-21T06:16:13.000000Z,False,True,False,,,,,0.11071029,0
+bc1qrh22degru78drtxlnzvyw7vyyejyzec25jxfgd,traced,,,7,2026-11-21T02:55:25.000000Z,False,True,False,,,,,0.07817934,0
+coinjoin:0b98c1288b9df22f45d463a84c4b7c35669f2a8c4bb719f83895e85f321f343c,exit,coinjoin,"CoinJoin-like: 187 inputs, 277 outputs",7,2026-11-21T03:42:24.000000Z,False,True,False,,,,,0,0
+coinjoin:420ec6911e40526a8c80338f9e90cfa5012f578e5fa4ae27619e0cf4e0f29f10,exit,coinjoin,"CoinJoin-like: 199 inputs, 326 outputs",7,2026-11-19T15:27:47.000000Z,False,True,False,,,,,0,0
+coinjoin:45a3fbe1adcdc9893ec7d53ab53ccd5795d521c619db7a3b1f02fce203201ef1,exit,coinjoin,"CoinJoin-like: 235 inputs, 417 outputs",7,2026-11-19T08:30:31.000000Z,False,True,False,,,,,0,0
+coinjoin:6f2900d085462fce7e1bb0bbfe1dc6b126de02094c2240c607df7dc192230220,exit,coinjoin,"CoinJoin-like: 249 inputs, 421 outputs",7,2026-11-19T15:12:56.000000Z,False,True,False,,,,,0,0
+coinjoin:7487a6190b6585058807c99cf9b6a10f5396f6afa41e593ce4dd9b4e25996dac,exit,coinjoin,"CoinJoin-like: 162 inputs, 201 outputs",7,2026-11-20T14:25:06.000000Z,False,True,False,,,,,0,0
+coinjoin:80083adc7482f448044677f017515f2a3260a3817eda9577787fa05c9f96c0dc,exit,coinjoin,"CoinJoin-like: 147 inputs, 206 outputs",7,2026-11-21T08:03:04.000000Z,False,True,False,,,,,0,0
+coinjoin:8832b88044f5641655e5231d52afad55f7fb2b78b6b569731830f5dc6e08bae1,exit,coinjoin,"CoinJoin-like: 200 inputs, 254 outputs",7,2026-11-20T03:22:01.000000Z,False,True,False,,,,,0,0
+coinjoin:ee2fc7e1bfff34c6d09765c383d864ca0d9f8127ae86fe5f4a5f575b8af13f6a,exit,coinjoin,"CoinJoin-like: 196 inputs, 368 outputs",7,2026-11-20T07:27:53.000000Z,False,True,False,,,,,0,0
+bc1p55478s2zfrw285q4vnsega4cuu339dxan9ep6r8pat5edgcj0xesxczz6x,traced,,,8,2026-11-19T11:25:35.000000Z,True,True,False,,,,3,0.13828513,0
+bc1p8dznw9szdjtnallzef3zqrnhs7vu9fy3hnkudz9gayjhzk22r22se5wzj0,traced,,,8,2026-11-20T04:53:27.000000Z,True,True,False,,,,3,0.34951641,0
+bc1pday9p0xtscwm3f5c3npkjga0ju3uu4ed90fjs4nu9xaxlg9k2aeq6nddw3,traced,,,8,2026-11-20T07:21:22.000000Z,False,True,False,,,,,0.06838631,0
+bc1pdnqp7ufdtulzg29cn068v5lsuu9607cjjtrn0sk8s8c3augp7kjqde59dr,traced,,,8,2026-11-21T02:02:39.000000Z,True,True,False,,,,3,0.17048224,0
+bc1pr2zpf9nrty3t2uxc8q4hn9ya47xsnnseg45e9k4m6z5fmq8ahtzqksctv8,traced,,,8,2026-11-19T06:57:59.000000Z,True,True,False,,,,3,0.13834547,0
+bc1ptgp3zedf3n5elaclhh7mp8quc74w6pmgyphmde078q50sqwg3x0slnm7c2,traced,,,8,2026-11-20T05:27:14.000000Z,True,True,False,,,,3,0.17917606,0
+bc1puqcl9w7f9d8pn3dy8rpxkwlhvknc2zhmpea26f8jw8ruhn4qe0cq5kxd3j,traced,,,8,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pur2gl25xwkt3n6zqjrycg4lfgds376r7pk05rh89d5j83kyaq0aqxsty3y,traced,,,8,2026-11-19T06:57:59.000000Z,False,True,False,,,,,0.07378425,0
+bc1pvdzy9p9eetr2h8a80nc98zpfk8yaumxp4ep7za5m7rcrdqmjp3tq60dkye,traced,,,8,2026-11-21T07:45:23.000000Z,True,True,False,,,,3,0.2535722,0
+bc1q5spak4ppt06khu6h9jqsx3mp3xq2thw7qf48fw,traced,,,8,2026-11-20T08:34:25.000000Z,False,True,False,,,,,0.06838631,0
+bc1q9klnqsvf0g5z9yv7rfpzqewwj7f0gpdt2svprg,traced,,,8,2026-11-20T04:37:45.000000Z,False,True,False,,,,,0.08548108,0
+bc1qp8kfkchvrt3z3qjkthlsamlskjsxvyy8ehhjmm,traced,,,8,2026-11-20T08:34:25.000000Z,False,True,False,,,,,0.07159727,0
+bc1qu8h5vw6fmfpxddz8fzehx39eslaa6srhwes433,traced,,,8,2026-11-21T03:20:25.000000Z,False,True,False,,,,,0.07529172,0
+bc1qushg3nt29qlqqeavy8kqwnkttd7ge0zsdwkz7x,traced,,,8,2026-11-20T04:37:45.000000Z,False,True,False,,,,,0.08548288,0
+coinjoin:27665ba0f9fe3da6aa6037003d4132b77d6ad5ee3928be84348ab44cb54f4b7f,exit,coinjoin,"CoinJoin-like: 159 inputs, 303 outputs",8,2026-11-21T05:06:19.000000Z,False,True,False,,,,,0,0
+coinjoin:29a714cd10715a1fa3cf777dfca090e14a8591179fb9b42def2806a8cd7d6799,exit,coinjoin,"CoinJoin-like: 268 inputs, 403 outputs",8,2026-11-19T15:12:56.000000Z,False,True,False,,,,,0,0
+coinjoin:3fed77f84274bcc679413f571bd4d89d9fb91e2aa930fb21f91a4f16dbc02776,exit,coinjoin,"CoinJoin-like: 123 inputs, 222 outputs",8,2026-11-21T09:16:18.000000Z,False,True,False,,,,,0,0
+coinjoin:4c3dff655ceef9ab1f865efb56315f08bf0382281a89e211b56e8cdf96cb268b,exit,coinjoin,"CoinJoin-like: 132 inputs, 251 outputs",8,2026-11-19T06:57:59.000000Z,False,True,False,,,,,0,0
+coinjoin:ae2c8530e5f770488e4abdcbeea6ac0454626aae3a5424983174cefb1ef85474,exit,coinjoin,"CoinJoin-like: 286 inputs, 399 outputs",8,2026-11-21T09:05:20.000000Z,False,True,False,,,,,0,0
+coinjoin:c2128f3e8f2ab77677aeb5d987e44a19816a8cbdb2a8a42948f585468b49f951,exit,coinjoin,"CoinJoin-like: 198 inputs, 352 outputs",8,2026-11-19T15:12:56.000000Z,False,True,False,,,,,0,0
+bc1p92qtq0pvdhmr979pt2f6ph9wv7j5zzsf9t6lzczcvpf440469r9qf2m7nh,traced,,,9,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pal6t3hp82n6qhs0shfhw9jqn3a7gmtxc7p0xjzshl5v6f45rhlcs6z6m2l,traced,,,9,2026-11-19T06:57:59.000000Z,False,True,False,,,,,0.07378425,0
+bc1pdxju74hd33p47fs9l036lzhpja6rehehmuq7cv8l0dltxkr96avsnv6j00,traced,,,9,2026-11-20T04:53:27.000000Z,True,True,False,,,,3,0.34951641,0
+bc1pkauntf8ltv9l45x9vpy2l9z4pqc298t8cdy3t7xxm9lleumk6uwsxqql6e,traced,,,9,2026-11-20T07:21:22.000000Z,False,True,False,,,,,0.06838631,0
+bc1pvweqtu5ndasscv7fvjcevaalhrd65nntcvwhqf7p6ws535ulruxsdynhdl,traced,,,9,2026-11-20T05:27:14.000000Z,True,True,False,,,,3,0.17917606,0
+bc1q26zwe8uculelyy5kw3h6ug69ur23pr4f2ma7wn,traced,,,9,2026-11-21T07:04:58.000000Z,True,True,False,,,,3,0.56150628,0
+bc1p5rh0vzcpw8qangamwe24z3xw5xpxh44l39m4dp6zxzwjagwtrfvqhr9yt2,traced,,,10,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pd5sx8qszs0jtw8l22sd37xhk26k53vle026wvm0n3wyg8w603qeq37rh6f,traced,,,10,2026-11-20T05:15:09.000000Z,True,True,False,,,,3,0.23276602,0
+bc1pfm894rnju6h5mehm5hdrjesl3rcweaxeuzm4sxxdyuh3ln5d7tds68szux,traced,,,10,2026-11-20T07:27:53.000000Z,False,True,False,,,,,0.06838631,0
+bc1qkn58t2uknlpz0h5kef2v8cps2tem4jre2crp4l,traced,,,10,2026-11-21T18:30:21.000000Z,True,True,False,,,,3,0.18698221,0
+bc1qwy0f2atjed7m7arnwhec0zlarwlqljeuvqlefc,traced,,,10,2026-11-21T18:30:21.000000Z,True,True,False,,,,3,0.37452395,0
+coinjoin:563a276afd6b80959c2dcdc0115a5a8b32f41631b93c43fbdfe7d4d5cfee0fa0,exit,coinjoin,"CoinJoin-like: 302 inputs, 456 outputs",10,2026-11-20T07:29:34.000000Z,False,True,False,,,,,0,0
+coinjoin:b82b9f612d5ac43c7db850613421c2ba816dc16ac7cdc8beabdae65d687e365f,exit,coinjoin,"CoinJoin-like: 153 inputs, 276 outputs",10,2026-11-20T14:09:39.000000Z,False,True,False,,,,,0,0
+bc1p2kl4kj8lhmasx0um4yturkxg2gxkcmuza4j9tnxfehh9pzkcuj7s7yw2u0,traced,,,11,2026-11-20T08:50:59.000000Z,True,True,False,,,,16,0.15386919,0
+bc1pn5m43svzqpwls4gy8lar02h65ceuwm2vahdyp0r77l7tk45vcxdsukr5vd,traced,,,11,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1q0hnt5w4fcnfswum7uatlj2qkqwr95l76zt5qdj,traced,,,11,2026-11-21T18:30:21.000000Z,True,True,False,,,,3,0.18698221,0
+bc1qhcg7dz6mrf56fh9esh280hclteeapnge5crhvm,traced,,,11,2026-11-21T18:30:21.000000Z,True,True,False,,,,3,0.18754161,0
+bc1qkaseqmvdvd780fudd6ujn2qfrhsqdyu5w0dj0p,traced,,,11,2026-11-22T08:18:24.000000Z,True,True,False,,,,3,0.18698215,0
+bc1pay9y7tr8x0092yahnzx4jnq7dt9qvsqljfgvn0jhvawfut5a7tqq9udn0p,traced,,,12,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1q7e3teley3uyz5ttw09p28rhlnzm9aesyejqkck,traced,,,12,2026-11-22T08:18:24.000000Z,True,True,False,,,,3,0.18698215,0
+bc1qzkl2wx90dhxx6y5u2rde5slsnn3w45sjd7dad8,traced,,,12,2026-11-22T08:18:24.000000Z,True,True,False,,,,3,0.18754155,0
+coinjoin:3a828c3fb40c9f42d2542066fcde8b05e2c021a896937ca04a665926bfa11b9e,exit,coinjoin,"CoinJoin-like: 113 inputs, 196 outputs",12,2026-11-22T08:48:49.000000Z,False,True,False,,,,,0,0
+bc1pm29funx9sy43ds75vtfml3xzdfp6uc84k0a3rthxs8n68zwdk7gss77swg,traced,,,13,2026-11-20T09:08:25.000000Z,False,True,False,,,,,0.1107037,0
+bc1pz0r6lkva85wxqlraghcpywdgue5tykyleeh95a3wzrn7nnprsccqph25d3,traced,,,13,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1ql7skhhpy23f23tqqyvdzyuwcse2eythsr5nlyy,traced,,,13,2026-11-20T09:08:25.000000Z,False,True,False,,,,,0.0428235,0
+coinjoin:588f1f408c1bac27a252bf6689e8a7762c6133eba5b2f53482f335a60285d713,exit,coinjoin,"CoinJoin-like: 100 inputs, 166 outputs",13,2026-11-22T10:26:32.000000Z,False,True,False,,,,,0,0
+coinjoin:8c2036ae4cfaf486f9d246bd3688d60fcee872fe986b7c662e4bdcb7a058a1d3,exit,coinjoin,"CoinJoin-like: 144 inputs, 199 outputs",13,2026-11-22T09:29:47.000000Z,False,True,False,,,,,0,0
+bc1pd3s0yvrvzqd80kfnn84m3aqrh8lsrvw0x7dpcz6ty8697m3ze07q5d7c82,traced,,,14,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1qsuwmy5zz2gdw9wyggczmd4772x4fa3nwexwx0n,traced,,,14,2026-11-20T10:13:03.000000Z,True,True,False,,,,3,0.4521013,0
+bc1quxkl83qvgc6lar48sjnd25tf00j3d497hx58ru,traced,,,14,2026-11-20T10:13:03.000000Z,False,True,False,,,,,0.06838631,0
+bc1pff63lhdusj7hav2d2q4zqkufull36jqr70vqtegruvqj3pk8sxzqewdqld,traced,,,15,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.00312694,0
+bc1q35fkumzwgd92ar6gsf2jnlyfg8n2zr9lp42smy,traced,,,15,2026-11-20T10:13:03.000000Z,True,True,False,,,,3,0.38371465,0
+bc1qt5k7me4d09hjyz6ky8653dt0eu2j9e2fjskznq,traced,,,15,2026-11-20T10:13:03.000000Z,False,True,False,,,,,0.06838631,0
+bc1pyvk7ldnrwv2p488myen8967n3w65l8zuwr452k7c607vneywr67qvvxech,traced,,,16,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1q49rgknpmuln226s432gpgpquhcyfqmr8dt02ay,traced,,,16,2026-11-20T10:37:56.000000Z,True,True,False,,,,3,0.31532787,0
+bc1q7fxy4pg4r4e29ytkv7cem0h00tcws7k0r3vpgz,traced,,,16,2026-11-20T10:37:56.000000Z,False,True,False,,,,,0.06838631,0
+bc1par5jz9j26tqu43fgznh88a2fhcqrwee45j5t029zup6jgs5923xqydatfx,traced,,,17,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1q635a8q88s7l7vj6yd36hg4an9arvkml87l4w58,traced,,,17,2026-11-20T10:37:56.000000Z,False,True,False,,,,,0.06838631,0
+bc1qlmke3xp5u8wl8a6vfcqr9prrs6vqgema3psq4h,traced,,,17,2026-11-20T10:37:56.000000Z,True,True,False,,,,3,0.24694117,0
+bc1pvkyqnf5wa9h28m64rtxjvqnq3crra26yyw84k2m3qu39pufkvhtqayg7s2,traced,,,18,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1qhkupl2ma92syvv5d6r2gy22lwaqfpxeqrwwjsv,traced,,,18,2026-11-20T10:37:56.000000Z,True,True,False,,,,3,0.17855443,0
+bc1qj9yj3q2ccxgjjpjjp2t9fs5dznr0u023tew2xm,traced,,,18,2026-11-20T10:37:56.000000Z,False,True,False,,,,,0.06838631,0
+bc1p6mx60wmapdqrzp5z3et9cas7tz3py2e4fehspt43znyzwdwpj72s74p8yc,traced,,,19,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1qhua84dd689w5f7xalktcf7p58fwe5v7z47ludw,traced,,,19,2026-11-20T10:37:56.000000Z,False,True,False,,,,,0.08548288,0
+bc1qnl3t0azj6wxf69h6ruvt8kl77palc8k84f7ggj,traced,,,19,2026-11-20T10:37:56.000000Z,False,True,False,,,,,0.09307117,0
+bc1pq72rt478j8t6rlfs60kz7cmvfdfet6qf2kh944lq86z5h4sxuj0quml67q,traced,,,20,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pwtyrxmnp0memsx8mppgjxhdwe2vulq8cjrmgek8f3j5fuwqeu85saz7eur,traced,,,21,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1psszymgd3erguc9xdue7veanm5l25pzrfl5d695wytg7jf8q0lhhqw9l2cq,traced,,,22,2026-11-19T06:12:45.000000Z,False,True,False,,,,,0.02501555,0
+bc1pfag0tg3rzu0nrnlsmtsmclz89thyewakqppg3vydu8s4k68heyqqqzrh5v,traced,,,23,2026-11-19T06:15:38.000000Z,False,True,False,,,,,0.02501555,0
+bc1pqzspwslzq7xpr74mq582zpzvdyzp2xhs5tp8yw3tpwzle0zddlfq89ud7u,traced,,,24,2026-11-19T06:15:38.000000Z,False,True,False,,,,,0.02501555,0

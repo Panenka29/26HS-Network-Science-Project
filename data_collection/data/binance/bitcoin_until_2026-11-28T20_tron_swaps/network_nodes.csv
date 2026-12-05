@@ -1,0 +1,488 @@
+address,role,exit_type,label,hop,frozen,deposit_like,k_in,k_out,s_in,s_out
+bc1p0436c8w8hhh2c9gjd83r4e388taqctqqeez28gnt6atrsq848fps662gwh,traced,,,3,,False,1,1,14216.06,14216.06
+coinjoin:33e45ec31b7d485757a0133a1b17c12831e5200aed0a607be0ce5a8fb6dffd81,exit,coinjoin,"CoinJoin-like: 346 inputs, 453 outputs",4,,False,3,0,42705.06,0.0
+bc1p0j6scplt6673sq6ndqsdqs6g28282j0t66gvzx9uzwpd8sgjyddqxpdpvy,traced,,,2,,False,1,1,232453.55,232453.55
+coinjoin:cc15d258a5b566bf7688baae5c2a3b31d305d8afa48ce27b215fa5835711edbe,exit,coinjoin,"CoinJoin-like: 232 inputs, 260 outputs",3,,False,1,0,232453.55,0.0
+bc1p0lsn8v74vsygshx3sf5wdlg6n6uzc3plazt8t48acj6qx7ghulrqd8570z,traced,,,7,,False,1,1,27786.55,27786.55
+coinjoin:ad9e47c4201ac03ec348fe2639051dfbaa0b15aad97702d4ca9103ec8b5e34e7,exit,coinjoin,"CoinJoin-like: 126 inputs, 218 outputs",6,,False,4,0,140222.86,0.0
+bc1p0v8506x398r99hvsrdz4jasndjtpxyg20duxuasstn9tynj3jvqs4a0mmx,traced,,,6,,False,1,1,71080.31,71080.31
+coinjoin:8832b88044f5641655e5231d52afad55f7fb2b78b6b569731830f5dc6e08bae1,exit,coinjoin,"CoinJoin-like: 200 inputs, 254 outputs",7,,False,1,0,71080.31,0.0
+bc1p0zjgyfml2t4g52vwlja5wc73gwmdkjehrg0hw8h8qr5e6lr64vdsweqx62,traced,,,3,,False,1,1,10118.33,10118.33
+coinjoin:9efcc0b06c776f394a11cb1704c70f28ec39fad9cb3b85f810e7197ab02b98cb,exit,coinjoin,"CoinJoin-like: 116 inputs, 180 outputs",4,,False,3,0,30354.989999999998,0.0
+bc1p23mwem546w9deyuyynthe4g5y2q8lwzptfveersyy4t9wtfh34gqpva9yk,traced,,,5,,False,1,1,10975.68,10975.68
+coinjoin:b97ec7ca8158769076b4d4576efa6f2d294de4ad599825d261ece7aa58fbe23d,exit,coinjoin,"CoinJoin-like: 118 inputs, 185 outputs",4,,False,3,0,41708.21,0.0
+bc1p24u30j2c8sn8j42mnxmx3pqe06w77kyugj5nxl57ha55703jfz0suzuax4,traced,,,5,,False,1,1,10998.46,10998.46
+coinjoin:5fe5019d4896c9543b7053d368c18dcec921cc5429af2fe647544baba68a101c,exit,coinjoin,"CoinJoin-like: 197 inputs, 492 outputs",6,,False,4,0,25974.399999999998,0.0
+bc1p2fma5cnyclxd7l8tz35av52mxqqp9x535nqcv0mwwm7lscmfdq6sa6qarv,traced,,,5,,False,1,1,7980.92,7980.92
+coinjoin:80a65bfd14238beae6a0460a60959575ec285b39075c9a6c0b5a1201d507ab71,exit,coinjoin,"CoinJoin-like: 201 inputs, 355 outputs",4,,False,3,0,34611.9,0.0
+bc1p2kl4kj8lhmasx0um4yturkxg2gxkcmuza4j9tnxfehh9pzkcuj7s7yw2u0,traced,,,11,,False,1,2,12232.6,12205.41
+bc1pm29funx9sy43ds75vtfml3xzdfp6uc84k0a3rthxs8n68zwdk7gss77swg,traced,,,13,,False,1,0,8800.94,0.0
+bc1ql7skhhpy23f23tqqyvdzyuwcse2eythsr5nlyy,traced,,,13,,False,1,0,3404.47,0.0
+bc1p2lhlsl2zhde7cu652e3m922z6zg2tgnfwyz9akcqrnxs9030fcfsl6aeu6,traced,,,5,,False,1,1,16515.79,16515.79
+coinjoin:6676c4d8d580d1d446863beaa9c18acbafcc8353b4704272fd83b2ae3dc4ae58,exit,coinjoin,"CoinJoin-like: 209 inputs, 460 outputs",4,,False,8,0,163284.71,0.0
+bc1p2tmun3s7eg5hgv7a2vkpxjp8c26x43z8e6a7f98gzl7zpxyz4gxsyaejus,traced,,,3,,False,1,1,16515.79,16515.79
+bc1p446mxzq4k6rdp3jehp43qc0pdh7hewce2we2smgtuarkmcm9e5hqzjged2,traced,,,5,,False,1,1,26125.56,26125.56
+coinjoin:e8c753ebe124ac26ec9a3091f8f8d7d813d79ccfa240766015ed9e7260aad527,exit,coinjoin,"CoinJoin-like: 194 inputs, 289 outputs",5,,False,6,0,247397.16,0.0
+bc1p44ycjve6lsndx8mjlrrsfe48w4vnf4vkcjy4psllyc4akwz29zzqa2d4zq,traced,,,4,,False,1,1,9943.58,9943.58
+bc1p4d7kpj57q2j9vzup8rczd76f2yzy256wmzfna8tny4w9u9st8y6q2qj6k7,traced,,,3,,False,1,1,16412.8,16412.8
+coinjoin:8d71e01980f207bb60040c7ebfa1bdf4608fb59e8f310e83bf7aec55587268be,exit,coinjoin,"CoinJoin-like: 205 inputs, 323 outputs",4,,False,3,0,49341.39,0.0
+bc1p4f067768tra3p92pmmyrxzyxzlfq2zn2zq0j4urcd84fdnwvsals37x24y,traced,,,6,,False,1,1,27786.55,27786.55
+coinjoin:ee2fc7e1bfff34c6d09765c383d864ca0d9f8127ae86fe5f4a5f575b8af13f6a,exit,coinjoin,"CoinJoin-like: 196 inputs, 368 outputs",7,,False,3,0,60535.95,0.0
+bc1p4gxpcuj7ejcr2umj20r6rn8suh2z2mq9gle7hpzj5v4ngvc0vf8s3s6jne,traced,,,3,,False,1,6,141354.49,138407.78
+bc1pday9p0xtscwm3f5c3npkjga0ju3uu4ed90fjs4nu9xaxlg9k2aeq6nddw3,traced,,,8,,False,1,1,5436.71,5436.71
+bc1pfm894rnju6h5mehm5hdrjesl3rcweaxeuzm4sxxdyuh3ln5d7tds68szux,traced,,,10,,False,1,0,5436.71,0.0
+bc1pkauntf8ltv9l45x9vpy2l9z4pqc298t8cdy3t7xxm9lleumk6uwsxqql6e,traced,,,9,,False,1,0,5436.71,0.0
+bc1q3yv2x84zmn0n495qh2svg9nj25pxhd28ypq5av,traced,,,4,,False,1,4,82681.5,82681.36
+bc1qzqpjt047c60hf0f8cvkt0u6wkcgv4z76kwsjg2,traced,,,5,,False,1,2,27183.55,27183.53
+bc1p4p6dc75uyxmrr8xufqsxp9mx80lllq6jrmzxnxp7xslsa5dd0hmqevznyv,traced,,,5,,False,1,1,14078.78,14078.78
+coinjoin:2101d9968031dfe2897e14ac04e879ece5718a7026563c1bc59badc642905d45,exit,coinjoin,"CoinJoin-like: 120 inputs, 308 outputs",6,,False,1,0,14078.78,0.0
+bc1p50z0ch3nxv8uam8gyt947lr0spqtqekx4rrrw6kkq4d8z9d7lkws9wqcgc,traced,,,6,,False,1,1,11817.79,11817.79
+coinjoin:6ad42592cba1be59fc0a0043ba9fb6a4eaba97a2970d88bc9cce318d504b0ded,exit,coinjoin,"CoinJoin-like: 192 inputs, 331 outputs",5,,False,5,0,163717.64,0.0
+bc1p528r2ga0n5ycm0aze89jfwjd9988kynzfad668r324t8eu8d0wwsqus4k7,traced,,,2,,False,1,1,24268.22,24268.22
+coinjoin:3f4f33c3c17f5b92dcff1f0f7eb78c49fe42579f7a116aa27c8c505f46e4b3e9,exit,coinjoin,"CoinJoin-like: 136 inputs, 205 outputs",3,,False,1,0,24268.22,0.0
+bc1p55478s2zfrw285q4vnsega4cuu339dxan9ep6r8pat5edgcj0xesxczz6x,traced,,,8,,False,1,1,10993.67,10993.67
+coinjoin:29a714cd10715a1fa3cf777dfca090e14a8591179fb9b42def2806a8cd7d6799,exit,coinjoin,"CoinJoin-like: 268 inputs, 403 outputs",8,,False,2,0,12982.41,0.0
+bc1p5g2rt4sm8ypt9lksnfgd6p5pspm8psqu2zwkj292zcvwhlg8a3gqgeue9u,traced,,,7,,False,1,1,6323.08,6323.08
+coinjoin:3fed77f84274bcc679413f571bd4d89d9fb91e2aa930fb21f91a4f16dbc02776,exit,coinjoin,"CoinJoin-like: 123 inputs, 222 outputs",8,,False,2,0,26482.07,0.0
+bc1p5j39gngw7sxxdq545tr9ka074lxhlp7vmeajvwuny2vn7dclst0qres33r,traced,,,6,,False,1,1,49238.4,49238.4
+bc1p6c8hfkhp6rph8pw6s0adsr2qfen3c2luuhdmz8gr4a5gcsk66kfs86tdug,traced,,,3,,False,1,1,4727.11,4727.11
+coinjoin:258aaf1b1f8dbce6bac259407c30b8c9ec7e7d49b681edefdd499f851b6b6d8c,exit,coinjoin,"CoinJoin-like: 154 inputs, 296 outputs",4,,False,2,0,56740.29,0.0
+bc1p6hzjxljrx34k0p7h68u0hqn44a60jzxjs3d6luzwyv2d4p7hj6vqd0uqcd,traced,,,5,,False,1,1,50506.46,50506.46
+bc1p7dz8sucxfssme9t5xusy7ka5fzztsjqwf77jyl68e3l9teqhvf2qzfe09w,traced,,,4,,False,1,1,3123.37,3123.37
+coinjoin:3459c89afcaa361eca70c958e7b4916398e99853a465ee0065bacc79b06c5a07,exit,coinjoin,"CoinJoin-like: 217 inputs, 360 outputs",5,,False,6,0,202891.36,0.0
+bc1p7nhj07c6g4wy9pxqag3avhawdh53y7wkjza7czpummgw2jzurvvsx0smwx,traced,,,7,,False,1,1,10998.46,10998.46
+bc1p7rewhre8pl0up35w3wem9czyj6r8m5c08cu7u2x74hzfm8wgmxvq9mqww8,traced,,,4,,False,1,1,28157.83,28157.83
+coinjoin:5f2996193423c3caca42f732c71ecd456857ce4ffaf227bfd3c9a36b357535c3,exit,coinjoin,"CoinJoin-like: 204 inputs, 514 outputs",5,,False,1,0,28157.83,0.0
+bc1p7xwtqyf72m4ag6zl5tgurhkyq2r0j40dlkz5jgfjakujcxgnduaqtz4wck,traced,,,4,,False,1,1,10975.68,10975.68
+coinjoin:60e4f698c542a2808d0704530f686acc17ca5947f88123d3a36fa09c3102835a,exit,coinjoin,"CoinJoin-like: 217 inputs, 259 outputs",5,,False,1,0,10975.68,0.0
+bc1p8dznw9szdjtnallzef3zqrnhs7vu9fy3hnkudz9gayjhzk22r22se5wzj0,traced,,,8,,False,1,1,27786.55,27786.55
+bc1p8zqg0umvetzwumxfuhtrsy5hlkp8mlhy35umrku5ra3asn2msx8swq5l9q,traced,,,5,,False,1,1,24862.55,24862.55
+bc1p9a07sz3dvfrtl22n43kuzp2skgl874cd4axsk06nvtpsnvucfswq7phnvq,traced,,,7,,False,2,1,52013.17,52013.18
+bc1p9wdduujx3pu2vy9cgt3lmuhhpgqhvp7v9cy9nuenymtkhdp536gs6f0qh0,traced,,,7,,False,1,1,56863.21,56863.21
+bc1pawqe7dx70lq5w73rygev5ktuu3xclkjvefzzwc0kpju7enmpcg8qx0t0tk,traced,,,5,,False,1,1,19908.05,19908.05
+coinjoin:47e0f7d01bf1e79d981264b99c18ecedcbbf8e8741a7c11ae988c9bc8f3fd85a,exit,coinjoin,"CoinJoin-like: 232 inputs, 289 outputs",6,,False,1,0,19908.05,0.0
+bc1pchkw3jfrzdj5x39tv6cfz3edkvvsrj4hv0mc6utl23wv7vyehc0qdkspqx,traced,,,7,,False,1,1,40404.58,40404.58
+coinjoin:ae2c8530e5f770488e4abdcbeea6ac0454626aae3a5424983174cefb1ef85474,exit,coinjoin,"CoinJoin-like: 286 inputs, 399 outputs",8,,False,1,0,40404.58,0.0
+bc1pcna7cnwj343al304d502axr527sawudtuux38h52pzmeudv5clvq44r9l9,traced,,,6,,False,1,1,50506.46,50506.46
+coinjoin:80083adc7482f448044677f017515f2a3260a3817eda9577787fa05c9f96c0dc,exit,coinjoin,"CoinJoin-like: 147 inputs, 206 outputs",7,,False,1,0,50506.46,0.0
+bc1pd2yqqmmglhmxq6zjvfstnnygln6um4ma8p27wg2xy36pjf34v95qhk3u7m,traced,,,3,,False,1,1,9943.58,9943.58
+bc1pd429nje3ta8z246272p8mf9ahdh0g86gxzz7qvfr2xlsc9dzfxjs0cu2al,traced,,,5,,False,1,1,10118.33,10118.33
+bc1pd463eu6ye4hjn5k74lktamrty667v25j86zlqyczm2k69j0fn88stalyvm,traced,,,4,,False,1,1,27786.55,27786.55
+coinjoin:aaa9ee6a35d58020317c0527802286893cdb1e6adaf152a9cb97147f9c95c64d,exit,coinjoin,"CoinJoin-like: 229 inputs, 292 outputs",5,,False,2,0,34582.44,0.0
+bc1pd5sx8qszs0jtw8l22sd37xhk26k53vle026wvm0n3wyg8w603qeq37rh6f,traced,,,10,,False,1,1,18504.9,18504.9
+coinjoin:f1cb557a448b729cd8fe216c2af2d9b944072002eb1c7ab026152c88eaa1623e,exit,coinjoin,"CoinJoin-like: 173 inputs, 268 outputs",4,,False,2,0,113721.76000000001,0.0
+bc1pdlze87ardfqwqsmu6gch2cls4zn8yzfkn83ygj5kaxz64hmzjrqqrttd00,traced,,,6,,False,1,1,10998.46,10998.46
+coinjoin:45a3fbe1adcdc9893ec7d53ab53ccd5795d521c619db7a3b1f02fce203201ef1,exit,coinjoin,"CoinJoin-like: 235 inputs, 417 outputs",7,,False,3,0,23985.66,0.0
+bc1pdnqp7ufdtulzg29cn068v5lsuu9607cjjtrn0sk8s8c3augp7kjqde59dr,traced,,,8,,False,1,1,13553.34,13553.34
+coinjoin:0b98c1288b9df22f45d463a84c4b7c35669f2a8c4bb719f83895e85f321f343c,exit,coinjoin,"CoinJoin-like: 187 inputs, 277 outputs",7,,False,3,0,67902.34,0.0
+bc1pdxju74hd33p47fs9l036lzhpja6rehehmuq7cv8l0dltxkr96avsnv6j00,traced,,,9,,False,1,1,27786.55,27786.55
+coinjoin:b82b9f612d5ac43c7db850613421c2ba816dc16ac7cdc8beabdae65d687e365f,exit,coinjoin,"CoinJoin-like: 153 inputs, 276 outputs",10,,False,1,0,27786.55,0.0
+bc1pe03mm0ansztq4tsazecxdjtjhau38pkqesyjvynqun9dn78r66sqyhc3lf,traced,,,4,,False,1,1,10118.33,10118.33
+bc1pe3vl4f0uk4jj46yjgwcpsy2x8k66knnv7f7ae4jcs263hmpzq4eqhl6mjn,traced,,,4,,False,1,1,47286.91,47286.91
+coinjoin:1a5a232885c9317a6d9953961aa82b3798a7682ca8cf16b827804275f02e2038,exit,coinjoin,"CoinJoin-like: 123 inputs, 191 outputs",5,,False,1,0,47286.91,0.0
+bc1pe9tnsdc2uz8vjck29ulsgeqkm3c2y0c6m9em7sjp8qrk77jenyysx2f6vz,traced,,,4,,False,1,1,65059.98,65059.98
+bc1peu6hzmcjtn6ac5c993djqr5jja3kd08j3llfk3uj3syyjmvqej6q53zd8w,traced,,,7,,False,1,1,37293.83,37293.83
+coinjoin:27665ba0f9fe3da6aa6037003d4132b77d6ad5ee3928be84348ab44cb54f4b7f,exit,coinjoin,"CoinJoin-like: 159 inputs, 303 outputs",8,,False,1,0,37293.83,0.0
+bc1pf8agq4qfkedwuw29nqv9ejrj5hyugphpwem2wmaf3p8uqh5z732slcp4w9,traced,,,6,,False,1,1,1945.59,1945.59
+bc1pfag0tg3rzu0nrnlsmtsmclz89thyewakqppg3vydu8s4k68heyqqqzrh5v,traced,,,23,,False,1,1,1988.74,1988.74
+bc1pglzd3tu2dsx8ycx9vvgn8zm4cxwvs0afhef4ahsekgph9le9pdrsy8f82f,traced,,,6,,False,1,1,49770.12,49770.12
+coinjoin:face28848b368518b61eee6626ac9c738caeba8bf84d9d88c94fa8ad3665be59,exit,coinjoin,"CoinJoin-like: 140 inputs, 290 outputs",4,,False,4,0,261967.82,0.0
+bc1pgzhjmd7fxy948782afe4g0yfvga8rul85acupr4lmmzuu8ec63uq5j7tqf,traced,,,3,,False,1,1,49770.12,49770.12
+bc1pjccx7f5fcxfjxj368lmgk4rh8f7uqz2evns2qlzjspx7vv8jcv8sxsx0j5,traced,,,4,,False,1,1,49770.12,49770.12
+coinjoin:4641a89ede73cadf36032abded98cb49f710a4755c84c6b190ae1bb029269c79,exit,coinjoin,"CoinJoin-like: 243 inputs, 336 outputs",5,,False,2,0,120850.43,0.0
+bc1pju9mfcm2xnp9lxurk8gqvykgvqja53kpnmhsquwp9mc8lqp56azqcljswe,traced,,,6,,False,1,1,10998.46,10998.46
+coinjoin:420ec6911e40526a8c80338f9e90cfa5012f578e5fa4ae27619e0cf4e0f29f10,exit,coinjoin,"CoinJoin-like: 199 inputs, 326 outputs",7,,False,1,0,10998.46,0.0
+bc1pkah47um66mqll5mfurnulez0vyvp7kxksmjlrr2ju47elvmy8m2sayhgkf,traced,,,4,,False,1,1,14181.34,14181.34
+bc1pkdetr9lkcf8ydns2luau48ea8sugutkg3e5kuctuuh7nvdutljzs2jkyye,traced,,,3,,False,1,1,28157.83,28157.83
+coinjoin:9d230906913ab9f8a58a1a8b66f52af56938dd5598077443e476f647c21d3d4c,exit,coinjoin,"CoinJoin-like: 184 inputs, 363 outputs",4,,False,1,0,28157.83,0.0
+bc1pklunjj8k9squ75dvx5w0shzvrpq4hg0cnrze005natfgvl64e52qvmrhyr,traced,,,6,,False,1,1,43373.32,43373.32
+bc1plceswj56yvmgnfreeydw0s0s8uzg293ksusja80sx9efwyfel98s4sud94,traced,,,4,,False,1,1,26125.56,26125.56
+bc1pm452r9jgay66pcy70l67s40mm0z57j52g2mect90p7als3spuqwsuptlsu,traced,,,6,,False,1,1,10998.46,10998.46
+coinjoin:6f2900d085462fce7e1bb0bbfe1dc6b126de02094c2240c607df7dc192230220,exit,coinjoin,"CoinJoin-like: 249 inputs, 421 outputs",7,,False,3,0,23985.66,0.0
+bc1pmd3rsk2g43rzhp6f8n6jlu9n6hj267acq46ly3qhxq85mej4q69ssr35vu,traced,,,5,,False,1,1,54216.65,54216.65
+bc1pmw6y93u292rtd9p0y46gfs43kp84v9hwhmygcjcnavhqtrh6tjjskelkpq,traced,,,7,,False,1,1,10998.46,10998.46
+bc1pn5m43svzqpwls4gy8lar02h65ceuwm2vahdyp0r77l7tk45vcxdsukr5vd,traced,,,11,,False,1,1,1988.74,1988.74
+coinjoin:4c3dff655ceef9ab1f865efb56315f08bf0382281a89e211b56e8cdf96cb268b,exit,coinjoin,"CoinJoin-like: 132 inputs, 251 outputs",8,,False,2,0,26607.940000000002,0.0
+bc1pns2c28xmcgxurkztkr5zy72kpw3t0zvny22jj2l8n8a8p3whwlrqvn3u7l,traced,,,7,,False,1,1,29861.34,29861.34
+coinjoin:5f20f3f38d93b0ee68c1580fc6533315b7cb4d844a08ee78183048eb3be9e132,exit,coinjoin,"CoinJoin-like: 157 inputs, 237 outputs",4,,False,3,0,192288.92,0.0
+bc1pnvkp074gy7hv82apg5qv25dhxr4tz0xhzgtz0s6ktsr55lr0v84spmp40x,traced,,,2,,False,1,2,62931.6,62931.57
+bc1q7d8j7w0n9a3nr7uts2r988a8sepgptnlsulqsw,traced,,,5,,False,1,2,11965.19,11965.17
+bc1q9055wmlu8s9t22wr8dq3mw4tv9y49fcsy3jmqx,traced,,,3,,False,2,2,59961.18,50966.34
+bc1pnyefhzp7c9kmpu2pa5an64qdatm58zcwd3aq7gu665k5wgnp8nasjdrc4t,traced,,,1,,False,1,1,80817.82,80817.82
+coinjoin:3a2dfd5ad0f453d5ecf2e2233e4a632fb1cd8c57588b1da15f904d38ec9b4c0e,exit,coinjoin,"CoinJoin-like: 197 inputs, 235 outputs",2,,False,1,0,80817.82,0.0
+bc1pq0vnwgeekvh9nj4qznqjuz2f07teflqc8l8knpgdcpyxu4rn2twqrlmy3l,traced,,,6,,False,1,1,10975.68,10975.68
+bc1pq4ahu4vjzfdem7xdfv80rrv6k29rt8rvlpccu8wpvfk0cdazw6pqz344d9,traced,,,5,,False,1,1,21498.31,21498.31
+bc1pqlzwa564tczu8ewydqum8xrhhz05dv3wxnxpja6klswswumxrzrsm7c6u9,traced,,,7,,False,1,1,24619.2,24619.2
+bc1pqw2vplqgeg5lrszl26t09pfz7l4r6lp2ygjnqymglx5kvva2ctrskfzp9t,traced,,,6,,False,1,1,31078.19,31078.19
+bc1pqzspwslzq7xpr74mq582zpzvdyzp2xhs5tp8yw3tpwzle0zddlfq89ud7u,traced,,,24,,False,1,1,1988.74,1988.74
+bc1pr2zpf9nrty3t2uxc8q4hn9ya47xsnnseg45e9k4m6z5fmq8ahtzqksctv8,traced,,,8,,False,1,1,10998.46,10998.46
+bc1pr6l3zfa5dv98p3qjtug9zejaz783y3rws9mxpz5ldftegh6gssdsng5j2t,traced,,,7,,False,1,1,40662.58,40662.58
+bc1prajue8657xqxvr2hddnaps944w3x2l952kn2rhc9qrtcsx3e9d4qcpcy2s,traced,,,5,,False,1,1,11817.79,11817.79
+coinjoin:bc610c23b3dd9a4a047887396d1167a078077e295a2ecd699b43bd940e150152,exit,coinjoin,"CoinJoin-like: 178 inputs, 297 outputs",4,,False,2,0,25133.28,0.0
+bc1prdxs5kka8perq82rvthys00sf0hfd3cumk0z90ukpudqj0fc92sszkfagk,traced,,,6,,False,1,1,14244.5,14244.5
+coinjoin:7487a6190b6585058807c99cf9b6a10f5396f6afa41e593ce4dd9b4e25996dac,exit,coinjoin,"CoinJoin-like: 162 inputs, 201 outputs",7,,False,1,0,14244.5,0.0
+bc1prxcuvw35396wjykue7w0mktjgp7hcc3wae2vs92d4nm2zl8d7j3q8ac6hu,traced,,,5,,False,1,1,9943.58,9943.58
+bc1prxmpluc46tdgs2mxwq0jqsh8v8lmu5qrxeewgesxtvw4hcucy5rqahtsf4,traced,,,6,,False,1,1,70930.37,70930.37
+bc1ps3leg3qq7gnf4n6vgec77yyhlctzsczhapylv6ngcy9ww3r8s0ysh73a76,traced,,,7,,False,1,1,1988.74,1988.74
+bc1psgpt2pr2xc7r4nvqgsq5a9jc7dtprzvgnr3k5s8mkfy32hlwmhrqzygq23,traced,,,4,,False,1,1,29329.24,29329.23
+bc1qf29fdc095zzv2n0hu3yfkrj9rxl4sn79hn4mwq,traced,,,3,,False,5,36,225693.62,202795.4
+bc1psqef034z6pfx82g0uzzqwpmajlugvpj98pte3hmev3h3us6m23xsj60jpu,traced,,,4,,False,1,1,16412.8,16412.8
+bc1psqr79kvnk85smjmd96hcqqxf0fl4uprt8n6m28j5f3k9mrhwqlhq7u4ecj,traced,,,4,,False,1,1,16515.79,16515.79
+bc1pt2dymlfhmcewdwq7vqetemfjk3wps50nfqrvxk6w2fv64hyj4pkq9h6sj5,traced,,,7,,False,1,1,14244.5,14244.5
+bc1ptgp3zedf3n5elaclhh7mp8quc74w6pmgyphmde078q50sqwg3x0slnm7c2,traced,,,8,,False,1,1,14244.5,14244.5
+bc1pth5u3pagvgh0g7r6734rkduzdxrnzzue7cpdje7eeky8a00sge5s4w843f,traced,,,5,,False,1,1,10998.46,10998.46
+coinjoin:e68eb8ebc76924fa0493d23b5eab832a02ed7a2d51246d2b62d9debaabe079fd,exit,coinjoin,"CoinJoin-like: 178 inputs, 288 outputs",6,,False,1,0,10998.46,0.0
+bc1ptx4s42ll5gy93a3pk2ztkvl04pff4chyvswwqga94chz03pmwtjqs23x9m,traced,,,4,,False,1,1,24862.55,24862.55
+bc1pu952dsutaey32hye4h0jqxs5azc99tk76e8lyv0plk4f0h4cafnqud4axu,traced,,,7,,False,1,1,10998.02,10998.02
+coinjoin:c2128f3e8f2ab77677aeb5d987e44a19816a8cbdb2a8a42948f585468b49f951,exit,coinjoin,"CoinJoin-like: 198 inputs, 352 outputs",8,,False,1,0,10998.02,0.0
+bc1puetmywy9vmtfq797lwf52asgvmd0sgj9puh7psmptur5ky0uru2qu92lcs,traced,,,4,,False,1,1,14244.5,14244.5
+coinjoin:8f45979c6d72c5255772c0fe047eab4a585457d8f3faeff7e6e37175ead04927,exit,coinjoin,"CoinJoin-like: 169 inputs, 223 outputs",5,,False,1,0,14244.5,0.0
+bc1pup8yp30n74ker5u7pfulgahvl7q46sdpdn293lpc54xw96qjzhqq7wge7h,traced,,,1,,False,1,1,81823.56,81823.56
+coinjoin:70f48834fb2723891415c58ada15ddbeb049a4b099d12452a281a9b3b77364b1,exit,coinjoin,"CoinJoin-like: 166 inputs, 212 outputs",2,,False,1,0,81823.56,0.0
+bc1puqcl9w7f9d8pn3dy8rpxkwlhvknc2zhmpea26f8jw8ruhn4qe0cq5kxd3j,traced,,,8,,False,1,1,1988.74,1988.74
+bc1pv63lguzx88n62zv2dg3dtljxdz95wm5pfq5xsyem940elrzdxewsnc5cmz,traced,,,4,,False,1,1,71080.31,71080.31
+coinjoin:2bdedce05d7e183b536353f42f7c34fc5ba4317e534b585c7522925e39b1d972,exit,coinjoin,"CoinJoin-like: 222 inputs, 304 outputs",5,,False,1,0,71080.31,0.0
+bc1pv7m5824cjx9vdn7esufe4azdyctucxpm2uz42ejlydgs0rq6ar3sm66ann,traced,,,5,,False,1,1,71080.31,71080.31
+bc1pvdzy9p9eetr2h8a80nc98zpfk8yaumxp4ep7za5m7rcrdqmjp3tq60dkye,traced,,,8,,False,1,1,20158.99,20158.99
+bc1pvwephsddna9zwxy4cdg940auhyq8tkl2xw89y9y6sqhu00gfxf6q4vaavx,traced,,,3,,False,1,1,17417.04,17417.04
+bc1pvweqtu5ndasscv7fvjcevaalhrd65nntcvwhqf7p6ws535ulruxsdynhdl,traced,,,9,,False,1,1,14244.5,14244.5
+coinjoin:563a276afd6b80959c2dcdc0115a5a8b32f41631b93c43fbdfe7d4d5cfee0fa0,exit,coinjoin,"CoinJoin-like: 302 inputs, 456 outputs",10,,False,1,0,14244.5,0.0
+bc1pwtyrxmnp0memsx8mppgjxhdwe2vulq8cjrmgek8f3j5fuwqeu85saz7eur,traced,,,21,,False,1,1,1988.74,1988.74
+bc1px7pnqwe7l35gfggxd74tg6uranfzyjk38gjlwkmyxxgenklven8qm8d94c,traced,,,5,,False,1,1,14244.5,14244.5
+bc1pxgef3l6ptzhnznzdzr27j40r4qmrzt83edm9j6wk803ssj9c4rpqq0z5mp,traced,,,6,,False,1,1,17416.78,17416.78
+bc1pxskurdkslgfl3rvxeca8wtx39228wdaqk6lyl2cckjtk3knhpt7qju0620,traced,,,5,,False,1,1,27786.55,27786.55
+bc1pxwlq77dy834hjvfanrn8akrm96xun7fsx33fugmhavnutt4t862qyl2y5s,traced,,,4,,False,1,1,60607.75,60607.75
+bc1pz5wtwa6kal7lzrazzlfan92d5ka4rccq2qt3msrs54fhwuzuezesz9gd6q,traced,,,5,,False,1,1,70930.37,70930.37
+bc1pz65zwqre57d5yw682a52n6cd83v8avz45kwg36zlcwyu33senylqyfjn38,traced,,,5,,False,1,1,49238.4,49238.4
+bc1q06pwycdv2ammqlejqxvhgmjg90ntu2guj8pxnn,traced,,,6,,False,1,1,47286.37,47286.22
+bc1q0a5vtax70ef5thrq6wa0njzcjjsugf653nadvk,traced,,,3,,False,1,1,54142.53,54142.53
+bc1q0hnt5w4fcnfswum7uatlj2qkqwr95l76zt5qdj,traced,,,11,,False,1,1,14865.09,14865.08
+bc1q7e3teley3uyz5ttw09p28rhlnzm9aesyejqkck,traced,,,12,,False,1,1,14865.08,14865.08
+bc1q0p2c47yl2s760vgs9p03nttgws8muzc26z6ynf,traced,,,2,,False,2,2,26503.99,26503.98
+bc1q2desq2rjx3x58376tpns02mc9anhjpkahgvhc2,traced,,,3,,False,1,2,24563.48,24563.46
+bc1q4ecx5642dwsuewcqwqycvpprzwpxazajeszspq,traced,,,3,,False,1,0,1940.5,0.0
+bc1q0xrz60clw95gkjdrmans0l27g4z4hhp50c4js7,traced,,,4,,False,1,2,99450.12,99450.02
+bc1qa0r2qsn3d6lgc2mseaq3wz8jyml6ku6yjr4jea,traced,,,5,,False,1,2,74587.47,74587.37
+bc1q26zwe8uculelyy5kw3h6ug69ur23pr4f2ma7wn,traced,,,9,,False,1,2,44639.75,44639.740000000005
+bc1qkn58t2uknlpz0h5kef2v8cps2tem4jre2crp4l,traced,,,10,,False,1,1,14865.09,14865.08
+bc1qwy0f2atjed7m7arnwhec0zlarwlqljeuvqlefc,traced,,,10,,False,1,2,29774.65,29774.65
+bc1q27zy9mwl94308zr96sp49heka57lc2m5lhc3hq,traced,,,1,,False,1,2,16495.38,16495.37
+bc1qmawttyl2eulsguhglygflvx8ccv849xhcaky4e,traced,,,2,,False,1,2,16127.78,16127.769999999999
+bc1qq3vq67nt565u3r7zs0utplyzj9ecefvzwunned,traced,,,2,,False,1,1,367.59,367.59
+bc1pk66rzg0d27ah2wy2pxs8csasyllwu5255nyyenu984m8unz5a73sa7e50k,traced,,,4,,False,1,0,7369.04,0.0
+bc1q5dz2v2qugxfd2s0zhr4xt4a2rmq22ncm5s2fnj,traced,,,4,,False,1,2,17194.42,17194.39
+bc1q2hhyfpwhxqnr5x7f2nxmcyvzjwklrwefn0p2yd,traced,,,2,,False,3,4,283705.71,283705.48
+bc1qjga8c8fu4x9lf4ykd4c7mn600j6levq7xcuhzy,traced,,,3,,False,1,2,42543.99,42543.95
+bc1qqxedch6el5k5muuuj4a038uy84ukeqcs3cga8d,traced,,,4,,False,1,2,189147.47,189147.28999999998
+bc1q338phvgjgzzrytmkr7gy4ak84gm7xgqxvkhlxn,traced,,,7,,False,1,2,11128.73,11128.689999999999
+bc1q5spak4ppt06khu6h9jqsx3mp3xq2thw7qf48fw,traced,,,8,,False,1,0,5436.71,0.0
+bc1qp8kfkchvrt3z3qjkthlsamlskjsxvyy8ehhjmm,traced,,,8,,False,1,0,5691.98,0.0
+bc1q34qxx6ew8dur42nw92stagq2ru9gk30h6p6gey,traced,,,3,,False,1,1,13315.49,13315.49
+bc1q35fkumzwgd92ar6gsf2jnlyfg8n2zr9lp42smy,traced,,,15,,False,1,2,30505.31,30505.28
+bc1q49rgknpmuln226s432gpgpquhcyfqmr8dt02ay,traced,,,16,,False,1,2,25068.57,25068.53
+bc1q7fxy4pg4r4e29ytkv7cem0h00tcws7k0r3vpgz,traced,,,16,,False,1,0,5436.71,0.0
+bc1q36kzfaam4dtyt45v6a00gs7f0jma8esy8evar2,traced,,,2,,False,1,2,33727.78,33727.52
+bc1qla0ve6kwnnkjjak87jgl6r3tqecfusxeqjf5n4,traced,,,3,,False,1,2,23609.19,23609.16
+bc1q3a3trfsew3lj8m7mhncs4v2lzkqtv3c49zd2j8,traced,,,6,,False,1,2,53441.41,53441.37
+bc1q4tyah6a0k6epyxl7hcpua8jncgd6fy704lepqx,traced,,,4,,False,5,4,107052.87,88052.8
+bc1qqtf8xcd680n3j8gms3lkapjnh9xfhma2rsqve2,traced,,,7,,False,1,0,8801.47,0.0
+bc1q3ed0rksnsze0x5cuqvf0x0wehxgkp74clf6kxm,traced,,,0,,False,1,1,29520.12,29519.85
+bc1qqjvps2qe8tva6zjev0un4qrwhv62pxghgnj9we,traced,,,1,,False,14,6,3879640.04,3879629.73
+bc1q3v523slgr4kpx7vymq4crgypmj9wn7dcqc8hf8,traced,,,3,,False,1,2,29830.72,29830.690000000002
+bc1qy2jyuwxwvq23zzl40z43av9gv9r5hlz6z4c6uw,traced,,,4,,False,1,2,19887.11,19887.07
+bc1q3vg4krmf5lsmup2tdntqdwadpy9s0s3ex6dmzs,traced,,,0,,False,3,1,247950.12,247949.75
+bc1q523lnrhg8q80qx5ncpu37l0zk22kjy6w7lym07,traced,,,1,,False,1,1,247949.75,247949.75
+bc1qpa962tjf4p2rvjc2z0ths5n0w5j4l3pydzfege,traced,,,5,,False,1,2,30429.18,30429.1
+bc1qsuwmy5zz2gdw9wyggczmd4772x4fa3nwexwx0n,traced,,,14,,False,1,2,35942.05,35942.020000000004
+bc1quxkl83qvgc6lar48sjnd25tf00j3d497hx58ru,traced,,,14,,False,1,0,5436.71,0.0
+bc1qxwe9s0wpn3d28u5x0gnavmftcrd73y7zldxdvk,traced,,,5,,False,1,1,10873.42,10873.42
+bc1q3zctfkmq3yuzhg9ps7vte9fkfwzsvy32r68v9x,traced,,,0,,False,4,1,94515.5,94513.18
+bc1q82cksuj36wfc2khdpmhlk0szxv7u8fe894t4zw,traced,,,0,,False,7,5,264289.25,261021.18000000002
+bc1q45plsx647zsyh7gdefhrspux3ptxp95qg5nhkg,traced,,,5,,False,1,2,16544.79,16544.760000000002
+bc1q60ezq4wfg2uukg9u4gtyt6kluyudgdmwualf7t,traced,,,6,,False,1,1,4726.97,4726.95
+bc1q635a8q88s7l7vj6yd36hg4an9arvkml87l4w58,traced,,,17,,False,1,0,5436.71,0.0
+bc1qlmke3xp5u8wl8a6vfcqr9prrs6vqgema3psq4h,traced,,,17,,False,1,2,19631.82,19631.79
+bc1q4azjywmrr9fws64cau5snf27qqxuyrdpgdc0m2,traced,,,5,,False,1,2,127943.91,127943.69
+bc1qrac5xz50c6gfa78evqrwgejyd4tr022x2exrjv,traced,,,6,,False,1,1,56863.38,56863.21
+bc1q4e94ha09aux8qwcydwudrgegk63r4zeycw7xkx,traced,,,1,,False,3,2,426481.89,426481.83
+bc1qh9svjj208esdcj2ntdyz4wwjhtdkcquylra43r,traced,,,2,,False,1,2,284321.26,284321.04
+bc1qtdppqa5vxkrt3t83ue54gx448v6yk8ad2fq3pt,traced,,,2,,False,1,2,142160.57,142160.53999999998
+bc1q4lc48selfgn93mhdhfhqzualddx3edve7ag8zx,traced,,,5,,False,1,2,10700.69,10700.68
+bc1qakwgms8jrl0dyrxgl4vkhpqmvtyx0z92glgg2u,traced,,,6,,False,1,0,8755.09,0.0
+bc1q4ld540wajnsgj25tx3gsgggrj75ul4na938nk3,traced,,,1,,False,1,2,398160.96,398160.92000000004
+bc1qm0fll4aujwwd3yv4l7uj28mjvd6sdxnpdwdkjg,traced,,,2,,False,1,2,199080.44,199080.33000000002
+bc1qy0cmk9ssue57kkdgwu7dpsvxh7wc32nk73ky6j,traced,,,2,,False,1,2,199080.48,199080.33
+bc1q4nae45uh69vgy4w7v0rm5tx63uc9kve5vsjsar,traced,,,2,,False,1,2,55052.63,55052.590000000004
+bc1qg3tf3ea7xnr9nstq5fvnmztj3la3u52uwe0xu0,traced,,,3,,False,1,2,38536.8,38536.76
+bc1p86fc9c4c6zhgj6eq0t4mvym7ktxergxpdky0ryu8vwwnsuzc2c9q8wm3g3,traced,,,7,,False,1,0,2593.8,0.0
+bc1ptxm00hlqtgp0k27w90cgxqpet3lel7sezd978jd023hjweyug0qsvpzuqw,traced,,,5,,False,1,0,1631.86,0.0
+bc1q9wqgt80fwrk8d3vw6f5l69qq5r3pchql5znl3d,traced,,,6,,False,1,4,75846.22,60241.88
+coinjoin:a71545036e51541f979c12d6a6a58d338b030ab2635e58c89b073f9e9d8b902b,exit,coinjoin,"CoinJoin-like: 329 inputs, 370 outputs",2,,False,1,0,247949.75,0.0
+bc1q5cj3mr0mrlkdc6e5ut3fnxuaal2fg2gtrlaz4k,traced,,,3,,False,1,1,13315.49,13315.49
+coinjoin:a627192f970cdacdcd0bf6a13ac388a9bd6faf35795b73564951db099c175735,exit,coinjoin,"CoinJoin-like: 177 inputs, 310 outputs",4,,False,2,0,26630.98,0.0
+bc1pnpn95mshwunpny2depmfgyym922c0p24c264mk625yr67lvq3dmqactnm2,traced,,,5,,False,1,0,7369.04,0.0
+bc1qsm4wvkq4wcyug3qvxnftz3atp9y80f3mm3samt,traced,,,5,,False,1,0,9825.35,0.0
+bc1q5kl826434c69m0d5u8j4tqeh0yqwjhjkjvp9sq,traced,,,3,,False,1,2,36473.93,36473.81
+bc1qqtxxlk7svkqvjsj52gte8xk558au02029uxudw,traced,,,4,,False,3,2,107491.54000000001,107491.45999999999
+bc1qrav9ypa5ekj7fygv34sf4jkymzxfm8w4txdm2a,traced,,,3,,False,5,1,2132.96,1692.3
+bc1q5lz50e4g0wukchpjhaqv9nvmm6xk7wfftv7f3k,traced,,,3,,False,1,2,216866.58,216866.42
+bc1qv4g3es9gk48ux8dlatgcswsvvvxa55m3fvg8ee,traced,,,4,,False,1,2,151806.44,151806.28
+bc1q5prm6nxzkzy893kt0rc3wlcxh7dyvh4w9edgfr,traced,,,0,,False,1,1,11437.61,11437.61
+coinjoin:559d02ff3c01b78d8aa4803e256a38af61f4062419b087d10440cec79ee4dc01,exit,coinjoin,"CoinJoin-like: 189 inputs, 201 outputs",1,,False,4,0,282961.39,0.0
+bc1q62n2nez6xcypcmwtlygu6kp0l0ktn6dguppqgp,traced,,,2,,False,1,2,253570.74,253570.52999999997
+bc1qkhagq5cdnpg70zq5es99uey6e32q6mp9rah232,traced,,,3,,False,1,2,36703.95,36703.89
+bc1q62ttdcvavxmhr343dxjqv7jaauv6wfwv49tamp,traced,,,2,,False,2,1,10414.27,10414.25
+bc1qrt23nm56nn8fwjzqqat53h0xr8ephqtrn3zd5h,traced,,,3,,False,4,2,22047.12,22047.11
+bc1q6a05j5lp74rk24gu3enfag8hj8acazcjwq5le4,traced,,,3,,False,1,2,14591.89,14591.880000000001
+bc1pm43daft6un4jlslsk3qw0xug7ym6pwleau3gxlcjqzgqhn79umdscult50,traced,,,4,,False,1,0,1945.59,0.0
+bc1qrkj4tfkg89tptn4tdataydr0m66nsz7ehf8m4e,traced,,,4,,False,1,2,12646.29,12646.28
+bc1q6dpwxcuk7ny8qfnxpq5juxtlq5248mgla4ncz3,traced,,,5,,False,1,1,17416.84,17416.78
+bc1q6s9g466f5xa0dqd2uzsr4vffcrhvz9l3s5ggye,traced,,,4,,False,1,1,19952.28,19952.27
+bc1q704ak5tqw547nql6m65rjyaqgryq6h54d6ks2s,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,0,17,0.0,1310043.39
+bc1q0dp04uxz7ld03nldxttwks7tsq32n695mskr5y,traced,,,0,,False,3,0,20191.190000000002,0.0
+bc1q74mszd7kvr8wpj07x75f62zd9hd6s5kuzw9g4s,traced,,,0,,False,3,1,648871.98,648870.38
+bc1q8x70u6flzfpxp36cpc6gsshqhtnalgmkkq778j,traced,,,0,,False,2,2,164422.77000000002,164422.22999999998
+bc1q9ex0zzdv7qxae6kj70dyapcewsqm9pjwaszmwn,traced,,,0,,False,4,1,558237.8200000001,552113.14
+bc1qah90uu0pkh5zqnmrf08eulyw5hcmm5saa8cam4,traced,,,0,,False,3,1,315549.65,315548.85
+bc1qdqpznnf85lr6jfxdmtfpup6h96rczenw4vyenc,traced,,,0,,False,5,1,622236.27,622234.4299999999
+bc1qdylx7wn3xcwn965svr6zqlwd3yyldzeuzj36gf,traced,,,0,,False,4,1,436042.62,436041.25
+bc1qezcf3qqgfad366k3kfu95pdn8p9fjnxmdeavy5,traced,,,0,,False,1,1,71902.55,71902.55
+bc1qfes5d8sfrrdgepz4nz4zhu28ekm5zkxktjd5cg,traced,,,0,,False,1,1,78572.29,78571.44
+bc1qkdpvuvc8q6t2xrs037kg8ecgtmqg22fd8sq0eu,traced,,,0,,False,1,1,79469.08,79468.9
+bc1qmnslcwllmq3ttfrt0eftsmsf7m0sj5d33mkzv6,traced,,,0,,False,1,1,50448.74,50448.47
+bc1qtey9rtdavyuaytl7wyc6pppdsgrhxp8wdp3c6x,traced,,,0,,False,5,3,209300.59,205832.25
+bc1qtgk7s4t5m04h2dxgzedey9gzvp50rwpzj35vqs,traced,,,0,,False,1,1,35360.37,35209.91
+bc1qu0xy0zx9kn8r6ymajen2fgyzr62azlg3ayu7jr,traced,,,0,,False,3,1,74468.91,74467.15
+bc1qy7m4hjhswv0qarey7nycmufjzedhdh6z595aef,traced,,,0,,False,1,1,33602.13,33601.68
+bc1qzp7uyj2y9g9hjqc7g8wplad3vgksjlaxdt6zfu,traced,,,0,,False,3,2,79612.08,77454.38
+bc1q76ge6d3yf53uavd3hgkwzm9xec7ppc82lrmscn,traced,,,0,,False,1,1,79626.84,79626.66
+bc1qwh9qvk959njratsssrfa3a4ncv78jdg2phv844,traced,,,0,,False,4,2,313272.62,313271.37
+bc1q5557h3qx9sguwhfr7agpw75pz03qxcecd8xny5,traced,,,6,,False,1,0,8079.83,0.0
+bc1qxmqc9d2qlvyg70hnptsyze0wcjyt2ahd8kfq04,traced,,,6,,False,1,0,3885.34,0.0
+coinjoin:8c2036ae4cfaf486f9d246bd3688d60fcee872fe986b7c662e4bdcb7a058a1d3,exit,coinjoin,"CoinJoin-like: 144 inputs, 199 outputs",13,,False,1,0,14865.08,0.0
+bc1q7wrfe3v4ptc8r23nsdntqqlq0p6tc68v4ernyw,traced,,,5,,False,1,2,97589.63,97589.47
+bc1q9d08f36uk5emr30eajpsl8lz74kgatj69r9wef,traced,,,6,,False,1,2,54216.15,54216.0
+bc1q7yufa39agr3aes0f3g40s5gln4kfuzs305rtdk,traced,,,5,,False,1,2,85993.15,85993.07
+bc1qkslg7ugp33k720qtdhmkp0p87r7ens5lgtr05t,traced,,,2,,False,2,4,59059.85,52989.96
+bc1q828qwk38zen7ytx4ev4pk69xg7w59m6dw24svz,traced,,,2,,False,1,2,11418.44,11418.42
+bc1qmmv80733tppjkn6kjxtqg4qhp8m3hvpze2h8gm,traced,,,3,,False,1,2,10411.23,10411.220000000001
+bc1q9j296zuazkj9zh3nyq4d432yhqjvykp8g6wxry,traced,,,2,,False,1,1,40840.26,40838.78
+bc1qhr9jf50sugs74ykwczud6yr982hupwyjxagu3w,traced,,,2,,False,1,2,128134.85,128134.73
+bc1qpfcke8fufxhuxglq8wg6c5wayapwm2x7qckh6a,traced,,,1,,False,1,1,1.48,2.4
+bc1qvcm6grwn84nm5ap0yd7ck3mjujtqcx8f92pwm3,traced,,,1,,False,2,2,106381.78,106381.75
+bc1q8429ezw27wne3z0eurr2d4l6t8nfw6c0ydq9ls,traced,,,0,,False,3,1,94381.22,91097.34
+bc1qvsev7hkq7pnfmakq8uv4smhscjrtrc7u957lw6,traced,,,1,,False,1,2,91097.34,91097.17
+bc1q844l64uwe7eg3hdwjup9560qpqm5x50a96k74s,traced,,,3,,False,1,2,124312.76,124312.67
+bc1q89ul3duplf2tz3zsfnscpmf0qe46jh4hl4csvr,traced,,,1,,False,1,1,74467.15,74462.52
+bc1q8a2t0cpj7s97mr2vw634puw5z432x230z3fhzp,traced,,,6,,False,1,1,14575.39,14575.39
+coinjoin:f3c5924b7b99ca536e3b600998a5a3d71cd1de6463326715d09c3583a1b5a8be,exit,coinjoin,"CoinJoin-like: 119 inputs, 171 outputs",5,,False,4,0,50966.28,0.0
+bc1q8gx7p84zlzcq07uefwnfkc8yfrdnww397yeu7c,traced,,,1,,False,1,2,25528.05,25528.04
+bc1qxqgcqu4z0c7zeuarsvhdc8yflt623ea7r5dmkq,traced,,,2,,False,2,2,146646.2,146646.12
+bc1q8lfh59ylyhhumtf5nrc55tshvxg42gen5266ak,traced,,,1,,False,1,2,342835.46,342834.23
+bc1qga2v7x8uh7g0lmgzd3kff4a23q3mukejm8hept,traced,,,2,,False,1,2,238500.0,238499.78
+bc1qjthngayx63fg6qal23yw62k5qxx68t9qgzsr28,traced,,,2,,False,1,2,104334.23,104332.65
+bc1q8nt2lkr2ux9hml2teradyq0489mlfh4xd86m8h,traced,,,3,,False,1,1,108285.05,108285.05
+bc1q8sclxhx77c7aymnhkd4a98g3gzu2nw466e3rdr,traced,,,4,,False,1,2,99539.94,99539.78
+bc1qrf9s0eal3jgus3cxdm662n2p894auv6fz3jzef,traced,,,5,,False,1,2,79631.73,79631.58
+bc1q8vgm60tj9wwrh3t87xr29tad774kqk8x49m57n,traced,,,3,,False,1,1,108285.05,108285.05
+bc1qeawg5wjcw6mhj9gdhev5pamafru4euytp9as3s,traced,,,4,,False,1,2,40021.71,40021.68
+bc1qnjmly50ev2fyzv20jh4e4mcjz555p2lamac98z,traced,,,4,,False,1,1,10944.63,10944.63
+bc1q93074zamdfuqsteqn54fr3cm8z59v9hzf8m3ll,traced,,,4,,False,1,2,13490.83,13490.8
+bc1qx9ttlvzntfu7a8yhmek5eeznugzgxtqxc2mmkr,traced,,,5,,False,1,0,3372.47,0.0
+bc1q960ntrqq0um794qkyt5uzjsv7ymulsvfm0pgr8,traced,,,4,,False,1,1,14078.81,14078.78
+bc1q99v4wv7pmd2d3z4ky26sm9f00qqsamfh5trwlu,traced,,,3,,False,1,1,13315.49,13315.49
+bc1q9aeqggswz3wtgsc708lpd5wr7u2amyaah7ukup,traced,,,1,,False,1,2,61613.56,61613.53
+bc1q4a27xjvmx00tg6cj3caas3pnxq74fy6cmewjfd,traced,,,2,,False,1,0,6560.9,0.0
+bc1qmn3z39g5yycc9wwt6gm82pryue97adjjuagjkh,traced,,,7,,False,1,1,13553.42,13553.34
+bc1q9jpkg9stjewrveky98casv6ccceqx37hxmg2qk,traced,,,3,,False,1,2,36585.6,36585.57
+bc1qp6gegunvfv62mjxmf9ydwh8hfzjpdf7qazejtf,traced,,,4,,False,1,2,25609.89,25609.86
+bc1q9sxrzfyw6s0fmgcexhj2t5tt8fd6t50frz69vd,traced,,,7,,False,1,1,9786.08,9786.08
+coinjoin:60293327ff87bc9c0e55ffeb2312012b7b427c38c983aa19563126e7cf9f261b,exit,coinjoin,"CoinJoin-like: 118 inputs, 266 outputs",6,,False,3,0,30173.739999999998,0.0
+bc1pu8zxcufr5jflenvp5fhgrz9cesah7fpamwhcj5cl5allpmvaq25qvl5n49,traced,,,7,,False,1,0,5625.98,0.0
+bc1q9tv8f0tza9tcde2pj0ep5yj6p34242fhdjpqec,traced,,,7,,False,1,0,3990.46,0.0
+bc1qu8h5vw6fmfpxddz8fzehx39eslaa6srhwes433,traced,,,8,,False,1,0,5985.69,0.0
+bc1q9y8twkhsjjtstjv74n6wljt0jhftnqzrv8suz3,traced,,,3,,False,1,1,13315.49,13315.49
+bc1qcgnledk805eetsxvve59gjkzw8z93gnauvehpq,traced,,,6,,False,1,2,43509.18,43509.090000000004
+bc1qa0thyd82hs6k94lu3gmf2ya20v8ks2z3qgf6hh,traced,,,0,,False,1,2,473231.86,473231.31000000006
+bc1quxxxd0390797sf49all5s4ght725flumdr40aq,traced,,,1,,False,1,2,75070.35,75070.14000000001
+bc1qa2y6p2skafdrme0m5ra04e3m9pdp5fu76ysmu5,traced,,,0,,False,1,1,64488.08,64488.08
+coinjoin:6467c45e55230e58e8c14207ea3ab4595fd0ec651a3aff19cb93658e1da639d7,exit,coinjoin,"CoinJoin-like: 171 inputs, 216 outputs",1,,False,3,0,147953.74,0.0
+bc1qa5n7qryprtttd65nm4tjyq4gkvnglf79t92dxr,traced,,,0,,False,1,2,137359.66,137219.85
+bc1qpgugetz2pks6rcnappqvm833vue8veslk5evf4,traced,,,1,,False,1,2,51198.93,51198.9
+bc1qslsep75r09fku2jevaeec7q2e7q6gvxlsnsaql,traced,,,1,,False,1,2,86020.92,86020.89
+bc1qa6kflmvd365njnmmytfze4x5mht7zv65073p8p,traced,,,1,,False,1,2,222600.0,222599.93000000002
+bc1qf4q0nclcy2gldfvz89n65g3j8nllm82fexmdrf,traced,,,2,,False,1,1,185243.7,185243.6
+bc1qtltg6ls330xukryjwd7e8nj8de45xu3h3s2aww,traced,,,2,,False,1,2,37356.23,37356.2
+bc1qcd46f5jn29d9grcyvpe74vanz952u8zdt7zh97,traced,,,1,,False,1,2,39840.67,39840.619999999995
+bc1qf2nn5kxl7cz4vsyjqlgg4aj3gmmxl67ma5wufj,traced,,,2,,False,1,1,66.28,66.28
+bc1qfsd0nctkrerdd6wet3qll9prt0uq4l5cae6jww,traced,,,2,,False,1,2,39774.34,39774.3
+bc1qcd73spuf64g7q4rcdz0e58h8egsv67kdj4mhqm,traced,,,0,,False,1,2,207670.19,207669.63
+bc1qq4ez63ttj898vmgmfk9vtsfqrkl3ed7xurq3yd,traced,,,1,,False,3,2,4094.2400000000002,4094.1800000000003
+bc1qrh22degru78drtxlnzvyw7vyyejyzec25jxfgd,traced,,,7,,False,1,0,6215.26,0.0
+bc1qch8389gqzzgs8mrvp7rzlvp3krj783vmgczhve,traced,,,4,,False,1,2,43542.47,43542.4
+bc1qcplducz7g99c2avwhhfa0gw88t360rep37v400,traced,,,6,,False,1,2,20914.86,20914.809999999998
+bc1qczac6l6rku03c7ha95j5x97np4nt6jja467ewv,traced,,,2,,False,1,2,70394.59,70394.53
+bc1qecvsvp5gpq3vp4ecywsj56k7xqw7azts0zesnf,traced,,,3,,False,1,2,42236.7,42236.64
+bc1qd5gsu875lekewcel0p6wvuev25ynn7ee79g3lf,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,0,12,0.0,797423.48
+bc1qkdfgpe9avpkrlz4h3xdlh80kg0wegs6ks3wxcu,traced,,,0,,False,4,5,195856.56,188228.69
+bc1qnzc3ca5lsql9jfj9jjg3lhw3xr4aq6xy3nxx33,traced,,,0,,False,2,1,216458.91999999998,216458.38
+bc1qvtare2u3dy6clzv6jgplyxdyxpjqyvrretg95r,traced,,,0,,False,4,1,629037.09,629035.61
+bc1qymu6yudwuqem8pcggvyx5qepemunu4fd2yh5j5,traced,,,0,,False,4,1,175333.99,175327.1
+bc1qdfddw45va6d0m4hy2hxf54rh8c58zd64c2k9wx,traced,,,5,,False,1,2,29077.05,29077.019999999997
+bc1qeg5lzwm5dh0c6qsgx5jeze8vrjmt95q60p3mgz,traced,,,6,,False,1,1,14501.63,14501.63
+bc1qdhqr97zuynhaler7eazktj0zzp5xmaxr7n5hh4,traced,,,0,,False,1,1,23789.49,23789.14
+bc1qdlvpjhjxwn8u9zyn782t472rz4eumdm9slwzzy,traced,,,0,,False,2,1,156594.79,156594.36
+bc1qdy94tvepnqenyukcj0xjccvhctu78lkrxrd34t,traced,,,6,,False,1,1,40404.71,40404.58
+bc1qntjjxl0a2y9pkvjst4crwmht5aatejexpchywt,traced,,,5,,False,1,1,10944.63,10944.63
+bc1qel0kyxdzdrf5ya8qg036g85v46lvud6fl77pl2,traced,,,6,,False,1,1,29861.46,29861.34
+bc1qercmknx0hhfjn086xqmkzemal0effg542u0auh,traced,,,1,,False,1,2,131532.5,131532.43
+coinjoin:83fc692fb7e21562f712872481ccac3ebe21267152ad4c8fc7ea54f8bcd8122a,exit,coinjoin,"CoinJoin-like: 197 inputs, 244 outputs",1,,False,1,0,71902.55,0.0
+bc1qf0pc3mws4elq9pwfz4wqeapvq6ywtm80l7hgs9,traced,,,4,,False,1,2,20413.2,15180.62
+bc1q6g04m2pvj03m5sfrumaega5fec8tcxqtelcrzj,traced,,,5,,False,1,0,6185.82,0.0
+bc1p5rh0vzcpw8qangamwe24z3xw5xpxh44l39m4dp6zxzwjagwtrfvqhr9yt2,traced,,,10,,False,1,0,1988.74,0.0
+bc1p6mx60wmapdqrzp5z3et9cas7tz3py2e4fehspt43znyzwdwpj72s74p8yc,traced,,,19,,False,1,0,1988.74,0.0
+bc1p7u6u37887sw5r7dzpf73lgwgu4av7pgg2q3srndcwhc42etw6hhqawvlnv,traced,,,4,,False,1,0,1988.74,0.0
+bc1p92qtq0pvdhmr979pt2f6ph9wv7j5zzsf9t6lzczcvpf440469r9qf2m7nh,traced,,,9,,False,1,0,1988.74,0.0
+bc1pal6t3hp82n6qhs0shfhw9jqn3a7gmtxc7p0xjzshl5v6f45rhlcs6z6m2l,traced,,,9,,False,1,0,5865.85,0.0
+bc1par5jz9j26tqu43fgznh88a2fhcqrwee45j5t029zup6jgs5923xqydatfx,traced,,,17,,False,1,0,1988.74,0.0
+bc1pay9y7tr8x0092yahnzx4jnq7dt9qvsqljfgvn0jhvawfut5a7tqq9udn0p,traced,,,12,,False,1,0,1988.74,0.0
+bc1pc9yn8an25kp0tsn9zq3ajxkjtxhfmk4a4ck3kfkf6k95fnqx3hsqh8kx44,traced,,,7,,False,1,0,5865.85,0.0
+bc1pd3s0yvrvzqd80kfnn84m3aqrh8lsrvw0x7dpcz6ty8697m3ze07q5d7c82,traced,,,14,,False,1,0,1988.74,0.0
+bc1pe2pkrcag4vt606k6mt9nae5dum9ym3vhrn0n2x2w2lr8kakduwlq0d4rat,traced,,,6,,False,1,0,5865.85,0.0
+bc1pe7acu476nvtresyl44z032duppdlfaugvsc8d0ahnhp84nl4wgvqk9z3q5,traced,,,6,,False,1,0,1988.74,0.0
+bc1pff63lhdusj7hav2d2q4zqkufull36jqr70vqtegruvqj3pk8sxzqewdqld,traced,,,15,,False,1,0,248.59,0.0
+bc1pq72rt478j8t6rlfs60kz7cmvfdfet6qf2kh944lq86z5h4sxuj0quml67q,traced,,,20,,False,1,0,1988.74,0.0
+bc1psszymgd3erguc9xdue7veanm5l25pzrfl5d695wytg7jf8q0lhhqw9l2cq,traced,,,22,,False,1,0,1988.74,0.0
+bc1pur2gl25xwkt3n6zqjrycg4lfgds376r7pk05rh89d5j83kyaq0aqxsty3y,traced,,,8,,False,1,0,5865.85,0.0
+bc1pvkyqnf5wa9h28m64rtxjvqnq3crra26yyw84k2m3qu39pufkvhtqayg7s2,traced,,,18,,False,1,0,1988.74,0.0
+bc1py8u9mctdvwzfcqw76c7jgpugwjr6vc387sjgz2gxlp7q24ez4s6q2ndyh4,traced,,,5,,False,1,0,1988.74,0.0
+bc1pyvk7ldnrwv2p488myen8967n3w65l8zuwr452k7c607vneywr67qvvxech,traced,,,16,,False,1,0,1988.74,0.0
+bc1pz0r6lkva85wxqlraghcpywdgue5tykyleeh95a3wzrn7nnprsccqph25d3,traced,,,13,,False,1,0,1988.74,0.0
+bc1qmav8pd8839f3q74df02y9nkkkjhyfzv69yg3ca,traced,,,3,,False,2,13,280206.86,270691.2
+bc1qf5rvj5yuwh09q0laa0ln05akczc5hj3negkpzq,traced,,,3,,False,2,2,39904.61,39904.58
+bc1qvp8eje7ndscrwggzuafx0qv5f7zdua8crnwp2j,traced,,,4,,False,1,2,22020.97,22020.93
+bc1qy03qjxmnux3tqygr3fcel95tcm6y45ddwpdyum,traced,,,3,,False,1,2,202025.85,202025.69
+bc1qgdg082dd5pznl5p63zfc2fdf5ffnjcv698cs39,traced,,,2,,False,1,1,49718.4,49718.36
+bc1qghejl6tasu04dxg5v9zz44gx4fuy3l7jvdpmrv,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,0,25,0.0,1944511.28
+bc1qj68j8t233pjf73wearjv5v7la60nrhxhpuj9t6,traced,,,0,,False,1,1,39840.84,39840.67
+bc1qktkqpsn8jscdqastdvs6d2sntjrdtlz2u9z75j,traced,,,0,,False,1,1,48401.48,48401.48
+bc1qkwdfypl37nnx4z0n3wg3xlw359l9c6ymfgkkcg,traced,,,0,,False,4,4,602309.39,602309.39
+bc1qp967zhkknvyn2ahr5krja04npr9jgmy9f0u30c,traced,,,0,,False,2,1,131532.93,131532.5
+bc1qpl4la2ceac95xjvj5xy889qjxvy4x92urkeex8,traced,,,0,,False,1,1,51268.77,51268.77
+bc1qqlx6urekwau7h97gfm9sfz590dqdyus5m364dx,traced,,,0,,False,3,4,1508274.28,1508272.22
+bc1qrghgvytt2e8ll6xye2qvuqqjq943at505rqg0e,traced,,,0,,False,1,1,32196.89,32196.89
+bc1qt2adlrgjxjx48urs5a9kjupwcl27y8vzgf38j5,traced,,,0,,False,1,1,99250.87,99250.87
+bc1qtqzas2s64qlm0446dsqsntr0e2khqe4v06sur4,traced,,,0,,False,1,0,9843.96,0.0
+bc1qh2aq97wafs7px4jnajnpleu0njaqmque8dku3p,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,0,1,0.0,28384.86
+bc1qtqu0hr7xa3anw8efvpx4ypeswrsyshmvzxlwx8,traced,,,3,,False,1,2,270104.98,270104.76
+bc1qhavgxv5kn53uh9xguu9790lsptw0znazuqwdqw,traced,,,4,,False,1,1,21996.8,21996.76
+bc1qhcg7dz6mrf56fh9esh280hclteeapnge5crhvm,traced,,,11,,False,1,1,14909.56,14909.55
+bc1qzkl2wx90dhxx6y5u2rde5slsnn3w45sjd7dad8,traced,,,12,,False,1,1,14909.55,14909.55
+bc1qhkkhtqhsp5x7ywtykht3jwkdlqfeljac76s7hk,traced,,,2,,False,1,1,11199.03,11199.0
+bc1qhkupl2ma92syvv5d6r2gy22lwaqfpxeqrwwjsv,traced,,,18,,False,1,2,14195.08,14195.05
+bc1qhua84dd689w5f7xalktcf7p58fwe5v7z47ludw,traced,,,19,,False,1,0,6795.89,0.0
+bc1qnl3t0azj6wxf69h6ruvt8kl77palc8k84f7ggj,traced,,,19,,False,1,0,7399.16,0.0
+bc1qv42q5wsp5nscz5snrztjpckfn29m0gtn0y6lz8,traced,,,2,,False,2,2,7496.959999999999,7496.950000000001
+bc1qj5ad0d8mfc8206t5p4crj9ftvuhatnwuzk2zrt,traced,,,2,,False,1,2,15626.3,15626.3
+bc1qk09ys3yzd9g3zl75n7qurwc33szxkf8qmcpr38,traced,,,2,,False,2,4,31331.68,31331.65
+bc1qw20kwrpdpgqx7tnpkyd6atlkt7uvfywa3g56r0,traced,,,2,,False,2,0,4158.2,0.0
+bc1qrqfck244hvn0l3yj06fcjxexn0lhfrx5lll583,traced,,,4,,False,1,2,28362.61,28362.58
+bc1q5fmfw3r7dpu9vxejsrf49z8zlvlync6d36gutu,traced,,,2,,False,2,0,142.38,0.0
+bc1qs4cuz2ka3myexdzs7e5nk9sx4t3lmr6qazm96m,traced,,,2,,False,2,2,108284.45,108284.4
+bc1qju0mykmzamdlzv4lly0fjfm9pw7dt3cvd8c48x,traced,,,3,,False,1,2,216570.1,216570.1
+coinjoin:2b86a80f2da455478c81c88709ce3571a4f714ece55cf64c7953d7a36e3b1ca5,exit,coinjoin,"CoinJoin-like: 300 inputs, 451 outputs",4,,False,1,0,108285.05,0.0
+bc1p824pmrk7gjgm7kz0efjjynvte9wulr2mjhr9fvgpnewz6qm2shlqt7m7hj,traced,,,4,,False,1,0,2968.95,0.0
+bc1pyvdv5z92hgp9t4gkjamxnuhf5p9dg54u7qe3nsc3xe8hanpjulaq57ccce,traced,,,3,,False,1,0,4863.97,0.0
+bc1q3l5f8h6ywa5f3qedgmrpf90tyz9gnwa87vehde,traced,,,4,,False,1,0,8906.84,0.0
+bc1qk4fqpm9qlex5s3vsgegsdklejxqz4t0nehmx0l,traced,,,3,,False,1,1,13315.49,13315.49
+bc1qkak2kv3x8xmy3jsm8cpungh5hns2n7y8u34qt2,traced,,,4,,False,1,2,141417.94,141417.78
+bc1qr0z784cmp9ngg8qnrznwk63yc5dz9u59yvrrzm,traced,,,5,,False,1,2,90911.32,90911.17
+bc1qkaseqmvdvd780fudd6ujn2qfrhsqdyu5w0dj0p,traced,,,11,,False,1,1,14865.08,14865.08
+coinjoin:3a828c3fb40c9f42d2542066fcde8b05e2c021a896937ca04a665926bfa11b9e,exit,coinjoin,"CoinJoin-like: 113 inputs, 196 outputs",12,,False,1,0,14865.08,0.0
+bc1qkcvax5rlmcjlrecdrql6h62sw20zxx8qft40q4,traced,,,3,,False,2,2,22508.42,22508.41
+bc1qqf2p4yqft5altmsr0y5vj6dtvhxc78g2f23ph2,traced,,,4,,False,1,1,11254.2,11254.19
+bc1qugnrjdj585xpdmzgy7nt2hqxnhyufxpdequcr7,traced,,,1,,False,1,2,19863.59,19863.58
+bc1qvhyvexhdmtsnqzjpzq7l5qxg7yzyq6f9ac2w3a,traced,,,1,,False,1,2,64728.11,64728.09
+bc1q4wz795z3e2a069lnu92llmjp3lkphg2gqt7tal,traced,,,3,,False,2,0,4296.23,0.0
+bc1qklqhp7g5x0hspe4nd0cn9y6dj55cy0a5a0l6zw,traced,,,6,,False,1,1,9514.24,9514.24
+bc1qh6fcwltu0ehc9770yy9m23zra2a9e8vls9c0zh,traced,,,3,,False,1,0,5.93,0.0
+coinjoin:19326ec40c0ba7c06ee17f351387d1728e2ff93322cc58e366b84cfb36376ccd,exit,coinjoin,"CoinJoin-like: 291 inputs, 322 outputs",1,,False,1,0,48401.48,0.0
+coinjoin:2d37297187b7fc844de7830f2bc96ea0fe101b4013ac9167cbede0db8b43b83d,exit,coinjoin,"CoinJoin-like: 299 inputs, 363 outputs",1,,False,1,0,28384.86,0.0
+coinjoin:3d565f5b661e9e11eed66f2950c358f7ae854865b4b2985606b2cd94a6dae5a1,exit,coinjoin,"CoinJoin-like: 132 inputs, 195 outputs",1,,False,1,0,525166.38,0.0
+coinjoin:805e20c9b5f00dc3329f1656a236273b3e62f634c458fac244aa0219d4462aa8,exit,coinjoin,"CoinJoin-like: 333 inputs, 387 outputs",1,,False,1,0,20209.35,0.0
+coinjoin:beeff60b3398619d08631a93b656a5194137e0d2106fff9a45ca8b45a62bcc7a,exit,coinjoin,"CoinJoin-like: 130 inputs, 163 outputs",1,,False,1,0,28548.8,0.0
+bc1qljxelmspclrlsj52me2ene2xjvgu370athsaw3,traced,,,3,,False,1,1,13315.49,13315.49
+coinjoin:3402185d7dd4957f655a13baa67bab51fbe9bf00b89d7ae3ba18ce9486f9322b,exit,coinjoin,"CoinJoin-like: 240 inputs, 333 outputs",4,,False,1,0,13315.49,0.0
+bc1qll8zrdw3yee3gv8l9n2ds2ew2wcx8et86z3wq9,traced,,,3,,False,1,2,12902.21,12902.19
+bc1p2ffudrtrs4v5wzeyvw93wyh6nvak3zulc3q098vw5sqvd3h9n0esj55gdk,traced,,,4,,False,1,0,4031.94,0.0
+bc1qsht2n40ycavpwr9jrwsy75e5q3g0etv3cy5h3a,traced,,,4,,False,1,0,8870.25,0.0
+bc1qj9yj3q2ccxgjjpjjp2t9fs5dznr0u023tew2xm,traced,,,18,,False,1,0,5436.71,0.0
+bc1qlv5k2l770s0g8974c9u0d23e3d7lqv6kzwmxl8,traced,,,3,,False,2,2,70930.16,70929.93000000001
+bc1qm04msmgmcvn70axeywgu6tflk5nekals4z5ph4,traced,,,3,,False,1,2,69668.09,69668.03
+bc1pjmqu5kqj947c43u7gxzeja889k77pjnvg075ae3ufqaerjt32easnrvj34,traced,,,3,,False,1,0,3225.56,0.0
+bc1qgar4l223k0tssgdhf7v8fa4lcyfgj8u9derzaz,traced,,,4,,False,1,0,7287.85,0.0
+bc1qmuxfxgygefj38578hcra5cxw5ncrhxa6e3aw5y,traced,,,3,,False,1,1,13315.49,13315.49
+coinjoin:7afd87dc01cd9557649313f939a2b3eb4aaa4660c2010281c21d85fbb2f665af,exit,coinjoin,"CoinJoin-like: 187 inputs, 225 outputs",4,,False,1,0,13315.49,0.0
+bc1qmyywpztld0sdm6djfm4y4p8g5r8upjsktqkq9k,traced,,,1,,False,1,2,147836.76,147836.36
+bc1qn27fd8le5ldpq8g4jgw5mgkv5hgnc6rzg9qv9a,traced,,,4,,False,1,2,199024.45,199024.22
+bc1qnl00gj5m7lcehulhaupsaxurwfynwsz97yakyj,traced,,,2,,False,3,2,21223.7,21223.64
+bc1qnlgzpsgfuwu5eerjlvfr0wjykecjh3n8nc6jzw,traced,,,0,,False,1,1,92230.77,92230.77
+bc1qnqea6ualjdnncn9f53gausg3d8pyglvexf0yc5,traced,,,7,,False,1,2,13591.71,13591.64
+bc1q9klnqsvf0g5z9yv7rfpzqewwj7f0gpdt2svprg,traced,,,8,,False,1,0,6795.75,0.0
+bc1qushg3nt29qlqqeavy8kqwnkttd7ge0zsdwkz7x,traced,,,8,,False,1,1,6795.89,6795.89
+bc1qny39vtvvfvhy2jav3h3evl3s2t88590k4wdl2q,traced,,,2,,False,1,1,94963.31,94963.26
+bc1qp0n29t7xnrrnzy002udqyn8cl8e6rtxecxvhyw,traced,,,4,,False,1,2,131302.15,131302.02
+bc1qtrcu9073y9x2m25r57vqy25ksv7j7dcmaj0a9s,traced,,,5,,False,1,2,82063.62,82063.5
+bc1qte20sk7fh860hlekdkl9x46ea9wg2x0fmn690y,traced,,,5,,False,1,2,14634.18,14634.16
+bc1qy7asphw3zjxdwkl6zk0f43vq2arrx36jyf3wjq,traced,,,2,,False,1,0,1480.5,0.0
+bc1qpqnwqvfjpdg4gf5hrt3lkpfad9lhxqdkt9gr0p,traced,,,3,,False,1,2,65990.71,65990.66
+bc1qq603js7gf26mp9cwkq3v3mjwheq0hgtc9wtcqt,traced,,,3,,False,1,2,147715.07,147714.94999999998
+bc1qqhuy89cu5attmydfntqku06cvhytz6dm85e3rl,traced,,,2,,False,1,2,87085.2,87085.13
+bc1q5vwsdvjc6aue76x7u4hxpegzjt695hz02wryhr,traced,,,2,,False,1,0,789125.96,0.0
+bc1q6xq2ekzfwdkklyw02ds4gzff04j7dwjc3w729u,traced,,,2,,False,1,0,328818.79,0.0
+bc1qflq724hc7sjrzjnqv7e8902z4uvcsjc9uhex55,traced,,,2,,False,1,0,774184.98,0.0
+bc1qjeu7px4lr6xa29c7ww5kcdh9e8eadtjsx58zkm,traced,,,2,,False,1,0,397500.0,0.0
+bc1ql9qjjmw7g2srd4syljr6qg83j5j553plss46v4,traced,,,2,,False,1,0,795000.0,0.0
+bc1qzfgdvuhfu28gd0klfftuuuqs2z0j42yarpxee7,traced,,,2,,False,1,0,795000.0,0.0
+bc1qy6szswslzcggxa8v65muf9r3wnpcs4rntjxyqk,traced,,,1,,False,1,2,795000.0,794999.85
+bc1qqn38mkmpljk6zv6ucptmds0tyxazu5fmw23qgl,traced,,,1,,False,1,2,24425.85,24425.760000000002
+bc1qm2utzldjh506quy6fk2a6gtankqtzcerm6q9r2,traced,,,2,,False,1,0,157.54,0.0
+bc1qqnd3wwqm5ay60puxexvsr5qw67cnj8pnhk2yj7,traced,,,0,,False,1,1,80042.14,80042.14
+bc1qwkyy9yjvg0fmdl0tnfqwh8kytax8wehjdfac33,traced,,,5,,False,1,2,118216.92,118216.73999999999
+bc1pwn34n4cevrrk2e7w0pg6hxx77aa7h8lq35rd5cdqgfhjzse4u7fs45atjx,traced,,,5,,False,1,0,1945.59,0.0
+bc1qrqncgx6lku9cspjw24rkev9n7npfj0dpngjjsg,traced,,,3,,False,1,1,13315.49,13315.49
+coinjoin:4f8821961dc1e02751dfdf4a270ca93f00d318b14a6555a5223467c7d465ba13,exit,coinjoin,"CoinJoin-like: 182 inputs, 235 outputs",4,,False,1,0,13315.49,0.0
+bc1qrqrefwzvtv50r539hn7umufj84gm2xx9vz7ykw,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,0,21,0.0,2031547.81
+bc1qdrj6cs5gdq7dmuem56ptlqznmcs26rgtcj2qcv,traced,,,0,,False,2,0,44828.5,0.0
+bc1qpgsju2n99ta5l5xp0rly3mka57uv66cxt64cuv,traced,,,0,,False,2,0,15565.32,0.0
+bc1qs05p5g5hph9w0fy4r4xz72c3ul0x23qun5ns87,traced,,,0,,False,1,1,82921.04,82920.77
+bc1qdd58p3elqkwzz8qrxex2xf7cq3jegqyvm5hwlk,traced,,,4,,False,1,0,1633.91,0.0
+bc1qscdqya7sknjfxyyevq6957venda4dnuag4tehr,traced,,,6,,False,1,2,20387.64,20387.6
+bc1q2xpjzqhe70rqnffgzed4t7kq9xadcg2wks7tvl,traced,,,7,,False,1,0,6795.89,0.0
+bc1qt5k7me4d09hjyz6ky8653dt0eu2j9e2fjskznq,traced,,,15,,False,1,0,5436.71,0.0
+bc1qt6j0z5nhhzjhj0yue4xlegy7dtmcd0a9ugsq6m,traced,,,3,,False,1,1,54142.53,54142.53
+bc1qy8pt7y5k9llr9dx58mx3m3vgxaksg4gy5kqy0t,traced,,,3,,False,1,2,806.05,806.0500000000001
+bc1qaugd8ulldt09932n0s22g7af03x37wurq3zlw5,traced,,,6,,False,1,0,3658.48,0.0
+bc1qy003w5kx6y66enycnmgyl0r2vpfxx7v8n3wqp4,traced,,,1,,False,1,2,149596.57,149596.38
+bc1qvjs09r8a0tx26x75h0u4x54nmqsw8xkpsa50tj,traced,,,1,,False,1,2,35209.91,35209.9
+bc1qwuwwq6ta4jjhdd6rnn4ryh880p9tq4pulghw6e,traced,,,6,,False,1,2,32825.1,32825.01
+bc1qtx2jgq5kl5nhhl4m5cd8mau7zxr43fkrl0p2zp,traced,,,1,,False,1,2,175327.1,175327.03
+bc1qym6wx86ght5qcvekt3y7xfk6xsyrhy9mckwuer,traced,,,2,,False,1,2,164128.0,164127.87
+bc1qup236qj2mr87ml9388ydm33tuhtdckk33j68qx,exit,bridge,THORChain vault (OUT: payout of a swap from Tron),-1,,False,0,25,0.0,3154610.77
+bc1quz5t2ysldqcd6uh7k949t3mu5u0pmxf2eqpt3x,traced,,,0,,False,1,1,82623.72,82623.28
+bc1qzjygtttjxrrajclnmxmgkxmjhuahz8uphsejsz,traced,,,0,,False,1,1,82761.67,82761.22
+bc1qnqatyck09l0y2nnzxtavlgj4vk5hpdsx87rp99,traced,,,2,,False,1,0,1796.49,0.0
+bc1qsygcpnzqyvcnrykgr76m5l8q4ka67awkdu587e,traced,,,2,,False,1,0,1482.12,0.0
+bc1qvkmc3cm8djq7f6gjcufapuqr539l8vgssfmt42,traced,,,2,,False,1,10,133155.25,133154.9
+bc1qx8xcvrdhwdxql5rdtpetju5l75nlzg8zq9my8p,traced,,,3,,False,1,1,13315.49,13315.49
+bc1qxrdud5420ty6hsfxrmz3am380tjj6rtxph94m5,traced,,,3,,False,1,1,13315.49,13315.49
+bc1qvk39dxarck8dz2vpmtfp5s9a2pt6v7uhw3x6l8,traced,,,5,,False,1,0,5505.14,0.0
+bc1qw6fd0rt3ejc82ezh0m73lmaj6fhh2qh6ucaymc,traced,,,1,,False,1,2,50946.19,50946.13
+bc1qwu9lmlmza6txfgx7w6zk70ymev0yl07qxkgz3h,traced,,,3,,False,1,2,149310.21,149310.06
+bc1qf62gzeklmx6e3mpfs5v3uwemzyutwktucjwy5f,traced,,,7,,False,1,0,8205.81,0.0
+bc1qx0kmsyz7gxmpvqa32wjkgrd9399m7kvy4r35ce,traced,,,2,,False,1,6,541429.11,541428.3
+bc1q8qrj9u0mv8n6k5dpky7g6v8eav8hanft350j32,traced,,,3,,False,1,0,3.04,0.0
+coinjoin:a0bfa2396fcc8b41baa9aeb026cb91c8c6874a6d278e5e6766b172dac335c926,exit,coinjoin,"CoinJoin-like: 147 inputs, 219 outputs",4,,False,1,0,13315.49,0.0
+bc1q530ypvjyvfcpw9x93aqkpgag8arggd7z26fh0k,traced,,,5,,False,1,0,9943.49,0.0
+coinjoin:588f1f408c1bac27a252bf6689e8a7762c6133eba5b2f53482f335a60285d713,exit,coinjoin,"CoinJoin-like: 100 inputs, 166 outputs",13,,False,1,0,14909.55,0.0
+bc1qcpk5shjhtw94f2sgjwqgvqjngdh4fzlwzulv0c,traced,,,6,,False,1,0,6795.89,0.0

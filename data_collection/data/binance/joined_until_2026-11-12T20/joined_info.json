@@ -1,6 +1,6 @@
 {
-  "built_by": "yiting/proposal_checks/joined_v2.py",
-  "built_at": "2026-11-13T17:20:58Z",
+  "built_by": "data_collection/step4_join_chains.py",
+  "built_at": "2026-12-04T19:45:20Z",
   "window": {
     "start": "2026-10-29T20:00:00Z",
     "end": "2026-11-12T20:00:00Z"
@@ -29,8 +29,8 @@
       }
     },
     "swap_links": {
-      "tron_into_ethereum_6_days": "data_collection/data/binance/until_2026-11-04T20_fbi/thorchain_into_eth.csv",
-      "tron_into_ethereum_14_days": "data_collection/data/binance/until_2026-11-12T20_tron_swaps/thorchain_out_links.csv",
+      "tron_into_ethereum_first_6_days": "data_collection/data/binance/until_2026-11-04T20_fbi/thorchain_into_eth.csv",
+      "tron_into_ethereum": "data_collection/data/binance/until_2026-11-12T20_tron_swaps/thorchain_out_links.csv",
       "tron_into_bitcoin": "data_collection/data/binance/tron_until_2026-11-12T20_hops5/tron_to_bitcoin_links.csv"
     },
     "fbi_list": "data_collection/seeds/binance_fbi_2026-10-31.csv",
@@ -39,8 +39,8 @@
   "rules": {
     "link": "one per pair src -> dst; weight = summed USD at the fixed prices of each snapshot; first, last = first and last transfer",
     "ethereum": "transfers of both Ethereum traces, each counted once, limited to the pairs step 3 kept; THORChain payouts listed in thorchain_out_links.csv dropped (the swap links carry them)",
-    "bitcoin": "links out of the THORChain vaults (payouts of swaps out of Tron) dropped (the swap links carry them)",
-    "swap_link": "chain = thorchain; Tron sender of the deposit -> recipient of the payout; weight = USD of the payout; first = deposit, last = payout",
+    "bitcoin": "links out of the THORChain vaults (payouts of swaps) dropped (the swap links carry them)",
+    "swap_link": "chain = thorchain; sender of the deposit (on Tron or Ethereum) -> recipient of the payout; weight = USD of the payout; first = deposit, last = payout; the source column names the file of the link",
     "role": "an address in two traces gets the first of victim, seed, excluded, exit, traced, funder, depositor",
     "hop": "counted per trace (hop_trace names it); an address in two traces takes the hop of the first trace in the order of inputs.traces",
     "followed": "expanded in any trace (its outgoing transfers were downloaded); on Bitcoin also held_only (every traced output still unspent at the window end)",

@@ -1,0 +1,52 @@
+{
+  "case": "binance",
+  "chain": "tron",
+  "start": "2026-10-29T20:00:00.000000Z",
+  "end": "2026-11-28T20:00:00.000000Z",
+  "preview": false,
+  "hops": 7,
+  "tag": "hops7_cap2000",
+  "seed_files": [
+    "seeds/binance_public_reports.csv",
+    "seeds/binance_fbi_2026-10-31.csv"
+  ],
+  "tron_seeds_by_role": {
+    "seed": 3,
+    "victim": 1
+  },
+  "finished_at": "2026-12-01T20:17:59.000000Z",
+  "seconds": 12368,
+  "trongrid_calls": 10238,
+  "trongrid_retries": 3,
+  "transfers": 27412,
+  "addresses": 7688,
+  "addresses_by_role": {
+    "seed": 3,
+    "traced": 7486,
+    "victim": 1,
+    "exit": 197,
+    "funder": 1
+  },
+  "exits_by_type": {
+    "contract": 164,
+    "bridge": 6,
+    "busy": 26,
+    "exchange": 1
+  },
+  "bridge_memos": 2275,
+  "thorchain_vaults": {
+    "known": 6,
+    "found_in_this_run": 0
+  },
+  "incomplete_addresses": 26,
+  "cap_per_hop": 2000,
+  "settings": {
+    "MAX_EXPAND_PER_HOP": 500,
+    "MIN_USD_TO_EXPAND": 10000,
+    "MIN_USD_EDGE": 1,
+    "TRX_PRICE_USD": 0.32,
+    "TRON_API": "https://api.trongrid.io",
+    "TRON_MAX_PAGES": 10,
+    "TRON_EXCHANGE_LIST_URL": "https://raw.githubusercontent.com/duneanalytics/spellbook/447a87c9068b505a54233b6b4ebf879179832201/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/tron/cex_tron_addresses.sql"
+  }
+}
