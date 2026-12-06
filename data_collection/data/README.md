@@ -15,6 +15,10 @@ State: 4 Dec 2026. The final 30-day Binance dataset is complete and checked.
 | `binance/joined_until_2026-11-12T20/` | Binance | Ethereum, Tron, Bitcoin, joined | 14 days, 29 Oct to 12 Nov 2026, 20:00 UTC | Ethereum 5 hops, Tron 7 hops (500 wallets per hop), Bitcoin no limit | 6,424 | 10,695 | the Binance network named in the registration ("preliminary counts"); a draft |
 | the repository's top folder and `cross_chain/` | Binance | Ethereum, Tron, joined | 6 days, 29 Oct to 4 Nov 2026 | Ethereum 3 hops, Tron 4 hops | 1,066 / 3,839 / 4,946 | 937 / 4,998 / 6,055 | the first shared networks (see the README in the top folder) |
 
+- **`bybit/until_2025-03-23T14/`** holds only `thorchain_vaults.csv`: the THORChain vaults found in an earlier Bybit
+  trace (the rest of that trace is not in the repository). Every network build reads the `thorchain_vaults.csv` of all
+  `until_*` folders and counts those addresses as bridge exits, so the file stays.
+
 **The six traces of the final Binance network** (in `binance/`, all in the 30-day window):
 
 | Folder | Blockchain | Starts from | Depth | N | L |
@@ -97,6 +101,10 @@ edges = pd.read_csv("bybit/until_2025-03-23T14_fbi_theft_cap20000/network_edges.
 - **A traced network hangs together by construction.** It grows outward from the start addresses, so "more connected
   than chance" needs a comparison with G_rnd. It is not one piece: the 30-day joined network has 150 weakly connected
   components, and the largest holds 17,449 of the 17,959 nodes.
+- **N of the joined network.** The six traces have 18,092 nodes in sum. 139 addresses are in two traces and count
+  once; 14 THORChain vaults on Bitcoin drop out, as their only links are payouts, which the swap links carry; 20
+  depositors come in with the swap links: 18,092 − 139 − 14 + 20 = 17,959. `addresses_in_two_traces` in
+  `joined_info.json` (133) counts only those of the 139 that are nodes of the joined network.
 - **`hop` is counted per trace.** Hop 0 is a start address; on Bybit all 51 FBI-listed addresses are start addresses.
 - **USD is rough.** Prices are fixed, and a coin that moves twice is counted on both links: do not add up USD across
   hops.

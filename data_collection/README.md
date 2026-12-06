@@ -127,7 +127,7 @@ exchange wallets.
 
 ```bash
 cd data_collection
-python3.12 -m venv .venv
+python3.12 -m venv .venv           # Windows: py -3.12 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
@@ -210,16 +210,19 @@ Next to them are `seeds/`, `raw_pages/`, `tokens.csv` (the followed tokens and t
 
 ## 6. Limits of the data
 
-- **The edge of a trace.** Only followed wallets have their payments downloaded. A traced wallet that was not followed
-  (too little received, beyond the cap, or in the last hop) and every exit has k_out = 0 because nobody looked, not
-  because it paid nobody. `addresses.csv` marks the followed ones (`expanded`), `joined_nodes.csv` has `followed`. On
-  Bitcoin an output still unspent at the end of the window is seen to be held (`held_only`).
+- **The edge of a trace.** Only followed wallets have their payments downloaded. For a traced wallet that was not
+  followed (too little received, beyond the cap, or in the last hop) and for an exit, nobody looked: k_out = 0 does not
+  mean it paid nobody. Such a node still has links out where a payment was stored for another reason: a payment into a
+  seed, a swap link, on Bitcoin a transaction that also spends a followed output, and the THORChain payouts at the
+  start of a trace from the swaps (left out of the joined network). `addresses.csv` marks the followed ones
+  (`expanded`), `joined_nodes.csv` has `followed`. On Bitcoin an output still unspent at the end of the window is seen
+  to be held (`held_only`).
 - **Wallets, not coins.** On Ethereum and Tron a followed wallet passes on all its payments after it first received
   traced money, whatever money it paid with, so a link can carry more than came in through the trail
   (`check_paid_out_ratio.py` counts such wallets). On Bitcoin the stolen share of an output is a rule of proportion,
   not a fact about which coin went where.
-- **Fixed prices.** Each asset has one price: ETH USD 2,390, BTC USD 79,500, TRX USD 0.32, USDT USD 1, each token its
-  price in `tokens.csv`. The prices rank and filter; they are not the value on the day. A coin that moves three times
+- **Fixed prices.** Each asset has one price: ETH USD 2,390, BTC USD 79,500, TRX USD 0.32, USDT USD 1 on Tron, and
+  each token on Ethereum its price in `tokens.csv` (USDT there USD 0.999408). The prices rank and filter; they are not the value on the day. A coin that moves three times
   is counted three times in a sum of weights or of s_in over hops.
 - **Labels.** Exchange wallets come from Dune's pinned lists (4,957 EVM addresses, 149 Tron addresses) and from
   Blockscout's tags. An exchange wallet in neither counts as traced and can be followed. Bitcoin has no free list, so
@@ -254,9 +257,11 @@ Next to them are `seeds/`, `raw_pages/`, `tokens.csv` (the followed tokens and t
 - **Mixers and exchanges.** The trace stops at exits. Nothing ties what leaves a mixer (a Tornado Cash pool, a
   CoinJoin) to what went in. Inside an exchange the money of all customers is pooled, so no withdrawal can be tied to
   a deposit.
-- **Built by tracing.** The network is connected and centred on the seeds by construction: a comparison with chance
-  needs a null model that keeps this. A traced wallet received money from the trail, nothing more: it can be an
-  exchange deposit address, a service or a victim's own wallet.
+- **Built by tracing.** Each trace grows outward from its start addresses, so the network is centred on the seeds,
+  but it is not one piece: read without the direction of its links, the 30-day joined network falls into 150
+  components, and every one of them holds a seed. A comparison with chance needs a null model that keeps this. A
+  traced wallet received money from the trail, nothing more: it can be an exchange deposit address, a service or a
+  victim's own wallet.
 - **Three blockchains.** Only Ethereum, Tron and Bitcoin are collected; the FBI's Solana address is not traced.
 
 ## 7. Tests
