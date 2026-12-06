@@ -1,0 +1,112 @@
+DATA SOURCES: BINANCE HACK (29 Oct 2026)
+Network Science HS26, group project.
+Everything here is free. Section 4 lists sources that need an account or a key; the data collection does not use them.
+"Our copy" paths are relative to this folder (data_collection/).
+
+
+1) WHERE THE ATTACKER ADDRESSES COME FROM
+
+FBI alert (31 Oct 2026)
+  https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack
+  628 addresses: 608 Ethereum, 19 Bitcoin, 1 Solana.
+  Use: the official list of attacker addresses and our main starting points. It lets us write
+  "the FBI attributes ...". The page blocks scripts, so it is saved by hand (step 0).
+  News about the list:
+    https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/
+    https://hackread.com/fbi-crypto-wallet-addresses-north-korea-binance-hack/
+  Our copy: seeds/binance_fbi_2026-10-31.csv (the saved page: raw_pages/fbi_binance_alert_2026-10-31.html)
+
+Public write-ups
+  HackMD post by kethcode: https://hackmd.io/@kethcode/B1KBzrWTze
+  cryptoticker:           https://cryptoticker.io/en/binance-hack-on-chain-analysis/
+                          https://cryptoticker.io/en/binance-hack-hot-wallet-drained/
+  Our file has 37 attacker addresses from them (Ethereum, Bitcoin, Tron), plus Binance's drained wallets.
+  Use: starting points next to the FBI's list, and the only Tron addresses (the FBI's list has none).
+  Our copy: seeds/binance_public_reports.csv
+
+Elliptic's blocklist for this hack (a second list, not used as starting points)
+  Page: https://www.elliptic.co/binance-hack-2026-blocklist/
+  File: https://data-cdn.elliptic.co/blocklists/binance-hack-blocklist.csv
+  One address per line, all blockchains mixed. 24,297 addresses on 12 Nov 2026, and it grows.
+  Free, no account. The page states no terms of use, so we do not pass the file on.
+  Use: to compare with our own trace. How Elliptic finds the addresses is not published.
+  Our copy: none in the repository. A local copy is optional (check_tron_contracts.py --blocklist,
+  trace_from_addresses.py --elliptic) and is never part of the repository.
+
+
+2) WHERE THE TRANSACTIONS COME FROM (no account needed)
+
+Blockscout (Ethereum)
+  https://eth.blockscout.com
+  API docs: https://docs.blockscout.com/devs/apis
+  Use: every ETH and token transfer of an address, plus public labels (partly from the Open Labels
+  Initiative, https://www.openlabelsinitiative.org). We follow the money hop by hop with it and
+  build the network from that.
+
+mempool.space, with blockstream.info as backup (Bitcoin)
+  https://mempool.space/docs/api
+  https://blockstream.info   (API docs: https://github.com/Blockstream/esplora/blob/master/API.md)
+  Use: every Bitcoin transaction. We follow the stolen BTC and check every few days whether it moved.
+
+TronGrid (Tron)
+  https://www.trongrid.io   (docs: https://developers.tron.network)
+  Use: TRX and USDT transfers. Our Tron traces come from here.
+
+THORChain swap notes ("memos", stored on the chains themselves)
+  How memos work: https://dev.thorchain.org/concepts/memos.html
+  Router contracts on Ethereum:
+    THORChain: https://eth.blockscout.com/address/0xd37bbe5744d730a1d98d8dc97c42f0ca46ad7146
+    MAYAChain: https://eth.blockscout.com/address/0xe3985e6b61b814f7cdb188766562ba71b446b46d
+  Use: every swap names the address where the money should arrive. So we can link money across
+  chains, for example from Tron or Bitcoin into Ethereum.
+
+
+3) EXTRA INFORMATION ON TOP
+
+Dune's open list of exchange wallets (pinned versions, so the list can't change under us)
+  Ethereum, 4,957 addresses:
+    https://github.com/duneanalytics/spellbook/blob/13cb147fb33f29477396ca92a4bc7290acbb58b7/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/cex_evms_addresses.sql
+  Tron, 149 addresses:
+    https://github.com/duneanalytics/spellbook/blob/447a87c9068b505a54233b6b4ebf879179832201/dbt_subprojects/hourly_spellbook/models/_sector/cex/addresses/chains/tron/cex_tron_addresses.sql
+  Use: shows when money reaches an exchange. That's where we stop following it.
+  Our copy: data/labels/exchanges.csv and data/labels/tron_exchanges.csv
+
+Tether and Circle freeze events (recorded on the token contracts)
+  USDT: https://eth.blockscout.com/address/0xdac17f958d2ee523a2206206994597c13d831ec7
+  USDC: https://eth.blockscout.com/address/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48
+  Use: which addresses had their USDT or USDC frozen in the window. Shows how much is stuck,
+  and works as a cross-check for our trace.
+  Our copy: data/binance/freezes.csv
+
+Fixed prices
+  ETH from Blockscout (5 Nov 2026), TRX from CoinGecko (6 Nov 2026): https://www.coingecko.com
+  Use: turn ETH, BTC, TRX and USDT into USD so we can compare amounts. The prices are settings in
+  collect/config.py, the token prices are in tokens.csv.
+
+Analyst reports (no address lists, but they describe the patterns)
+  TRM Labs:    https://www.trmlabs.com/resources/blog/binance-hack-update-north-korea-launders-proceeds-through-self-minted-tokens-and-chained-bridges
+  Chainalysis: https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/
+  Elliptic, as reported by crypto.news: https://crypto.news/binance-hacker-bitcoin-coinjoin-stolen-funds/
+  Use: to check whether our results make sense (splitting the money, Tron, bridges).
+
+Method we borrow: spotting exchange deposit addresses
+  Victor (2020): https://doi.org/10.1007/978-3-030-51280-4_33
+  Use: a wallet that only passes money on to exchanges is probably a deposit address.
+
+
+4) COULD USE, BUT NEEDS AN ACCOUNT OR A KEY
+
+Arkham: https://arkm.com
+  Groups 55-66 addresses as "binance-hacker-1029" (reported here:
+  https://coinfomania.com/binance-confirms-2-54b-frozen-from-recent-hack-5-88b/).
+  Needs a login, and it doesn't say how it groups addresses.
+
+Tronscan: https://tronscan.org
+  Better address labels on Tron. Its API needs a key.
+
+Binance's own wallet list (Proof of Reserves): https://www.binance.com/en/land/transparency_of_funds
+  Updated after the hack (https://cryptobriefing.com/binance-updates-proof-of-reserves-addresses/).
+  The download needs a Binance login.
+
+Dune queries: https://dune.com
+  SQL over all transfers, good for bulk questions. Needs a free account.

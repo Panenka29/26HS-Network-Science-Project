@@ -1,0 +1,4 @@
+seed:   3 Tron attacker addresses in seeds.csv; watched 3; received in the main snapshot (all hops) USD 1,197,793,145
+traced: 65 traced wallets in tron_until_2026-11-12T20_hops7_cap2000 with at least USD 1,000,000 through the trail; watched 65; received through the trail USD 878,629,600
+edge:   48 traced, not followed wallets in tron_until_2026-11-12T20_hops7_cap2000 with at least USD 100,000 through the trail; watched 42; received through the trail USD 21,777,971
+watch list: 110 addresses

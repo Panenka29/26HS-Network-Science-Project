@@ -1,0 +1,60 @@
+{
+  "case": "binance",
+  "start": "2026-10-29T20:00:00.000000Z",
+  "end": "2026-11-28T20:00:00.000000Z",
+  "preview": false,
+  "hops": 20,
+  "tag": "fbi_theft",
+  "seed_files": [
+    "seeds/binance_public_reports.csv",
+    "seeds/binance_fbi_2026-10-31.csv"
+  ],
+  "ethereum_seeds_by_role": {
+    "seed": 629,
+    "attacker_contract": 2,
+    "excluded": 12,
+    "victim": 3
+  },
+  "finished_at": "2026-12-02T01:20:26.000000Z",
+  "seconds": 1356,
+  "api_calls": 17,
+  "api_retries": 10,
+  "transfers": 12776,
+  "addresses": 1253,
+  "addresses_by_role": {
+    "seed": 629,
+    "traced": 197,
+    "funder": 261,
+    "exit": 160,
+    "victim": 3,
+    "excluded": 3
+  },
+  "incomplete_addresses": 1,
+  "theft_recipients": [
+    "0xa97bf7836f8a08f9ed91d41453d371493fae8d10"
+  ],
+  "cap_per_hop": 500,
+  "thorchain_vaults": {
+    "known_from_snapshots": 25,
+    "found_in_this_run": 17,
+    "in_this_snapshot": 0,
+    "followed_before_recognised": []
+  },
+  "settings": {
+    "MAX_EXPAND_PER_HOP": 500,
+    "MIN_USD_TO_EXPAND": 10000,
+    "MIN_USD_EDGE": 1,
+    "FOLLOW_THROUGH_CONTRACTS": false,
+    "MIN_USD_THROUGH_CONTRACT": 1000000,
+    "MAX_TX_LOOKUPS_PER_ADDRESS": 25,
+    "MAX_PAGES": 40,
+    "BUSY_TRANSACTIONS": 5000,
+    "BUSY_TOKEN_TRANSFERS": 50000,
+    "ETH_PRICE_USD": 2390.0,
+    "THORCHAIN_ROUTERS": [
+      "0xd37bbe5744d730a1d98d8dc97c42f0ca46ad7146",
+      "0xe3985e6b61b814f7cdb188766562ba71b446b46d"
+    ],
+    "THEFT_RECIPIENTS": true
+  }
+}

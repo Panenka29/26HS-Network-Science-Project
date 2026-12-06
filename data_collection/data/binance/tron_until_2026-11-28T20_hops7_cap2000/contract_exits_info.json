@@ -1,0 +1,68 @@
+{
+  "snapshot": "tron_until_2026-11-28T20_hops7_cap2000",
+  "window_start": "2026-10-29T20:00:00.000000Z",
+  "window_end": "2026-11-28T20:00:00.000000Z",
+  "finished_at": "2026-12-02T00:14:32.000000Z",
+  "seconds": 1142,
+  "trongrid_calls": 946,
+  "trongrid_retries": 0,
+  "blocklist": "",
+  "blocklist_sha256": "",
+  "summary": {
+    "all": {
+      "contracts": 164,
+      "with a name": 14,
+      "usd_in": 445158309,
+      "different creators": 18,
+      "contracts of the 3 busiest creators": [
+        140,
+        3,
+        3
+      ],
+      "different code": 23,
+      "contracts with the 3 most common codes": [
+        140,
+        3,
+        1
+      ],
+      "created by another contract": 144,
+      "different receivers of what they paid out": 5196,
+      "paid something out in the window": 164,
+      "usd_out_by_receiver_class": {
+        "outside the snapshot": 1795813309,
+        "exit": 94363129,
+        "traced": 15111716
+      },
+      "hold now at least USD 1,000": 12,
+      "usdt_now": 221181352,
+      "trx_now": 5248693123,
+      "incomplete": 18
+    }
+  },
+  "collectors": {
+    "collector 1": {
+      "contracts of this check that pay it": 140,
+      "account type": "Contract",
+      "usdt_now": 1316305,
+      "trx_now": 6039,
+      "usdt transfers in": 2000,
+      "senders": 1541,
+      "usdt in": 57659816,
+      "usdt in from the contracts of this check": 7083814,
+      "usdt transfers out": 2000,
+      "receivers": 1077,
+      "usdt out": 120410476,
+      "largest receiver's share of usdt out": 0.056,
+      "usdt out by receiver class": {
+        "outside the snapshot": 120410476
+      },
+      "lists complete": false,
+      "on_blocklist": ""
+    }
+  },
+  "settings": {
+    "TRON_API": "https://api.trongrid.io",
+    "TRON_MAX_PAGES": 10,
+    "TRX_PRICE_USD": 0.32
+  }
+}

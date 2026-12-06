@@ -1,0 +1,265 @@
+address,role,exit_type,label,hop,frozen,deposit_like,k_in,k_out,s_in,s_out
+0x022a65a3bbb7568ca7805cb9b8ccbc759ea24784,traced,,THORChain payout of a swap from Tron,0,,False,1,4,386021.26,386019.35
+0x26f04f4e1d66a1cddf4f2c25febab8dc46e8e625,traced,,,1,,False,1,0,34.35,0.0
+0x4d39d5c55cfeb48f44d680fcac20493635dafdee,exit,bridge,THORChain vault,1,,False,3,0,26290.0,0.0
+0x51649cf810ea9f1f61165044b7149070c67f79c8,exit,bridge,THORChain vault,1,,False,4,0,43328.31,0.0
+0xbb3b974e26f128c24964e2741ac008d992174df1,traced,,,1,,False,6,19,2841614.4,4326656.82
+0x02ea911bb3f74dea0e7a79712cd5a23d6a8506c2,traced,,THORChain payout of a swap from Tron,0,,False,1,2,188759.13,188758.87000000002
+0x1be665fbd4a8b743814b4bb1cd5c7232fb3394d1,traced,,,1,,False,5,4,359439.04,613469.02
+0xfee1a3d88ae18eee557a37aee33e8f43afdaebc3,traced,,,1,,False,15,24,1486911.54,3520750.17
+0x035260e8afc58f7d7594f0558bda24d9932f9076,traced,,THORChain payout of a swap from Tron,0,,False,2,1,58360.07,58360.01
+0x5b3d565bbb627774afb2fbe31739f6908327254b,traced,,,1,,False,1,1,58360.01,58356.63
+0x06166ecdeb580916d5486b98602f166f854dd54b,traced,,THORChain payout of a swap from Tron,0,,False,1,4,1280742.14,1280741.25
+0x104b9aee3a72ec0e8c52516c37d98ce01645b3f4,traced,,,1,,False,3,24,2002031.2999999998,3899454.62
+0x46f3fb8c14006268d153b18000495c8ee858e94b,exit,bridge,THORChain vault,1,,False,1,0,30914.65,0.0
+0x09a6b30c64cffd265589a1f1540ecb774d0b1e97,traced,,THORChain payout of a swap from Tron,0,,False,1,2,15837.0,15836.519999999999
+0x4243137b3bf5a321bc69674bde31b98c27b2846f,traced,,,1,,False,1,0,15821.8,0.0
+0xa4c9098a0f7454493115b81f4f86def1c260e1bf,traced,,,1,,False,2,6,19708.32,21787.579999999998
+0x0b7f826db5c5d171b7bb70af4dc2f927d75b5832,traced,,THORChain payout of a swap from Tron,0,,False,2,2,128792.23000000001,128792.20000000001
+0x83573068734042803429a4c8f5c27e0ac9ecaa6b,traced,,THORChain payout of a swap from Tron,0,,False,2,1,41582.82,58837.28
+0x0dabf2ed661a52e0b92887b6b1353d44d14cf871,traced,,,1,,False,1,1,33055.45,88767.37
+0x612a566adf933aba11166d085145a46d4dc975a8,traced,,,2,,False,1,3,88767.37,185573.04
+0x115262e9de7e23e6f2a1c32a75a40c3604f2a0b5,seed,,,2,,False,1,0,159652.0,0.0
+0x1d3495dd29b9867dbabd61ad6e63000dc9210662,seed,,,2,,False,1,0,233503.0,0.0
+0x2b4c7a2ce10461602a8dd7d32f310bd74ecd33be,seed,,,2,,False,1,0,116393.0,0.0
+0x2ca0162ad9374848e6a840a357501800e8604d6f,traced,,,2,,False,1,0,26.22,0.0
+0x2efb4d3f34fe1b68623aa8319dab7e312350fb09,seed,,,2,,False,1,0,166822.0,0.0
+0x334d4132975fa3d6c92d0fed1a424eb3a7220798,seed,,,2,,False,1,0,221792.0,0.0
+0x3e0d21fb3bea4f8faecb1859dcb96f7e7e63d966,seed,,,2,,False,1,0,230396.0,0.0
+0x4178ff097f7a902ccb7c60a6d3c1a3467daeb83a,seed,,,2,,False,1,0,180684.0,0.0
+0x45388a0203f8aeb8bd5dd59fcc8e3c579ec99a62,seed,,,2,,False,1,0,157501.0,0.0
+0x4ac046280e24853c5c5b5adf77f9b7a365d46173,seed,,,2,,False,1,0,237088.0,0.0
+0x5662f4c0896d4c37c3532d9a8afd5d5c45af2831,seed,,,2,,False,1,0,188571.0,0.0
+0x5773ff3f516641e523a2b2aad4d0a19f8f7694ce,seed,,,2,,False,1,0,86757.0,0.0
+0x634dc65eb43170529c44cbf1b403a00401f4de33,seed,,,2,,False,1,0,100380.0,0.0
+0x8422756b9ad1159f9a42c4a109f89eed83b33389,seed,,,2,,False,1,0,234220.0,0.0
+0x87c45edb7bc811b0d0bd89c7879912f65a8e4dbd,seed,,,2,,False,1,0,176143.0,0.0
+0x8ac5d103d8ceb92eeb48bb2d516d4b6f528f653e,seed,,,2,,False,1,0,122607.0,0.0
+0x8fb27f07bab956e2c8659f8d010a818546477bdd,seed,,,2,,False,1,0,179250.0,0.0
+0xa92a8e5bafcc5e8c742bb7d57e62e7e9ea323928,seed,,,2,,False,1,0,146268.0,0.0
+0xc032cc88c197b7c2c20e6b01dd409db179de72fa,seed,,,2,,False,1,0,159413.0,0.0
+0xc52dfc4d93a8f0420a9f6aa05b36ffba11df67a6,seed,,,2,,False,1,0,124041.0,0.0
+0xe57f85a827b382538b3afa3db4fb9e1f32b5c18d,seed,,,2,,False,1,0,161086.0,0.0
+0xf408a389402a50a4304ff693a8dcf996d3feb9f8,seed,,,2,,False,1,0,162998.0,0.0
+0xfbd91dda772cf363aa1d9de68ff8c0572839e69b,seed,,,2,,False,1,0,225138.0,0.0
+0x1623133412b49a8d693999199e7e13011e96de6a,traced,,THORChain payout of a swap from Tron,0,,False,2,2,314593.99,450436.07999999996
+0x167a0c655562f70881735b1a16fda3dd15d4cc71,traced,,THORChain payout of a swap from Tron,0,,False,2,1,33268.75,33268.27
+0x28bb6204b33d5dabfec9a6d5ac2877bb8fa11ead,traced,,,1,,False,26,6,772726.61,3260691.75
+0x16e959b15e0fc1428d925583213216f769e2e96f,traced,,THORChain payout of a swap from Tron,0,,False,1,1,10327.12,10326.7
+0x28572dc451a2590657effcfc9f4152a3a38a8a13,seed,,,2,,False,1,0,155350.0,0.0
+0x6f869cd8b462e4fea88610baff9fc6bcea6e68c6,seed,,,2,,False,1,0,215100.0,0.0
+0xcf0b28eead67c950bf5a36a38291759ee1f9ca71,seed,,,2,,False,1,0,152960.0,0.0
+0xdc965d4e4a3f0ac48fb5f7c37390dd0faed255da,traced,,,1,,False,2,3,100644.1,490861.66000000003
+0x1d67840b9666d020df02609708f4b49b90d19125,traced,,THORChain payout of a swap from Tron,0,,False,2,1,43626.920000000006,42549.17
+0x53e78834260bf35ee0c0e84425c8d3dddc86377d,traced,,,1,,False,1,8,42549.17,90222.5
+0x1e25f9e00ddbb5865720e1e40b9eb91c7e0d64a6,traced,,THORChain payout of a swap from Tron,0,,False,1,2,133536.11,133535.95
+0x282085e572fa2752434814a2457c20e3249578c6,traced,,THORChain payout of a swap from Tron,0,,False,1,1,73310.82,73310.79
+0x0ce51a629b97349219c0252cca707272ba25090f,traced,,,1,,False,1,0,73310.79,0.0
+0x282ce9aa723444debff9fa4ec1e27db2a5801f7a,traced,,THORChain payout of a swap from Tron,0,,False,1,5,73896.47,144421.92
+0x65704e7cc39b5fe23621fa0b907745d2deb15f8a,traced,,THORChain payout of a swap from Tron,0,,False,2,5,61155.01,61146.700000000004
+0x8eed5e28216c0bc6f817df40ae6ca11c2294cc1c,exit,contract,Permit2Proxy,1,,False,4,0,146140.46000000002,0.0
+0xa5a6f8409d8e3fb020cd63f684a615bdc49f8f7b,traced,,THORChain payout of a swap from Tron,0,,False,2,4,201724.91,201724.79
+0xf99f08f69f45541222429aec99315630639bd81b,exit,dex,GenericSwapExecutor,1,,False,2,0,56428.2,0.0
+0x1d54aae7b6d1e3fe7e3475417f9222895934a303,traced,,,2,,False,1,0,478000.0,0.0
+0x5e9525a3fe9655c13cea6015023aa3531fb68be9,traced,,,2,,False,1,0,833602.37,0.0
+0x8b4b90a71148a40098c5adf85b01a6a7601fb0c1,traced,,,2,,False,1,0,478000.0,0.0
+0x91effada597c64477b079cf86b84471a2742a99b,traced,,,2,,False,1,0,478000.0,0.0
+0xb860ba609af57b3ef522295aa3e6bf37bfd89dd7,traced,,,2,,False,1,0,478000.0,0.0
+0xe071f6ff5fcb9da5817ee0cbe17fefae67423355,traced,,,2,,False,1,0,515089.38,0.0
+0x2c218a32ff52398a3e3e9f755584e4359a0c72a4,traced,,THORChain payout of a swap from Tron,0,,False,1,1,176402.22,176402.01
+0x3a14b9d8958345a769a10422b49e67e5552fb4bf,traced,,THORChain payout of a swap from Tron,0,,False,1,1,15553.75,15553.25
+0x3f87a616a8b23dc1f86ec6e6e48480ddf1122b5d,traced,,THORChain payout of a swap from Tron,0,,False,1,1,33046.59,33046.11
+0x454f6768fbfc47af2ca22113451e17e6373dbdee,traced,,,1,,False,1,1,17599.87,157617.95
+0x4e0e75f9ab632f61f503c8041e8100ee7ca24810,traced,,,1,,False,4,7,441893.71,711470.65
+0x4554d09966e77b2d9193e50d9ec5e6560c65ac19,traced,,THORChain payout of a swap from Tron,0,,False,2,6,492935.52,648968.42
+0x3e5b9292dfade3cd15d21d37bf36e648f79a1663,traced,,,1,,False,1,0,33028.67,0.0
+0xcab1d38c689acfc799480eaf5ac618a28a22acf5,traced,,,1,,False,1,0,79790.05,0.0
+0xd37bbe5744d730a1d98d8dc97c42f0ca46ad7146,exit,bridge,THORChain_Router,0,,False,2,76,289115.0,10972668.15
+0xe201f3aea2fef3c5b39722e65079987779835326,traced,,,1,,False,1,0,68315.28,0.0
+0xf30ef7a3d350de7f6afe1c2e7267d5ee907705a0,traced,,,1,,False,1,0,81042.16,0.0
+0xfeceab4f10ec4f9b7c27ad9fe62ec2b94321e787,traced,,,1,,False,1,3,156033.89,428819.63
+0x48e7d46aa24f4eec452d83f582a60c9a9e45d762,traced,,THORChain payout of a swap from Tron,0,,False,1,3,109153.71000000002,121389.75
+0x1145e4661a7ca95af6913c219bd0e6d0ae5298bb,traced,,,2,,False,1,0,47.8,0.0
+0x1c7c2eb0e93d166acf71f3ee775e387dc9379f54,traced,,,2,,False,1,0,47.8,0.0
+0x29d8af69004144141a5b9baad418be2bb1d790c1,seed,,,2,,False,1,0,143400.0,0.0
+0x41fde64fe4bf27da11e67d102a0877c42c554eec,seed,,,2,,False,1,0,143400.0,0.0
+0xeed5530ad6b10e1237aa22ed17e3f3161d5ebac1,seed,,,2,,False,1,0,215100.0,0.0
+0xf79b08f270b3ead05332ee5328da1b497cf00375,seed,,,2,,False,1,0,207930.0,0.0
+0x5050f2c74f254f52a9324a27eb5e2f97cc2f2368,traced,,THORChain payout of a swap from Tron,0,,False,1,1,16121.68,16121.64
+0x51b8948b5404dbc367554dda0797808214145014,traced,,THORChain payout of a swap from Tron,0,,False,1,2,14030.460000000001,14029.3
+0x4fe5e655bc2e1cc2436f37fe010df77b7e68139e,traced,,,1,,False,1,0,10659.4,0.0
+0x5221d568d4a4c6c81a7665eebc120797dc4498e4,traced,,THORChain payout of a swap from Tron,0,,False,2,1,123012.74,123012.51
+0x681a7340755f84860fd6e44253a5a302774b2710,traced,,,1,,False,1,0,123012.51,0.0
+0x5324d79453f705c2bdfec7c0c13179156caccc06,traced,,THORChain payout of a swap from Tron,0,,False,1,1,32985.6,32985.17
+0x21e532b616090322034abe6b6b7b6db22e73c288,seed,,,2,,False,1,0,11328.6,0.0
+0x234822d319417385f919f6a90d738f0586a14f0c,seed,,,2,,False,1,0,12332.4,0.0
+0x3260e024aa619f0f9035fc4dc06d2f7790d767d8,seed,,,2,,False,1,0,10874.5,0.0
+0x44afae1ab9986e2c9ac9e807955ce0b6609f8edf,seed,,,2,,False,1,0,10587.7,0.0
+0x5ef63706a0e4fcdf703b11277b952f75da5c9d81,seed,,,2,,False,1,0,10157.5,0.0
+0xae9cccc3e3c36f6f679ced348dc26de812a05deb,seed,,,2,,False,1,0,10181.4,0.0
+0xcaf2cb146aa10cb57f55c717b557a74f94393bbc,seed,,,2,,False,1,0,11830.5,0.0
+0xfe08bf414acfa2e61ce8125eb19827db9e4f6a69,traced,,,2,,False,1,0,12929.9,0.0
+0x5918dfb93828ca451c317bd8ae9ab4b492684cd5,traced,,THORChain payout of a swap from Tron,0,,False,1,6,2506076.32,2506069.16
+0x0d15b57a5ba0a31a4774c03ddfacf79b289db9ce,exit,bridge,THORChain vault,1,,False,2,0,167061.0,0.0
+0x718f6c9df785bc4e323086de024ca822efbe8ab9,exit,bridge,THORChain vault,1,,False,4,0,55458.46,0.0
+0xdf940e5400b34f14b25f66b4cbfffb6c29b36d22,traced,,,1,,False,1,0,82.46,0.0
+0x59410d41a16a79e9d80d4be9803c8c4480768ca3,traced,,,2,,False,1,6,88119.3,1026333.3
+0x1576c6c664e2a28fc22701b49ba4c6f5bd6958b5,seed,,,3,,False,1,0,215100.0,0.0
+0x5297acdca81f176a542b2d5b273bf0ce388783ee,seed,,,3,,False,1,0,191200.0,0.0
+0x594d456db035c3f4964f721968c6f748ad8deee8,seed,,,3,,False,1,0,236610.0,0.0
+0x629cf66222ae3e0294d05d85ba31ba86000707be,traced,,,3,,False,2,0,2566.34,0.0
+0x865d63e8eba8441fc430d157a6670b948668863c,seed,,,3,,False,1,0,191200.0,0.0
+0xe788eaebf9f9404de81701250d5aba2b8ac58db2,seed,,,3,,False,1,0,191200.0,0.0
+0x5afc15915da01d98a5b2bafcac50dd7fb7652473,traced,,THORChain payout of a swap from Tron,0,,False,1,1,33420.06,33419.56
+0x5cb16734f6813728e378e9c3f618fa4a4cfe73b9,traced,,,1,,False,1,1,32126.81,116880.76
+0xc48eeb0fe0fddc62c605717b491a42915e61c425,traced,,,2,,False,1,0,116880.76,0.0
+0x60a4ca6b57aabd1d568548ffaf80be872c4bfaf5,traced,,,1,,False,1,1,32585.52,88119.3
+0x3ac169fccf1a6988359d1582179f3ab8acf7f2c5,seed,,,3,,False,1,0,88430.0,0.0
+0xb27b0f17edd7f46f7b11af8716c3e379844206cd,seed,,,3,,False,1,0,95600.0,0.0
+0x625aa0a10afd7e38a1e996f7b259e242f8213552,traced,,THORChain payout of a swap from Tron,0,,False,1,5,661322.45,661320.43
+0x4b4eaba6ccf272634705dde5638187f2e973b534,traced,,,1,,False,1,0,7.43,0.0
+0x630af8f6eb528695d2aa618b0abca25b0250331e,traced,,THORChain payout of a swap from Tron,0,,False,1,1,33265.4,33264.96
+0x63d42328ce3b3ee084c07c2a6d0349464257ce78,traced,,THORChain payout of a swap from Tron,0,,False,1,5,137258.82,137256.98
+0x1933ad49b3dccc3ad571664157715c1c95b4c7a3,traced,,,1,,False,1,0,1.67,0.0
+0x209990e6bdb2f9b5b66e8ca0248dbd2a1ad02099,traced,,,1,,False,1,0,8604.0,0.0
+0x8d38ba20e628e3d8a1e32e78fc172151db039c87,traced,,,1,,False,1,0,23.9,0.0
+0x9008d19f58aabd9ed0d60971565aa8510560ab41,exit,dex,GPv2Settlement,1,,False,4,0,300488.39,0.0
+0x659f1e7ccee6389f22a4d5cc570ab06323907ffb,traced,,THORChain payout of a swap from Tron,0,,False,2,2,38072.94,38072.94
+0xfbe7491f65de5d0a3cd385c9cec1e7d30bbc9434,traced,,THORChain payout of a swap from Tron,0,,False,2,2,50770.31,50770.28
+0x67c9ec30dd2abbcb863defadb72e1ee0c5484e3d,traced,,,1,,False,3,3,233928.97,497950.02
+0x17f2a396e43a4520f57e9c1b759fee6024a5bf4b,seed,,,2,,False,1,0,175367.62,0.0
+0x26f11c934a4f143b0e1ebc599c886ff679191e7c,seed,,,2,,False,1,0,174819.35,0.0
+0x58e441fdf3ebc92fdeef9ce5dd48ae142d48b738,seed,,,2,,False,1,0,147763.05,0.0
+0x6f7a96b99c906a1c67edd4ee78362c21e0b37f91,traced,,THORChain payout of a swap from Tron,0,,False,1,1,83077.52,83077.31
+0x77528bd6fa277c777001d232ab969b6f23052357,traced,,THORChain payout of a swap from Tron,0,,False,1,3,38733.23,38733.06
+0x1296296b638804ab6740160a53d6794adefff410,traced,,,1,,False,1,0,9560.0,0.0
+0xc1d13492285eb664951e201bf7c80c7c6318a1b5,exit,dex,SwftSwap,1,,False,1,0,9479.460000000001,0.0
+0x85280db5c69d06d2ed9aeeaeb00020a9d599a6a5,traced,,THORChain payout of a swap from Tron,0,,False,1,1,23390.72,33119.09
+0x86d82a09dce269a6cb44fae172f28d328d1a378d,traced,,,1,,False,1,4,19950.74,242852.11000000002
+0x8b439b6ea499a5ab6ee9c0b9322b4094fd3a8252,traced,,,2,,False,1,0,3447.86,0.0
+0x874858c301102eeb6a69cc21f5ca8718747b88f6,traced,,THORChain payout of a swap from Tron,0,,False,1,1,24299.95,24299.54
+0x87db50a52092edfd5cf3bbe17afb659fe30970b5,traced,,THORChain payout of a swap from Tron,0,,False,1,1,66689.29,66688.86
+0x96852125f11a6d1fdaa3867405d31d9263e647b8,traced,,THORChain payout of a swap from Tron,0,,False,1,1,34682.48,34682.03
+0x99bba086d352aeb2c4d426de9d299745e0ebd881,traced,,,1,,False,1,2,383590.22,383590.2
+0x86f139ee5c039c57664f1b46a13dafdf7503010b,traced,,,2,,False,1,0,383547.2,0.0
+0x970b40730cce86e31d746f4586dd97e8d3d6fafb,traced,,,2,,False,1,0,43.0,0.0
+0xa041bec4063d218363b062d7250357250befea01,traced,,THORChain payout of a swap from Tron,0,,False,2,4,28641.84,37931.6
+0x00de4d8658ab249627286fcf9f920b3078aea4fe,exit,busy,"38,229 transactions, 195 token transfers (bot or service?)",1,,False,1,0,14309.41,0.0
+0xad6340804f49e25be6866e7df922bafda0dfe5fe,exit,contract,Deposit,1,,False,1,0,9290.97,0.0
+0xbd81be1985e0a49695ee78b39f969ddc125b0004,traced,,,1,,False,1,1,14320.76,14320.76
+0xa0f2d6ff2f6fed94ce5804727daaba6ac2d0ead9,traced,,,2,,False,1,2,23899.99,314252.9
+0x24d2ab6ec7948286e1560ff5b4ac2b6ef95fbea0,traced,,,3,,False,1,0,134644.65,0.0
+0xba3cb449bd2b4adddbc894d8697f5170800eadec,exit,dex,CoWSwapEthFlow,3,,False,1,0,179608.25,0.0
+0xa167196c35ee1de27d793d6c2ce82c3be2740771,traced,,THORChain payout of a swap from Tron,0,,False,1,1,33562.37,33561.86
+0xa1ddac6395dfd759e1d6fcf360cd4bae9770d9ef,traced,,THORChain payout of a swap from Tron,0,,False,1,1,40063.759999999995,83334.26
+0xcd6bd85a559266d9a50c7e2b9be6d2907d0be8b5,traced,,,1,,False,1,0,83334.26,0.0
+0xa35b187c32d212ff39e1a68b82b5b9673dde6ae5,traced,,THORChain payout of a swap from Tron,0,,False,1,1,14383.92,14383.36
+0xa3d3e19715cfccb4a2e228bff966f6d4ca2babf2,traced,,THORChain payout of a swap from Tron,0,,False,2,4,86724.98,172018.52000000002
+0x2074756e63d5476de909266f146f070f29cadea3,seed,,,2,,False,1,0,9560.0,0.0
+0x2a8d96df253bbd94e5e11a80f029015a7ffb2e79,seed,,,2,,False,1,0,9548.05,0.0
+0x30ed3b48ca2e80fedb9b60437223f4621e292d80,exit,contract,,2,,False,1,0,669.2,0.0
+0x4022ee4e0bef1747cb8c9234e13b157d7fd10f2a,traced,,,2,,False,1,0,669.2,0.0
+0xa77dbcff966e82e4485d9535520d256499dc6521,exit,contract,Deposit,2,,False,1,0,669.2,0.0
+0xcdebb2782d53c7a9936f5323b156f1054f32c10c,exit,contract,Deposit,2,,False,1,0,671.93,0.0
+0xa578cb30b167f7985fb88efb6ad5d33731dfca11,traced,,THORChain payout of a swap from Tron,0,,False,1,1,10372.81,32585.52
+0xb07f26acdb8e166076acbde0fc373f6cf8a84ffa,traced,,THORChain payout of a swap from Tron,0,,False,1,1,18475.96,18475.52
+0xb0b9fe4ea68effd442552be26e4d4312f598c6f2,traced,,THORChain payout of a swap from Tron,0,,False,1,1,18962.26,18961.67
+0xb704b53cdb5eb056176075833d4ba903e67e77d4,traced,,THORChain payout of a swap from Tron,0,,False,1,1,12325.67,12325.33
+0xffb93e59fb64570125155cba0ed710347202ba84,traced,,,1,,False,1,1,12325.33,12325.33
+0xb88460d4ddaaa7502de9a45f752b99a24c8838d5,traced,,THORChain payout of a swap from Tron,0,,False,1,2,61020.26,86217.37000000001
+0x2169c8ae6d4dd1712f65a0dd6fbff9bac3f758d3,seed,,,2,,False,1,0,223943.0,0.0
+0x331fe324475768d972f005e6e8706d7c6c53f3d8,seed,,,2,,False,1,0,135274.0,0.0
+0x35f70b0f275b079ec291bdf8cbc7fca2aed9bd7e,seed,,,2,,False,1,0,255969.0,0.0
+0x3962bf4ca89a0b6779b43149dc510cfdd6a9e4de,seed,,,2,,False,1,0,327191.0,0.0
+0x3c9652ab567f62bd8bb15fd222da2bca2adaabe5,seed,,,2,,False,1,0,326235.0,0.0
+0x414e654e165086db5f7aa0a4f09eb13a8a5d305e,seed,,,2,,False,1,0,148419.0,0.0
+0x4f445026b7d635d65e559d8f2fa8087d5ec7fea0,traced,,,2,,False,1,0,23.9,0.0
+0x60a828e7909d8f895ab273fb6244c29be38bf07d,traced,,,2,,False,1,0,15.92,0.0
+0x6cd6d92fece6225e906c9e357364f3636006ef07,seed,,,2,,False,1,0,427093.0,0.0
+0x7b8aea3470afc8a34a66050fba9781044fc36c20,seed,,,2,,False,1,0,258120.0,0.0
+0x889353b5477f7294281f7969f0968189077df25e,seed,,,2,,False,1,0,152482.0,0.0
+0xa428b2787d7401ac37f11aadadf07a837695662f,seed,,,2,,False,1,0,256686.0,0.0
+0xb778d1c1efd780a4aef7f54d34a8da06ac9577e7,seed,,,2,,False,1,0,250472.0,0.0
+0xc6af7033b2a13fd421ddd36b62a4a489b8781ba5,seed,,,2,,False,1,0,253818.0,0.0
+0xdcbd1be66829e2caf7a4423b4ff34c602b4e28b7,seed,,,2,,False,1,0,225855.0,0.0
+0xe4f7688fa18db82aa6d4abcf795de9ac5da9508d,seed,,,2,,False,1,0,358022.0,0.0
+0xeec501ae60e841d1aa130342ed9f9b93180b89f5,seed,,,2,,False,1,0,318348.0,0.0
+0xfe8da5819d329a834c361eb847b028bee0b6b8a5,seed,,,2,,False,1,0,342009.0,0.0
+0xbdf29be43e3373153e1e9366a0d36609454e6ea4,traced,,THORChain payout of a swap from Tron,0,,False,1,1,77076.52,77076.49
+0xfe78339f3868948688e46fec1b7dd19965246821,traced,,,1,,False,1,0,77076.49,0.0
+0xc048bfbb0b272ee4fe0dc9cca85307cdc55ccc39,traced,,THORChain payout of a swap from Tron,0,,False,1,1,119517.41,119517.35
+0xc05249c03f2be76c9e0f1aec7d2a155d34be6934,traced,,THORChain payout of a swap from Tron,0,,False,1,3,224094.0,224093.91
+0x8dc8528e5155be882a5e22f00abc7ae4db621975,traced,,,1,,False,1,0,5700.95,0.0
+0xc4485ee496cd526dced5bdee0c0fb3913e6f4bd6,traced,,,2,,False,1,1,208233.18,208233.15
+0xc58e332fe35d31164d1377511128809bdf882d57,traced,,THORChain payout of a swap from Tron,0,,False,1,1,33370.75,33370.35
+0xc6554f09b6c9b0db6f0d1d9778602cd2ed983fc0,traced,,THORChain payout of a swap from Tron,0,,False,1,2,42149.71,42149.46
+0xc77513950dc88c03b644f05ce32dbd2ffeaa00ef,traced,,THORChain payout of a swap from Tron,0,,False,1,1,79425.84,79425.83
+0xf9a1b1383d54aaefca91630b648e0508511a8a7c,traced,,,1,,False,1,0,79425.83,0.0
+0xc951d4288dd8051ac94734b124aecdb49a50645b,traced,,THORChain payout of a swap from Tron,0,,False,1,1,42272.600000000006,42272.44
+0xca75ac5125b3764d0aeafbb98ab344118d6b708d,traced,,THORChain payout of a swap from Tron,0,,False,1,1,11346.57,11346.18
+0xcb5954ff6dd4dd83e31c32227e36ec976cff3d8b,traced,,THORChain payout of a swap from Tron,0,,False,1,5,302865.4,302865.37
+0x177a5fbde5106d8dd96e2bdf97d5111e137379c9,traced,,,1,,False,1,0,79827.93,0.0
+0x6c01e5797ec82959834fd5a86ee063a37720b297,traced,,,1,,False,1,0,20148.33,0.0
+0xab8e7b547678b7a475e0f320407d8ee8c33bb1b5,traced,,,1,,False,1,0,3391.65,0.0
+0xb1360db20f5c5a23fef6d132b791dbc768d0c129,traced,,,1,,False,1,0,62686.64,0.0
+0xe4d379ae2e588e50ce2aba24aea49f5cf5492f29,traced,,,1,,False,1,0,136810.82,0.0
+0xd31b6db25a4abaacd1918a9633192b4ad51af69f,traced,,THORChain payout of a swap from Tron,0,,False,1,1,53310.34,53309.91
+0x047057eed4417cf93aae7e550b20f9d1c74e5463,traced,,,0,,False,1,0,5107.11,0.0
+0x6886d587b59109febaaa414ba174ed479966f3b2,traced,,,0,,False,1,0,1651.48,0.0
+0xad952166b1742a470c1130ce87d1e14f05b7a181,traced,,,0,,False,1,0,3588.69,0.0
+0xb6566aa69ddc2424e9ef67004b11819a762ecd2b,traced,,,0,,False,1,0,4.75,0.0
+0xd3d6ad46c30f26758c724d1a7a3ed708f7e807a7,traced,,THORChain payout of a swap from Tron,0,,False,1,1,68214.32,68214.19
+0xd6297579c2724e277d37e94acb1e739dfe3c86e5,traced,,THORChain payout of a swap from Tron,0,,False,1,1,21919.57,33055.45
+0xdfa49a854e6055e3434d3066b3ecaa94e0e45f51,traced,,THORChain payout of a swap from Tron,0,,False,1,6,158569.11000000002,821318.55
+0xe00e438fbcb0eaf615c4d88b94b675728ac43551,traced,,THORChain payout of a swap from Tron,0,,False,1,1,32754.95,32754.47
+0xe607d4895514f10f6a47448593d308a1b1b4c771,traced,,THORChain payout of a swap from Tron,0,,False,1,1,33593.36,33592.87
+0xea9824977279c0f534d39c5f9121e45e3f7bea1b,traced,,THORChain payout of a swap from Tron,0,,False,1,8,1339326.04,1375190.1
+0xefa97d6d75da24c4f40013701e23493a8024a01c,traced,,THORChain payout of a swap from Tron,0,,False,1,1,10474.65,10474.23
+0xf10e8e4ff9a76c95b482ff6353d41eb012ba978c,traced,,THORChain payout of a swap from Tron,0,,False,1,1,383594.71,383590.22
+0xf6c4f1ccc98f627027ae03109937a6e4fdda8c55,traced,,THORChain payout of a swap from Tron,0,,False,1,1,29965.2,29964.77
+0xf6f4c8722b011f6ab93ec91dc7e905bfe7a27a33,traced,,THORChain payout of a swap from Tron,0,,False,1,1,32898.65,32898.24
+0xfa75bec23c9c5879a103f1f777ed1fc2bfd402f0,traced,,THORChain payout of a swap from Tron,0,,False,1,1,14728.38,14727.95
+0xfc90bd5835c9af0fc34ff5a426483ff6633ce098,traced,,THORChain payout of a swap from Tron,0,,False,1,1,34927.23,34926.8
+0xfd1181f3aae49f4ecf395eee114857b9d9fd74a8,traced,,THORChain payout of a swap from Tron,0,,False,1,1,31215.87,31215.4
+0xff54adcd798cfd42c7df3d0f4e5bc26282b58440,traced,,THORChain payout of a swap from Tron,0,,False,1,1,33663.14,33662.74
+0x25e14725d59299406fc09be138cbc53c769d3b49,seed,,,2,,False,1,0,191200.0,0.0
+0x57633b03fba81a1e383f6e88e5a39e600a81e3eb,seed,,,2,,False,1,0,143400.0,0.0
+0xe3518a40123863be808d36fc21af5b98f8513ab9,seed,,,2,,False,1,0,156261.66,0.0
+0x1438c40a80799c97c1c761ada63e1fdbb982a623,traced,,,1,,False,1,0,167170.54,0.0
+0x375cd27a24198effbb70a03650d826db98e88ebf,traced,,,1,,False,1,0,183800.77,0.0
+0x4a0e5814a2227f06a4cce69737383b497f161931,traced,,,1,,False,1,0,93543.05,0.0
+0x53d30409813053e96897c3bf32756d93fa2769c5,traced,,,1,,False,1,0,9797.46,0.0
+0x5bac7467aaa1a85741c731971ac0a4ca5688c293,traced,,,1,,False,1,0,142662.03,0.0
+0x709c50df03ffa7316ad4022ba4665bacfdce9154,traced,,,1,,False,1,0,224344.7,0.0
+0x0146d427c60fea75238de13166f5afa4c0888e91,traced,,,1,,False,1,0,162944.05,0.0
+0x375a133d49367ad2cca91c7d358b3e64a9ed47a7,traced,,,1,,False,1,0,143739.75,0.0
+0x3a125180a723c9ce59cafe3123450f2fa69d2fb3,traced,,,1,,False,1,0,141673.59,0.0
+0x6918174ba05c12e98657a4ddce0d09214065b8fe,traced,,,1,,False,1,0,174976.69,0.0
+0x97f70dfd2ef162b8a62da149e3cbfaa66ffdab0c,traced,,,1,,False,1,0,131367.25,0.0
+0xc807689ff29974fec51d9705cf19786bb2e6b482,traced,,,1,,False,1,0,233478.23,0.0
+0xd6ff558a70cadf4388d1ecee0627f0705dfdefdd,traced,,,1,,False,1,0,202331.63,0.0
+0xeaa5d2db52f8dccee1dcb381bcd7b3d1ad522132,traced,,,1,,False,1,0,184678.91,0.0
+0x04a454bb377725fc6d03649e0467462d9c0c4556,seed,,,2,,False,1,0,186420.0,0.0
+0x05dc19d892436acd56b1ebd78ae8c0f42cbf8bc0,seed,,,2,,False,1,0,121890.0,0.0
+0x0ca66669a498e685d6d7522acf2683559e70d7e7,traced,,,2,,False,1,0,23.9,0.0
+0x10e822671fe9c9b61af27ca8f750df49de83577a,seed,,,2,,False,1,0,188810.0,0.0
+0x1918bf25e5696ba0589649fcad69614d5eef8969,seed,,,2,,False,1,0,131450.0,0.0
+0x1b34d41b2791aa365e1350feb46bdd95c8aafbd4,seed,,,2,,False,1,0,191200.0,0.0
+0x1c59fed4188b8c1c11bd9aa0b3264e7c1648a528,traced,,,2,USDT,False,1,0,47.8,0.0
+0x1ffe7324c5b0986079a7c83313af763af5b85ca5,seed,,,2,,False,1,0,150570.0,0.0
+0x2b208ae33bd1447382420a0c4f0a806ed2c61927,seed,,,2,,False,1,0,191200.0,0.0
+0x341efe5878615d8f008984b320435d8ea8d68d9e,seed,,,2,,False,1,0,157740.0,0.0
+0x34bd20df2756cad9ce363814064f0b0be0365337,seed,,,2,,False,1,0,145790.0,0.0
+0x371660fd0de2d4d82d688a94995b3adbfb5f7fe6,seed,,,2,,False,1,0,205540.0,0.0
+0x48854ea25677ddf53b089747631c8e9ad641ef8d,seed,,,2,,False,1,0,191200.0,0.0
+0x672aeee83f49f41381ea75472c88d3365bb4c23c,seed,,,2,,False,1,0,143400.0,0.0
+0x67dd363ef51438a49f374a7fa53aff5c60114ffe,seed,,,2,,False,1,0,143400.0,0.0
+0xade457e604bafd008e51953b9289acf7953f089e,seed,,,2,,False,1,0,184030.0,0.0
+0xaf8117be3f8f84416f931fd636b3de6e72927e39,seed,,,2,,False,1,0,143400.0,0.0
+0xb2446c7fa64a7f4a53e27a39ba4926de314d343d,seed,,,2,,False,1,0,169690.0,0.0
+0xb87632c8d15e9e865836b8446ea4feedebaf9c02,seed,,,2,,False,1,0,143400.0,0.0
+0xd0a403c7050df8c5d6abba6b576bc2587266d5da,seed,,,2,,False,1,0,119500.0,0.0
+0xdfbb27e685dbd7d774b64473b21e60c6908d1a31,seed,,,2,,False,1,0,191200.0,0.0
+0xed2bcb1f7e3fc0b89b4427484f4cb4b820153e71,seed,,,2,,False,1,0,191200.0,0.0
+0xed6b8a7699112c01a1072712019946cacdaed7bc,seed,,,2,,False,1,0,191200.0,0.0
+0x2cff890f0378a11913b6129b2e97417a2c302680,exit,named,NEAR Intents,2,,False,1,0,12325.33,0.0

@@ -1,0 +1,49 @@
+<time>  RUN START final run, case binance: window 2026-10-29T20:00Z to 2026-11-12T20:00Z (--days 14), suffix offline, steps 2 to 7; python <python>; git 0000000
+<time>  note: until_2026-11-12T20_fbi_theft_offline exists without run_info.json: step 2 resumes it (an interrupted run or a copied cache)
+<time>  note: tron_until_2026-11-12T20_hops7_cap2000_offline exists without run_info.json: step 3 resumes it (an interrupted run or a copied cache)
+<time>  note: bitcoin_until_2026-11-12T20_fbi_offline exists without run_info.json: step 4 resumes it (an interrupted run or a copied cache)
+<time>  note: bitcoin_until_2026-11-12T20_tron_swaps_offline exists without run_info.json: step 5 resumes it (an interrupted run or a copied cache)
+<time>  step 2 ethereum: START python -u step2_trace.py binance --days 14 --hops 20 --tag fbi_theft_offline
+<time>  step 2 ethereum: DONE in <n> s; API calls 0, retries 0; transfers.csv 3473 rows, addresses.csv 1095 rows; preview False
+<time>  step 2 ethereum: START python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft_offline
+<time>  step 2 ethereum: DONE in <n> s; N = 1088, L = 973
+<time>  step 3 tron: START python -u step2_trace_tron.py binance --days 14 --hops 7 --cap 2000 --tag hops7_cap2000_offline
+<time>  step 3 tron: DONE in <n> s; TronGrid calls 0, retries 0; transfers.csv 19287 rows, addresses.csv 5613 rows; preview False
+<time>  step 3 tron: START python -u step3_build_network.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_offline
+<time>  step 3 tron: DONE in <n> s; N = 5613, L = 11288
+<time>  step 4 bitcoin: START python -u step2_trace_bitcoin.py binance --days 14 --tag fbi_offline
+<time>  step 4 bitcoin: DONE in <n> s; API calls 0, retries 0; transfers.csv 62 rows, addresses.csv 42 rows; preview False
+<time>  step 4 bitcoin: START python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_fbi_offline
+<time>  step 4 bitcoin: DONE in <n> s; N = 42, L = 51
+<time>  step 5 tron->bitcoin: START python -u link_tron_to_bitcoin.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_offline
+<time>  step 5 tron->bitcoin: DONE in <n> s; Bitcoin API calls 0; swaps into Bitcoin 150, by status {'linked': 149, 'no_payout_found': 1}; tron_to_bitcoin_payouts.csv 149 rows
+<time>  step 5 tron->bitcoin: START python -u step2_trace_bitcoin.py binance --days 14 --start-from tron_until_2026-11-12T20_hops7_cap2000_offline/tron_to_bitcoin_payouts.csv --tag tron_swaps_offline
+<time>  step 5 tron->bitcoin: DONE in <n> s; API calls 0, retries 0; transfers.csv 258 rows, addresses.csv 135 rows; preview False
+<time>  step 5 tron->bitcoin: START python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_tron_swaps_offline
+<time>  step 5 tron->bitcoin: DONE in <n> s; N = 110, L = 190
+<time>  step 6 tron->ethereum: START python -u trace_from_addresses.py binance --days 14 --tag tron_swaps_offline --memos tron_until_2026-11-12T20_hops7_cap2000_offline/bridge_memos.csv --not-in until_2026-11-12T20_fbi_theft_offline --cache-from until_2026-11-12T20_tron_swaps_cap2000
+<time>  step 6 tron->ethereum: DONE in <n> s; API calls 0, retries 0; transfers.csv 1275 rows, addresses.csv 256 rows; preview False
+<time>  step 6 tron->ethereum: START python -u step3_build_network.py binance --snapshot until_2026-11-12T20_tron_swaps_offline
+<time>  step 6 tron->ethereum: DONE in <n> s; N = 256, L = 344
+<time>  step 7 ethereum->bitcoin: START python -u link_thorchain.py binance --snapshot until_2026-11-12T20_fbi_theft_offline
+<time>  step 7 ethereum->bitcoin: DONE in <n> s; Blockscout calls 0, Bitcoin API calls 0; deposits 0, by status {}; vaults 0; payouts 0 with 0.0 BTC to 0 addresses
+<time>  step 7 ethereum->bitcoin: START python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft_offline
+<time>  step 7 ethereum->bitcoin: DONE in <n> s; N = 1088, L = 973
+<time>  step 7 ethereum->bitcoin: skipped python -u step2_trace_bitcoin.py binance --days 14 --start-from until_2026-11-12T20_fbi_theft_offline/thorchain_payouts.csv --tag eth_swaps_offline (until_2026-11-12T20_fbi_theft_offline/thorchain_payouts.csv has no rows)
+<time>  step 7 ethereum->bitcoin: skipped python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_eth_swaps_offline (bitcoin_until_2026-11-12T20_eth_swaps_offline/transfers.csv has no rows)
+<time>  RUN DONE in <n> s
+<time>  RUN START final run, case binance: window 2026-10-29T20:00Z to 2026-11-12T20:00Z (--days 14), suffix offline, steps 8 to 8; python <python>; git 0000000
+<time>  step 8 checks: START python -u check_tron_contracts.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000_offline
+<time>  step 8 checks: DONE in <n> s; TronGrid calls 0; contract_exits.csv 160 rows
+<time>  step 8 checks: START python -u find_recoveries.py binance --snapshot until_2026-11-12T20_fbi_theft_offline
+<time>  step 8 checks: FAILED (exit 1) after <n> s; last lines: File "<tests>/offline.py", line <n>, in refuse | raise NetworkBlocked("no network: every answer must come from the cache") | offline.NetworkBlocked: no network: every answer must come from the cache; resume with --from-step 8
+<time>  RUN STOPPED at step 8 after <n> s
+<time>  RUN START final run, case binance: window 2026-10-29T20:00Z to 2026-11-12T20:00Z (--days 14), suffix offline, steps 9 to 13; python <python>; git 0000000
+<time>  step 9 joined: START python -u step4_join_chains.py --eth until_2026-11-12T20_fbi_theft_offline --eth-swaps until_2026-11-12T20_tron_swaps_offline --tron tron_until_2026-11-12T20_hops7_cap2000_offline --btc bitcoin_until_2026-11-12T20_fbi_offline --btc-swaps bitcoin_until_2026-11-12T20_tron_swaps_offline --btc-eth-swaps bitcoin_until_2026-11-12T20_eth_swaps_offline --into-eth until_2026-11-04T20_fbi/thorchain_into_eth.csv --out joined_until_2026-11-12T20_offline
+<time>  step 9 joined: DONE in <n> s; N = 7019, L = 12828, weakly connected components 150
+<time>  step 10 holdings eth/btc: skipped (--suffix given: no writes to the shared holdings logs)
+<time>  step 11 holdings tron: skipped (--suffix given: no writes to the shared holdings logs)
+<time>  step 12 paid-out ratio: START python -u check_paid_out_ratio.py tron_until_2026-11-12T20_hops7_cap2000_offline
+<time>  step 12 paid-out ratio: DONE in <n> s; 
+<time>  step 13 analysis: skipped (the analysis reads the final 30-day snapshots only)
+<time>  RUN DONE in <n> s

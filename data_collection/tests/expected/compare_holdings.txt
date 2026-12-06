@@ -1,0 +1,23 @@
+runs: 2026-11-22T09:00:00.000000Z (8 addresses) and 2026-11-29T09:00:00.000000Z (9 addresses); in both: 8
+
+ethereum: 5 addresses in both runs
+  ETH held: 197,474.2 -> 147,474.2 (change -50,000.0010)
+  USD at the fixed prices: 0.475 bn -> 0.356 bn
+  addresses holding less ETH: 2; more: 0; largest drop -50,000.000000 ETH
+  addresses holding at least USD 1,000 less (ETH or BTC and tokens): 1; at least USD 1,000 more: 0
+  FBI-listed addresses among them: 2; holding less ETH: 2
+  by role (addresses, holding less): {'seed': (4, 2), 'traced': (1, 0)}
+  changed by USD 1,000 or more: role seed, on the FBI list True, USD 471,929,400 -> 352,429,400; tokens before: nan; after: nan
+
+bitcoin: 3 addresses in both runs
+  BTC held: 171.2 -> 150.5 (change -20.7500)
+  USD at the fixed prices: 0.014 bn -> 0.012 bn
+  addresses holding less BTC: 2; more: 0; largest drop -20.000000 BTC
+  addresses holding at least USD 1,000 less (ETH or BTC and tokens): 2; at least USD 1,000 more: 0
+  FBI-listed addresses among them: 2; holding less BTC: 1
+  by role (addresses, holding less): {'seed': (2, 1), 'traced': (1, 1)}
+  addresses with new transactions since the older run: 2
+  changed by USD 1,000 or more: role seed, on the FBI list True, USD 9,579,750 -> 7,989,750; tokens before: nan; after: nan
+  changed by USD 1,000 or more: role traced, on the FBI list False, USD 59,625 -> 0; tokens before: nan; after: nan
+
+addresses only in the newest run: 1 ({'ethereum': 1})

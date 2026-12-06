@@ -1,0 +1,114 @@
+until_2026-11-12T20_tron_swaps_cap2000: 2026-10-29T20:00 to 2026-11-12T20:00 UTC, 3 hops, 1275 transfers, 256 addresses, 256 API calls in this run
+
+START LIST: 75 addresses from tron_until_2026-11-12T20_hops7_cap2000/bridge_memos.csv, 747 memos, memo USD 11,206,323
+  followed                    72  memo USD   11,196,723  from THORChain USD   10,962,316
+  below_min_usd_to_expand      3  memo USD        9,600  from THORChain USD       10,347
+    0x047057ee  below_min_usd_to_expand    memo USD      4,800  from THORChain USD      5,107  traced  
+    0xad952166  below_min_usd_to_expand    memo USD      3,200  from THORChain USD      3,589  traced  
+    0x6886d587  below_min_usd_to_expand    memo USD      1,600  from THORChain USD      1,651  traced  
+
+FROM THORCHAIN (hop 0): 798 transfers, USD 10,972,663, 4,508.0532 ETH, to 75 addresses, from 0xd37bbe57 THORChain_Router (798)
+  first 2026-10-30T04:44, last 2026-11-04T04:42 UTC; by day: 2026-10-30 150 (USD 3,018,196), 2026-10-31 631 (USD 7,725,540), 2026-11-03 16 (USD 227,512), 2026-11-04 1 (USD 1,416)
+  memo of the payout: tron_memo                 734 transfers  USD   10,139,837
+  memo of the payout: deposit_not_in_memos       64 transfers  USD      832,827
+  deposit_not_in_memos: 32 of 64 name a transfer of tron_until_2026-11-12T20_hops7_cap2000/transfers.csv ({'USDT': 32}; a TRC-20 transfer has no note, so no memo row), USD 280,707; the other 32 (USD 552,120) are not in that trace
+  memos of the start list without a linked payout in the window: 13 of 747, memo USD 161,161, to 9 addresses, 2026-10-31T00:21 to 2026-10-31T11:39 UTC
+  everything the start addresses received from their first THORChain transfer to the end of the window (cached downloads): from THORChain USD 10,972,663, from outside this trail USD 1,211,637, from traced in this trail USD 311,232, from a start address USD 135,189, from exit in this trail USD 21,022
+  linked payouts: delay after the Tron deposit min 1.1, median 18.9, max 4871.4 minutes; 734 Tron deposits (memo USD 11,045,162) from 68 Tron senders
+
+THE TRACE: addresses by role and hop
+  exit      hop  0: 1
+  exit      hop  1: 11
+  exit      hop  2: 4
+  seed      hop  2: 81
+  seed      hop  3: 7
+  traced    hop  0: 75
+  traced    hop  1: 55
+  traced    hop  2: 21
+  traced    hop  3: 1
+  traced wallets: 152, followed 131, incomplete downloads 0
+  traced wallets not followed that received at least USD 10,000 (the edge of the trace): 0, USD 0; by hop: 
+
+WHERE THE MONEY WENT (transfers of hop 1 and later; a coin is counted again each time it moves)
+  into traced             USD     16,780,664  (91 addresses)
+  into seed               USD     15,040,661  (88 addresses)
+  into exit:dex           USD        366,396  (3 addresses)
+  into exit:bridge        USD        300,377  (3 addresses)
+  into exit:busy          USD        267,744  (4 addresses)
+  into exit:contract      USD        157,442  (5 addresses)
+  into exit:named         USD         12,325  (1 addresses)
+  largest exits:
+    0x9008d19f  USD      300,488  hop  1  dex       GPv2Settlement
+    0xd37bbe57  USD      230,758  hop  0  bridge    THORChain_Router
+    0x0d15b57a  USD      167,061  hop  1  busy      8,310 transactions, 18 token transfers (bot o
+    0x8eed5e28  USD      146,140  hop  1  contract  Permit2Proxy
+    0xf99f08f6  USD       56,428  hop  1  dex       GenericSwapExecutor
+    0x718f6c9d  USD       55,458  hop  1  busy      8,415 transactions, 15 token transfers (bot o
+    0x51649cf8  USD       43,328  hop  1  bridge    THORChain vault
+    0x46f3fb8c  USD       30,915  hop  1  busy      8,215 transactions, 25 token transfers (bot o
+    0x4d39d5c5  USD       26,290  hop  1  bridge    THORChain vault
+    0x00de4d86  USD       14,309  hop  1  busy      38,229 transactions, 195 token transfers (bot
+  hop 1 only (paid by the start addresses): traced USD 11,844,161, exit:bridge USD 300,377, exit:busy USD 201,063, exit:contract USD 121,682, exit:dex USD 95,504
+
+SEEDS AND FBI LIST: 88 seeds reached, 88 of them on the FBI list; FBI-listed addresses in the snapshot (any role): 88
+  88 transfers, USD 15,040,661, 6,293.1637 ETH; assets {'ETH': 88}; by hop {2: 81, 3: 7}; 2026-10-30T07:07 to 2026-10-31T13:31 UTC; seeds with one transfer: 88
+  largest: 0x6cd6d92f USD 427,093, 0xe4f7688f USD 358,022, 0xfe8da581 USD 342,009, 0x3962bf4c USD 327,191, 0x3c9652ab USD 326,235
+  other roles from seeds.csv or step 2: {}
+  the payers of the seeds: 11 wallets ({'traced': 11}); they paid the seeds USD 15,040,661 and received USD 7,705,607 in this trail; 0 of them are in until_2026-11-04T20_fbi/funders_back.csv:
+    0xbb3b974e  hop 1  paid seeds USD  4,259,936  received in this trail USD  2,841,614
+    0x104b9aee  hop 1  paid seeds USD  3,770,703  received in this trail USD  2,002,031
+    0xfee1a3d8  hop 1  paid seeds USD  3,482,230  received in this trail USD  1,486,912
+    0x59410d41  hop 2  paid seeds USD  1,025,310  received in this trail USD     88,119
+    0x4e0e75f9  hop 1  paid seeds USD    709,830  received in this trail USD    441,894
+    0x1be665fb  hop 1  paid seeds USD    523,410  received in this trail USD    359,439
+    0x67c9ec30  hop 1  paid seeds USD    497,950  received in this trail USD    233,929
+    0xdc965d4e  hop 1  paid seeds USD    490,862  received in this trail USD    100,644
+    0x612a566a  hop 2  paid seeds USD    184,030  received in this trail USD     88,767
+    0x53e78834  hop 1  paid seeds USD     77,293  received in this trail USD     42,549
+    0xa4c9098a  hop 1  paid seeds USD     19,108  received in this trail USD     19,708
+
+THORCHAIN DEPOSITS BY THE TRAIL: 10 transfers, USD 300,377, 10 transactions (memo: one cached Blockscout call each)
+    2026-11-03T22:36  0x06166ecd (0) -> 0x4d39d5c5  5.0000 ETH  USD 11,950  to BTC.BTC bc1q3zctfk (also named in 6 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 93,230, 2026-11-03T22:20 to 2026-11-04T10:46)
+    2026-11-03T22:47  0x63d42328 (0) -> 0x4d39d5c5  1.0000 ETH  USD 2,390  to BTC.BTC bc1q0dp04u (also named in 4 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 19,840, 2026-11-03T22:26 to 2026-11-03T22:37)
+    2026-11-03T22:48  0x022a65a3 (0) -> 0x4d39d5c5  5.0000 ETH  USD 11,950  to BTC.BTC bc1qu0xy0z (also named in 5 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 73,029, 2026-11-03T22:38 to 2026-11-03T22:45)
+    2026-11-03T22:50  0x022a65a3 (0) -> 0x51649cf8  5.4000 ETH  USD 12,906  to BTC.BTC bc1qu0xy0z (also named in 5 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 73,029, 2026-11-03T22:38 to 2026-11-03T22:45)
+    2026-11-03T23:07  0x625aa0a1 (0) -> 0x51649cf8  5.5000 ETH  USD 13,145  to BTC.BTC bc1qzp7uyj (also named in 3 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 47,002, 2026-11-03T22:31 to 2026-11-03T22:40)
+    2026-11-03T23:07  0x5918dfb9 (0) -> 0x51649cf8  4.9000 ETH  USD 11,711  to BTC.BTC bc1q82cksu (also named in 6 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 67,485, 2026-11-03T20:04 to 2026-11-04T10:45)
+    2026-11-03T23:57  0x63d42328 (0) -> 0x51649cf8  2.3290 ETH  USD 5,566  to BTC.BTC bc1q0dp04u (also named in 4 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 19,840, 2026-11-03T22:26 to 2026-11-03T22:37)
+    2026-11-04T02:15  0x4554d099 (0) -> 0xd37bbe57  8.8328 ETH  USD 21,110  to BTC.BTC bc1qp967zh (also named in 3 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 129,117, 2026-11-04T02:13 to 2026-11-04T03:18)
+    2026-11-05T20:30  0x4554d099 (0) -> 0xd37bbe57  43.8595 ETH  USD 104,824  to BTC.BTC bc1qp967zh (also named in 3 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 129,117, 2026-11-04T02:13 to 2026-11-04T03:18)
+    2026-11-05T20:32  0x4554d099 (0) -> 0xd37bbe57  43.8593 ETH  USD 104,824  to BTC.BTC bc1qp967zh (also named in 3 memos of tron_until_2026-11-12T20_hops7_cap2000, USD 129,117, 2026-11-04T02:13 to 2026-11-04T03:18)
+
+OVERLAP WITH until_2026-11-12T20_fbi_theft_hops5: 104 of 256 addresses are in both
+  here seed     there seed     88
+  here traced   there funder   15
+  here exit     there exit     1
+    traced here: 0xbb3b974e  received USD    2,841,614 here; there role funder, hop -1,  
+    traced here: 0x104b9aee  received USD    2,002,031 here; there role funder, hop -1,  
+    traced here: 0xfee1a3d8  received USD    1,486,912 here; there role funder, hop -1,  
+    traced here: 0x4e0e75f9  received USD      441,894 here; there role funder, hop -1,  
+    traced here: 0x1be665fb  received USD      359,439 here; there role funder, hop -1,  
+    traced here: 0x67c9ec30  received USD      233,929 here; there role funder, hop -1,  
+    traced here: 0xdc965d4e  received USD      100,644 here; there role funder, hop -1,  
+    traced here: 0x612a566a  received USD       88,767 here; there role funder, hop -1,  
+    traced here: 0x59410d41  received USD       88,119 here; there role funder, hop -1,  
+    traced here: 0x53e78834  received USD       42,549 here; there role funder, hop -1,  
+  transfers of the trail into addresses of until_2026-11-12T20_fbi_theft_hops5: 305, USD 22,830,322 (into its exits USD 56,428, its seeds USD 15,040,661, its traced wallets USD 0)
+
+AFTER 4 NOV 2026 20:00 UTC: 23 transfers, USD 995,030
+  by hop: 1 9, 2 13, 3 1; by day: 2026-11-05 20, 2026-11-06 2, 2026-11-07 1
+  senders 6, receivers by role: traced 15, exit 8
+    2026-11-05T20:07  0xc4485ee4 -> 0x4554d099 (traced )  87.1268 ETH  USD 208,233  hop 3
+    2026-11-05T20:30  0x4554d099 -> 0xd37bbe57 (exit bridge)  43.8595 ETH  USD 104,824  hop 1
+    2026-11-05T20:32  0x4554d099 -> 0xd37bbe57 (exit bridge)  43.8593 ETH  USD 104,824  hop 1
+    2026-11-05T20:05  0xfeceab4f -> 0xc4485ee4 (traced )  29.2547 ETH  USD 69,919  hop 2
+    2026-11-05T20:03  0x4554d099 -> 0xfeceab4f (traced )  66,000.8930 DAI  USD 66,001  hop 1
+    2026-11-05T20:04  0xfeceab4f -> 0x9008d19f (exit dex)  66,000.8930 DAI  USD 66,001  hop 2
+    2026-11-05T20:02  0xfeceab4f -> 0xc4485ee4 (traced )  26.5790 ETH  USD 63,524  hop 2
+    2026-11-05T20:01  0x4554d099 -> 0xfeceab4f (traced )  60,000.0000 DAI  USD 60,000  hop 1
+    2026-11-05T20:01  0xfeceab4f -> 0x9008d19f (exit dex)  60,000.0000 DAI  USD 60,000  hop 2
+    2026-11-05T19:53  0xfeceab4f -> 0xc4485ee4 (traced )  17.9507 ETH  USD 42,902  hop 2
+
+ELLIPTIC'S LIST (elliptic_binance_blocklist_2026-11-12.csv, 0 Ethereum addresses; file not found)
+
+API calls of this summary: 0 (memos of THORChain deposits not cached yet)

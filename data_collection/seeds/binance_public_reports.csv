@@ -1,0 +1,57 @@
+address,chain,role,source,evidence_tx,note
+0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c,ethereum,attacker,hackmd_kethcode;cryptoticker;etherscan_label,0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3,"main recipient: 167,464 ETH and about 63 tokens from Binance 14, 28,005.6 ETH from Binance 16; Etherscan label 'Binance Hot Wallet Exploiter 2'; USDC-blacklisted 21:04:59 UTC"
+0x7c8601d4645b93cea45f71e118a729332e6b5ca0,ethereum,attacker,hackmd_kethcode,0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3,sent the sweep transactions to the delegated Binance 14 wallet
+0x8532fa14acaf483729c449b8458aeddb900543d4,ethereum,attacker,hackmd_kethcode;cryptoticker,,"holds about 197,460 ETH (parked as of 3 Nov 2026)"
+0xfd41da53d1175b29d40599a0e63545067f58f408,ethereum,attacker,hackmd_kethcode,,preparation funder (Tornado Cash withdrawals)
+0xe4f9070e1316de2988fc6f869fead8fb99cc74cd,ethereum,attacker,hackmd_kethcode,,gas funder
+0x837810e3be7a3e89c570e7a01a13d3b566aafbc3,ethereum,attacker,hackmd_kethcode,,rehearsal account (preparation)
+0x9c29ba2de4b2d6c3630685650663cfe7b70dbb6b,ethereum,attacker,hackmd_kethcode,,rehearsal account (preparation)
+0x43aedb9bad6219677a2c8d6858321c16988404bd,ethereum,attacker,hackmd_kethcode,,rehearsal account (preparation)
+0x24a4ae3674f08b70665fcb91f2aa6ad204aba4de,ethereum,attacker,hackmd_kethcode,,collected the rehearsal accounts' test sweeps
+0x9749292d74fd460982d0912ea9515ea24736c762,ethereum,attacker,hackmd_kethcode,,500m USDT branch
+0x811f15855476156ebf86ba3b84fafb8ceaa4e84c,ethereum,attacker,hackmd_kethcode,,intermediate on the 175m USDT route
+0xaa246bf639586a6ba46762d378ce50ca4fc654a0,ethereum,attacker,hackmd_kethcode,,holds about 175m USDT
+0x0ddf0480016e6bcb2c1f5d190d221fba1320697e,ethereum,attacker,hackmd_kethcode,,200m USDT branch
+0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a,ethereum,attacker,hackmd_kethcode,,Aave borrower (supplied USDT and borrowed WETH)
+0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb,ethereum,attacker,hackmd_kethcode,,intermediate on the 200m branch
+0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1,ethereum,attacker,hackmd_kethcode,,intermediate on the 200m branch
+0xccbef95633adb5cd2b5038db5a38d77e726ca263,ethereum,attacker,hackmd_kethcode,,intermediate on the 200m branch
+0xb171ca86f82070282138352ff7111b494060c8c3,ethereum,attacker,hackmd_kethcode,,"holds about 30m USDT and 57,891 ETH"
+0x5c23023ca6633f91ded909b4a753a3ca00fea4fc,ethereum,attacker,hackmd_kethcode,,intermediate on the RLUSD route
+0x008f06f04b72da2621a4f37f5531cc7352187dcd,ethereum,attacker,hackmd_kethcode,,RLUSD destination (about 88.5m RLUSD)
+0x470b3f37e4afabbb0cbf02024b171da89fa5f0a4,ethereum,attacker,hackmd_kethcode,,additional funded destination (20 ETH)
+0x3e2bf1ac6bf0934bbba6456c341c2ecbced632d5,ethereum,attacker,hackmd_kethcode,,received ETH; later used for the Arbitrum consolidation
+0x63e842b054bd624a465454d533c33f573e9c6fae,ethereum,attacker_contract,hackmd_kethcode,0xad99264d5532ae0dd04b2004eebda05f25657e70dacb764f7ac8d4ccd051298b,sweeper code that Binance 14 was delegated to (EIP-7702); holds no funds itself
+0x19bee294a6daab49c9e5ab69a5da6c035c70f2bf,ethereum,attacker_contract,hackmd_kethcode,,earlier sweeper code (preparation)
+0x28c6c06298d514db089934071355e5743bf21d60,ethereum,victim,dune_cex_labels;hackmd_kethcode,0xad99264d5532ae0dd04b2004eebda05f25657e70dacb764f7ac8d4ccd051298b,Binance 14 hot wallet (delegated to the sweeper with EIP-7702)
+0xdfd5293d8e347dfe59e90efd55b2956a1343963d,ethereum,victim,dune_cex_labels;hackmd_kethcode,,Binance 16 hot wallet (nine direct signed transfers)
+0xee7ae85f2fe2239e27d9c1e23fffe168d63b4055,ethereum,victim,hackmd_kethcode,0xdc102dd89dded5a83f1008906883ffb7c81ff3b7d7965d8c7277d170b5e17481,Binance Hot Wallet 34 (smart wallet owned by Binance 14; 823m USDC)
+0x22132139bf7f3921b1cadeab931f4fbf7bf2bc9e,ethereum,exclude,hackmd_kethcode,0xf56867f0b81faa1ac92fd99492398ff089886aa11fb41288529178813062a1c6,sent the 200m USDT top-up to Binance 14 during the attack; probably Binance-internal
+0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc,ethereum,exclude,hackmd_kethcode,,Tornado Cash 0.1 ETH pool
+0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936,ethereum,exclude,hackmd_kethcode,,Tornado Cash 1 ETH pool
+0xd90e2f925da726b50c4ed8d0fb90ad053324f31b,ethereum,exclude,hackmd_kethcode,,Tornado Cash router
+0x213cfeb89529efc2eae2a502d4a8253fe4ae76ef,ethereum,exclude,hackmd_kethcode,,relayer that submitted Tornado withdrawals; not shown to be the attacker
+0x5555555731006f71f121144534ca7c8799f66aa3,ethereum,exclude,hackmd_kethcode,,relayer that submitted Tornado withdrawals; not shown to be the attacker
+0x0a5b2bf3ccfb44c1d22f07eed9553ecba752d4ad,ethereum,exclude,hackmd_kethcode,,relayer that submitted Tornado withdrawals; not shown to be the attacker
+0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2,ethereum,exclude,hackmd_kethcode,,Aave V3 pool
+0xd01607c3c5ecaba394d8be377a08590149325722,ethereum,exclude,hackmd_kethcode,,Aave WETH gateway
+0xe3478b0bb1a5084567c319096437924948be1964,ethereum,exclude,hackmd_kethcode,,MetaMask Gas Station swap service
+0x9749f766186d9544a421f5414c92182fa50dc762,ethereum,exclude,hackmd_kethcode,,look-alike of 0x9749292d... (address poisoning)
+0x9749762465715d3cb1f142791f22a6d22e85c762,ethereum,exclude,hackmd_kethcode,,look-alike of 0x9749292d... (address poisoning)
+bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h,bitcoin,victim,hackmd_kethcode,,Binance-labelled source of the 18270.2 BTC
+bc1q0mtc2f5agpkvlq6hhahmfr3hlr55kyfjhl2mnm,bitcoin,attacker,hackmd_kethcode,,received 18270.2 BTC and passed it on
+bc1qt8mrl9uchasf7pqhwlz6ezm9g44x7xj0vs6zqz,bitcoin,attacker,hackmd_kethcode,,first hop (6636.8 BTC)
+bc1qhuq4genel5cuj00p7ggn30dwnzzjsw8mz3z2je,bitcoin,attacker,hackmd_kethcode,,first hop (3696.6 BTC)
+bc1qn43ejagzgxgle394ynmv5sv3f9ydc48qme7t02,bitcoin,attacker,hackmd_kethcode,,first hop (1946.9 BTC)
+bc1qxrxujwxfnvz040jw76d26zhjdg5jura7hs968s,bitcoin,attacker,hackmd_kethcode,,first hop (1000 BTC)
+bc1qs3aej5tmcdz0vctz8y9rjcxtxg8v5385577s56,bitcoin,attacker,hackmd_kethcode,,first hop (1000 BTC)
+bc1qnq6jj9jmlf3945m3l8s0kxnqehrsga300k8t3s,bitcoin,attacker,hackmd_kethcode,,first hop (1000 BTC)
+bc1qjwdw6vrzq4vf6hckutvx4ucj86awwv99mxnz7w,bitcoin,attacker,hackmd_kethcode,,first hop (1000 BTC)
+bc1q0ts8gaf9ht0rr4u02hr56f8thndqsc4kmkmfv3,bitcoin,attacker,hackmd_kethcode,,first hop (1000 BTC)
+bc1qxg0l4p6xc50zuv9cl5f0l0wmaxjpg8wcy7s9ra,bitcoin,attacker,hackmd_kethcode,,first hop (437.7 BTC)
+bc1q96qkjsye5qruf9yksqdqg09lzdmur7wau2ga6u,bitcoin,attacker,hackmd_kethcode,,first hop (409.5 BTC)
+bc1qrsrh56k4rpal88w0xpjuul0m78ud62akcwue5e,bitcoin,attacker,hackmd_kethcode,,first hop (142.7 BTC)
+TDqSquXBgUCLYvYC4XZgrprLK589dkhSCf,tron,victim,hackmd_kethcode,,Binance-Hot 7 (Tron source)
+TG5iBMQPrDzJJAUM8GMVBf1hRaJ1wvzsGi,tron,attacker,hackmd_kethcode,,main Tron recipient
+TPBkSjkCMn2ckrMuAP8n2J1jdjbw76bKN4,tron,attacker,hackmd_kethcode,,forwarded 300m USDT
+TCzBTkqn66yApqbYoPezaEQosM5DAd7Y62,tron,attacker,hackmd_kethcode,,received 65.99m USDT; onward path not traced in the source

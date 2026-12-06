@@ -1,0 +1,90 @@
+token,symbol,decimals,price_usd,why
+0x111111111117dc0aa78b770fa6a738034120c302,1INCH,18,0.083491,listed token received by 0x5227 (main recipient) after the hack
+0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9,AAVE,18,130.79,listed token received by 0x5227 (main recipient) after the hack
+0x4d224452801aced8b2f0aebe155379bb5d594381,APE,18,0.114386,listed token received by 0x5227 (main recipient) after the hack
+0xbb0e17ef65f82ab018d8edd776e8dd940327b28b,AXS,18,0.869525,listed token received by 0x5227 (main recipient) after the hack
+0x62d0a8458ed7719fdaf978fe5929c6d342b0bfce,BEAM,18,0.00441785,listed token received by 0x5227 (main recipient) after the hack
+0x5283d291dbcf85356a21ba090e6db59121208b44,BLUR,18,0.00750494,listed token received by 0x5227 (main recipient) after the hack
+0xb8c77482e45f1f44de1745f52c74426c631bdd52,BNB,18,710.51,listed token received by 0x5227 (main recipient) after the hack
+0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94,CFG,18,0.099429,listed token received by 0x5227 (main recipient) after the hack
+0xc00e94cb662c3520282e6f5717214004a7f26888,COMP,18,20.25,listed token received by 0x5227 (main recipient) after the hack
+0xddb3422497e61e13543bea06989c0789117555c5,COTI,18,0.00999356,listed token received by 0x5227 (main recipient) after the hack
+0xd533a949740bb3306d119cc777fa900ba034cd52,CRV,18,0.271538,listed token received by 0x5227 (main recipient) after the hack
+0x491604c0fdf08347dd1fa4ee062a822a5dd06b5d,CTSI,18,0.02633049,listed token received by 0x5227 (main recipient) after the hack
+0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b,CVX,18,1.89,listed token received by 0x5227 (main recipient) after the hack
+0x6b175474e89094c44da98b954eedeac495271d0f,DAI,18,1,listed token received by 0x5227 (main recipient) after the hack
+0x081131434f93063751813c619ecca9c4dc7862a3,DAR,6,0.03233483,listed token received by 0x5227 (main recipient) after the hack
+0xec53bf9167f50cdeb3ae105f56099aaab9061f83,EIGEN,18,0.181772,listed token received by 0x5227 (main recipient) after the hack
+0x57e114b691db790c35207b2e685d4a43181e6061,ENA,18,0.178724,listed token received by 0x5227 (main recipient) after the hack
+0xc18360217d8f7ab5e7c516566761ea12ce7f9d72,ENS,18,5.01,listed token received by 0x5227 (main recipient) after the hack
+0xe2ad0bf751834f2fbdc62a41014f84d67ca1de2a,ERA,18,0.069152,listed token received by 0x5227 (main recipient) after the hack
+0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb,ETHFI,18,0.586156,listed token received by 0x5227 (main recipient) after the hack
+0x9d1a7a3191102e9f900faa10540837ba84dcbae7,EURI,18,1.12,listed token received by 0x5227 (main recipient) after the hack
+0xc5f0f7b66764f6ec8c8dff7ba683102295e16409,FDUSD,18,0.997833,listed token received by 0x5227 (main recipient) after the hack
+0xaea46a60368a7bd060eec7df8cba43b7ef41ad85,FET,18,0.156228,listed token received by 0x5227 (main recipient) after the hack
+0x419d0d8bdd9af5e606ae2232ed285aff190e711b,FUN,8,0.00121224,listed token received by 0x5227 (main recipient) after the hack
+0x9c7beba8f6ef6643abd725e45a4e8387ef260649,G,18,0.00318113,listed token received by 0x5227 (main recipient) after the hack
+0xde30da39c46104798bb5aa3fe8b9e0e1f348163f,GTC,18,0.216443,listed token received by 0x5227 (main recipient) after the hack
+0xf57e7e7c23978c3caec3c3548e3d615c346e79ff,IMX,18,0.122092,listed token received by 0x5227 (main recipient) after the hack
+0x0fc2a55d5bd13033f1ee0cdd11f60f7efe66f467,LA,18,0.059776,listed token received by 0x5227 (main recipient) after the hack
+0x5a98fcbea516cf06857215779fd812ca3bef1b32,LDO,18,0.342124,listed token received by 0x5227 (main recipient) after the hack
+0x514910771af9ca656af840dff83e8264ecf986ca,LINK,18,11.43,listed token received by 0x5227 (main recipient) after the hack
+0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f,LSK,18,0.201906,listed token received by 0x5227 (main recipient) after the hack
+0x58d97b57bb95320f9a05dc918aef65434969c2b2,MORPHO,18,2.22,listed token received by 0x5227 (main recipient) after the hack
+0x7cf9a80db3b29ee8efe3710aadb7b95270572d47,NIL,6,0.066413,listed token received by 0x5227 (main recipient) after the hack
+0x1776e1f26f98b1a5df9cd347953a26dd3cb46671,NMR,18,9.45,listed token received by 0x5227 (main recipient) after the hack
+0x8207c1ffc5b6804f6024322ccf34f29c3541ae26,OGN,18,0.02486001,listed token received by 0x5227 (main recipient) after the hack
+0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3,ONDO,18,0.399265,listed token received by 0x5227 (main recipient) after the hack
+0x45804880de22913dafe09f4980848ece6ecbaf78,PAXG,18,4107.18,listed token received by 0x5227 (main recipient) after the hack
+0x808507121b80c02388fad14726482e061b8da827,PENDLE,18,1.74,listed token received by 0x5227 (main recipient) after the hack
+0x6982508145454ce325ddbe47a25d4ec3d2311933,PEPE,18,4.93e-06,listed token received by 0x5227 (main recipient) after the hack
+0x6c5ba91642f10282b576d91922ae6448c9d52f4e,PHA,18,0.03804703,listed token received by 0x5227 (main recipient) after the hack
+0x4c1746a800d224393fe2470c70a35717ed4ea5f1,PLUME,18,0.01425765,listed token received by 0x5227 (main recipient) after the hack
+0xfc82bb4ba86045af6f327323a46e80412b91b27d,PROM,18,5.43,listed token received by 0x5227 (main recipient) after the hack
+0x0fd10b9899882a6f2fcb5c371e17e70fdee00c38,PUNDIX,18,0.096934,listed token received by 0x5227 (main recipient) after the hack
+0x4a220e6096b25eadb88358cb44068a3248254675,QNT,18,201.87,listed token received by 0x5227 (main recipient) after the hack
+0x31c8eacbffdd875c74b94b077895bd78cf1e64a3,RAD,18,0.237739,listed token received by 0x5227 (main recipient) after the hack
+0x526526528f35ac738177003b8773b402b8df8143,RE,18,0.313535,listed token received by 0x5227 (main recipient) after the hack
+0xc43c6bfeda065fe2c4c11765bf838789bd0bb5de,RED,18,0.147163,listed token received by 0x5227 (main recipient) after the hack
+0x8292bb45bf1ee4d140127049757c2e0ff06317ed,RLUSD,18,1,listed token received by 0x5227 (main recipient) after the hack
+0x32b4d049fe4c888d2b92eecaf729f44df6b1f36e,ROBO,18,0.00491517,listed token received by 0x5227 (main recipient) after the hack
+0x320623b8e4ff03373931769a31fc52a4e78b5d70,RSR,18,0.00151228,listed token received by 0x5227 (main recipient) after the hack
+0x3845badade8e6dff049820680d1f14bd3903a5d0,SAND,18,0.04472979,listed token received by 0x5227 (main recipient) after the hack
+0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce,SHIB,18,4.72e-06,listed token received by 0x5227 (main recipient) after the hack
+0x56072c95faa701256059aa122697b133aded9279,SKY,18,0.066342,listed token received by 0x5227 (main recipient) after the hack
+0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f,SNX,18,0.174448,listed token received by 0x5227 (main recipient) after the hack
+0x6b7774cb12ed7573a7586e7d0e62a2a563ddd3f0,SOPH,18,0.00136642,listed token received by 0x5227 (main recipient) after the hack
+0xe53ec727dbdeb9e2d5456c3be40cff031ab40a55,SUPER,18,0.18845,listed token received by 0x5227 (main recipient) after the hack
+0x643c4e15d7d62ad0abec4a9bd4b001aa3ef52d66,SYRUP,18,0.155518,listed token received by 0x5227 (main recipient) after the hack
+0x1f9840a85d5af5bf1d1762f925bdaddc4201f984,UNI,18,7.29,listed token received by 0x5227 (main recipient) after the hack
+0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d,USD1,18,0.998401,listed token received by 0x5227 (main recipient) after the hack
+0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48,USDC,6,0.999752,listed token received by 0x5227 (main recipient) after the hack
+0x4c9edd5852cd905f086c759e8383e09bff1e68b3,USDE,18,0.999163,listed token received by 0x5227 (main recipient) after the hack
+0xdc035d45d973e3ec169d2276ddab16f1e407384f,USDS,18,1,listed token received by 0x5227 (main recipient) after the hack
+0xdac17f958d2ee523a2206206994597c13d831ec7,USDT,6,0.999408,listed token received by 0x5227 (main recipient) after the hack
+0xa2e3356610840701bdf5611a53974510ae27e2e1,WBETH,18,2645.8,listed token received by 0x5227 (main recipient) after the hack
+0x2260fac5e5542a773aa44fbcfedf7c193bc2c599,WBTC,8,79515,listed token received by 0x5227 (main recipient) after the hack
+0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2,WETH,18,2388.87,listed token received by 0x5227 (main recipient) after the hack
+0x163f8c2467924be0ae7b5347228cabf260318753,WLD,18,0.371782,listed token received by 0x5227 (main recipient) after the hack
+0xda5e1988097297dcdc1f90d4dfe7909e847cbef6,WLFI,18,0.04482936,listed token received by 0x5227 (main recipient) after the hack
+0x68749665ff8d2d112fa859aa293f07a622782f38,XAUT,6,4097.82,listed token received by 0x5227 (main recipient) after the hack
+0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e,YFI,18,2031.99,listed token received by 0x5227 (main recipient) after the hack
+0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3,ZAMA,18,0.071919,listed token received by 0x5227 (main recipient) after the hack
+0xe1be424f442d0687129128c6c38aace44f8c8dbc,ZKP,18,0.0406396,listed token received by 0x5227 (main recipient) after the hack
+0x6985884c4392d348587b19cb9eaaf157f13271cd,ZRO,18,1.73,listed token received by 0x5227 (main recipient) after the hack
+0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c,AUSDC,6,0.999821,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0x23878914efe38d27c4d67ab83ed1b93a74d4086a,AUSDT,6,0.99868,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8,AWETH,18,2393.71,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf,CBBTC,8,79570,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xbe9895146f7af43049ca1c1ae358b0541ea49704,CBETH,18,2729.81,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xe6829d9a7ee3040e1276fa75293bde931859e8fa,CMETH,18,2627.77,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xd5f7838f5c461feff7fe49ea5ebaf7728bb0adfa,METH,18,2631.5,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0x6c3ea9036406852006290770bedfcaba0e23a0e8,PYUSD,6,1,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xae78736cd615f374d3085123a210448e74fc6393,RETH,18,2806.9,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0x83f20f44975d03b1b09e64809b757c47f942beea,SDAI,18,1.18,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xae7ab96520de3a18e5e111b5eaab095312d7fe84,STETH,18,2387.73,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0x9d39a5de30e57443bff2a8307a4256c8797a3497,SUSDE,18,1.26,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xa3931d71877c0e7a3148cb7eb4463524fec27fbd,SUSDS,18,1.12,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0x18084fba666a33d37592fa2633fd49a74dd93a88,TBTC,18,79346,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee,WEETH,18,2644.46,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"
+0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0,WSTETH,18,2982.1,"common major token (stablecoin, wrapped or staked ETH/BTC, Aave receipt token)"

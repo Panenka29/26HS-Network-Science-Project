@@ -1,0 +1,48 @@
+{
+  "snapshot": "until_2026-11-28T20_fbi_theft",
+  "window_start": "2026-10-29T20:00:00.000000Z",
+  "window_end": "2026-11-28T20:00:00.000000Z",
+  "finished_at": "2026-12-04T14:54:52.000000Z",
+  "seconds": 0,
+  "blockscout_calls": 0,
+  "bitcoin_api_calls": 0,
+  "bitcoin_api_answers": {},
+  "transfers_into_routers": 7638,
+  "vaults": 17,
+  "vault_router_calls": 0,
+  "vault_router_calls_usd": 0.0,
+  "vault_router_calls_by_memo": {},
+  "deposits": 7638,
+  "deposits_usd": 507075127.77,
+  "deposits_by_via": {
+    "router": 7638
+  },
+  "by_status": {
+    "linked": 5878,
+    "linked_and_refund": 1198,
+    "refunded": 562
+  },
+  "usd_by_status": {
+    "linked": 390916821.6,
+    "linked_and_refund": 83396332.37,
+    "refunded": 32761973.8
+  },
+  "payout_transactions": 7076,
+  "payout_btc": 5098.26730913,
+  "payout_addresses": 47,
+  "payout_histories_incomplete": 0,
+  "senders_refunds_unchecked": [],
+  "settings": {
+    "THORCHAIN_ROUTERS": [
+      "0xd37bbe5744d730a1d98d8dc97c42f0ca46ad7146",
+      "0xe3985e6b61b814f7cdb188766562ba71b446b46d"
+    ],
+    "THORCHAIN_FOLLOW_CHAINS": [
+      "BTC"
+    ],
+    "MAX_PAGES": 40,
+    "BITCOIN_API": "https://mempool.space/api",
+    "BITCOIN_API_FALLBACK": "https://blockstream.info/api",
+    "ETH_PRICE_USD": 2390.0
+  }
+}

@@ -1,0 +1,29 @@
+final run, case binance: window 2026-10-29T20:00Z to 2026-11-12T20:00Z (--days 14), suffix -, steps 1 to 13; python <python>
+  note: tron_until_2026-11-12T20_hops7_cap2000 exists with the same settings: step 3 runs again from its cache
+  note: bitcoin_until_2026-11-12T20_fbi exists with the same settings: step 4 runs again from its cache
+step 1 freezes: python -u step1_seeds_and_labels.py binance --freezes-only --days 14
+step 2 ethereum: python -u step2_trace.py binance --days 14 --hops 20 --tag fbi_theft
+step 2 ethereum: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft
+step 3 tron: [waits for TronGrid] python -u step2_trace_tron.py binance --days 14 --hops 7 --cap 2000 --tag hops7_cap2000
+step 3 tron: python -u step3_build_network.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000
+step 4 bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --tag fbi
+step 4 bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_fbi
+step 5 tron->bitcoin: python -u link_tron_to_bitcoin.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000
+step 5 tron->bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --start-from tron_until_2026-11-12T20_hops7_cap2000/tron_to_bitcoin_payouts.csv --tag tron_swaps
+step 5 tron->bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_tron_swaps
+step 6 tron->ethereum: python -u trace_from_addresses.py binance --days 14 --tag tron_swaps --memos tron_until_2026-11-12T20_hops7_cap2000/bridge_memos.csv --not-in until_2026-11-12T20_fbi_theft --cache-from until_2026-11-12T20_fbi_theft
+step 6 tron->ethereum: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_tron_swaps
+step 7 ethereum->bitcoin: python -u link_thorchain.py binance --snapshot until_2026-11-12T20_fbi_theft
+step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft
+step 7 ethereum->bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --start-from until_2026-11-12T20_fbi_theft/thorchain_payouts.csv --tag eth_swaps
+step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_eth_swaps
+step 8 checks: [waits for TronGrid] python -u check_tron_contracts.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000
+step 8 checks: python -u find_recoveries.py binance --snapshot until_2026-11-12T20_fbi_theft
+step 9 joined: python -u step4_join_chains.py --eth until_2026-11-12T20_fbi_theft --eth-swaps until_2026-11-12T20_tron_swaps --tron tron_until_2026-11-12T20_hops7_cap2000 --btc bitcoin_until_2026-11-12T20_fbi --btc-swaps bitcoin_until_2026-11-12T20_tron_swaps --btc-eth-swaps bitcoin_until_2026-11-12T20_eth_swaps --into-eth until_2026-11-04T20_fbi/thorchain_into_eth.csv --out joined_until_2026-11-12T20
+step 10 holdings eth/btc: python -u watch_holdings.py binance
+step 10 holdings eth/btc: python -u compare_holdings.py binance
+step 11 holdings tron: [waits for TronGrid] python -u watch_holdings_tron.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000 --edge-snapshot tron_until_2026-11-12T20_hops7_cap2000
+step 12 paid-out ratio: python -u check_paid_out_ratio.py tron_until_2026-11-12T20_hops7_cap2000
+step 13 analysis: skipped (the analysis reads the final 30-day snapshots only)
+log: <code>/data/binance/final_run_2026-11-12T20.log
+output: <code>/data/binance/final_run_2026-11-12T20_output.log

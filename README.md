@@ -1,5 +1,8 @@
 # FBI-seeded Ethereum network, Binance hack (first 6 days)
 
+**The final data (30 days, three blockchains) and the code are in `data_collection/`.** Start with
+`data_collection/data/README.md`: what data there is and how to load it. `data_collection/README.md` explains the
+pipeline and how to run it. This page describes the first networks we shared (29 Oct to 4 Nov 2026).
 
 ## What I have found so far
 
@@ -133,5 +136,3 @@ strength columns (k_in, k_out, s_in, s_out), which are only in `network_nodes.cs
 - **`hop` is counted on each chain separately.** A hop on Tron and a hop on Ethereum are not the same step.
 - **A path is not proof.** `from_theft` checks direction only, not amounts and not time order.
 - **USD on swap links is rough.** A swap with several depositors is counted once for each of them.
-- **Another count you may see:** `proposal_checks/connect_chains.py` prints N = 4,961 and L = 6,082. It reads a newer
-  Ethereum snapshot with 15 more traced wallets. The files here use the Ethereum network of this repository.
