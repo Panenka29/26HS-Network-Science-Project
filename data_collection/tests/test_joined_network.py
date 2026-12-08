@@ -1,8 +1,10 @@
 """The joined network of step 4 (collect/network/): the inputs that its command line names, transfers aggregated into
-links, the nodes of several traces merged into one, degrees and counts, and which nodes the money from the drained
-wallets can reach, by the direction of the links and in time order. Hand-made folders, nodes and links."""
+links, the nodes of several traces merged into one, degrees and counts, which nodes the money from the drained
+wallets can reach, by the direction of the links and in time order, and the payouts that the swap links carry
+instead of the links of the chains. Hand-made folders, nodes and links."""
 from __future__ import annotations
 
+import dataclasses
 from pathlib import Path
 
 import networkx as nx
@@ -11,12 +13,13 @@ import pytest
 
 import step4_join_chains
 from collect.folders import Folders
-from collect.network.join import (JoinInputs, aggregate, counts_of, inputs_of, inputs_record, joined_graph,
-                                  memo_coverage, merge_nodes, paid_out_after_the_window, paid_out_before, swap_links,
-                                  with_degrees)
+from collect.network.join import (JoinInputs, aggregate, carried_bitcoin_payouts, counts_of, ethereum_links,
+                                  inputs_of, inputs_record, joined_graph, joined_links, memo_coverage, merge_nodes,
+                                  paid_out_after_the_window, paid_out_before, swap_links, with_degrees)
 from collect.network.reach import reach, reach_in_time
 
 START = pd.Timestamp("2026-10-29T20:00:00Z")      # the start of the window of the case binance
+END = pd.Timestamp("2026-11-28T20:00:00Z")        # the end of the window of the swap files below
 
 COMMAND = ["--eth", "until_E_fbi_theft", "--eth-swaps", "until_E_tron_swaps", "--tron", "tron_until_E",
            "--btc", "bitcoin_until_E_fbi", "--btc-swaps", "bitcoin_until_E_tron_swaps",
@@ -237,10 +240,12 @@ def write_csv(path: Path, rows: list[dict]) -> Path:
     return path
 
 
-def swap_inputs(tmp_path: Path, eth_payout_time: str = "2026-11-28T19:00:00.000000Z") -> JoinInputs:
+def swap_inputs(tmp_path: Path, eth_payout_time: str = "2026-11-28T19:00:00.000000Z", eth_txids: str = "b3",
+                first_tron_status: str = "linked") -> JoinInputs:
     """Two swaps from Tron into Ethereum (one in thorchain_into_eth.csv, one by its memo in thorchain_out_links.csv),
     and swaps into Bitcoin from Tron and from Ethereum: one paid out inside the window, one at the window end or later,
-    one never paid out (no payout time)."""
+    one never paid out (no payout time). `eth_txids` names the payout transactions of the swap from Ethereum paid out
+    inside the window, `first_tron_status` the status of the swap from Tron paid out inside the window."""
     case = tmp_path / "binance"
     write_csv(case / "tron_until_E" / "transfers.csv", [{"tx_hash": "th", "src": "TX", "dst": "TY", "timestamp": "t"}])
     write_csv(case / "tron_until_E" / "network_nodes.csv", [{"address": "TY", "role": "traced", "exit_type": ""}])
@@ -252,13 +257,13 @@ def swap_inputs(tmp_path: Path, eth_payout_time: str = "2026-11-28T19:00:00.0000
          "symbol": "ETH", "tx_hash": "0xq", "status": "tron_memo"}])
     bitcoin = {"timestamp": "d", "btc_txids": "", "usd": "", "btc": "", "btc_usd": "", "first_payout_at": ""}
     to_btc = write_csv(case / "tron_until_E" / "tron_to_bitcoin_links.csv", [
-        {**bitcoin, "tron_tx": "T1", "group": "g", "sender": "TA", "payout_address": "bc1a", "status": "linked",
+        {**bitcoin, "tron_tx": "T1", "group": "g", "sender": "TA", "payout_address": "bc1a", "status": first_tron_status,
          "btc_txids": "b1", "usd": "10", "btc": "0.0001", "btc_usd": "9", "first_payout_at": "2026-11-28T19:59:59.000000Z"},
         {**bitcoin, "tron_tx": "T2", "group": "g", "sender": "TB", "payout_address": "bc1c", "status": "linked",
          "btc_txids": "b2", "usd": "20", "btc": "0.0002", "btc_usd": "19", "first_payout_at": "2026-11-28T20:00:00.000000Z"},
         {**bitcoin, "tron_tx": "T3", "group": "g", "sender": "TC", "payout_address": "bc1e", "status": "no_payout_found"}])
     eth_to_btc = write_csv(case / "until_E_fbi_theft" / "thorchain_links.csv", [
-        {**bitcoin, "sender": "0xs1", "payout_address": "bc1b", "status": "linked", "btc_txids": "b3", "usd": "50",
+        {**bitcoin, "sender": "0xs1", "payout_address": "bc1b", "status": "linked", "btc_txids": eth_txids, "usd": "50",
          "btc": "0.5", "first_payout_at": eth_payout_time},
         {**bitcoin, "sender": "0xs2", "payout_address": "bc1d", "status": "linked_and_refund", "btc_txids": "b4",
          "usd": "100", "btc": "0.25", "first_payout_at": "2026-11-28T20:07:05Z"},
@@ -304,3 +309,188 @@ def test_a_linked_swap_from_ethereum_into_bitcoin_without_a_payout_time_stops_sw
     with pytest.raises(SystemExit, match=r"^1 linked swaps into Bitcoin have no full time of their first payout "
                                          r"\(date, time of day and time zone\)$"):
         swap_links(swap_inputs(tmp_path, eth_payout_time=""), pd.Timestamp("2026-11-28T20:00:00Z"))
+
+
+def test_a_swap_from_tron_linked_and_refunded_is_a_swap_link_too(tmp_path: Path) -> None:
+    """The swap T1 from Tron was paid out and part of it refunded (status linked_and_refund): a swap link, as a swap
+    from Ethereum with that status is."""
+    inputs = swap_inputs(tmp_path, first_tron_status="linked_and_refund")
+
+    links, info = swap_links(inputs, END)
+
+    assert ("TA", "bc1a", "tron_to_bitcoin_links") in set(zip(links.src, links.dst, links.source))
+    assert info["tron_to_bitcoin_links"]["groups"] == {"g": 1}
+    assert memo_coverage(inputs, set(zip(links.src, links.dst)), END)["into_bitcoin"]["with_a_swap_link"] == 1
+
+
+def test_the_bitcoin_payouts_that_the_swap_links_carry(tmp_path: Path) -> None:
+    """Each payout transaction of a linked swap that rule A keeps, with its recipient: from Tron b1 (linked and
+    refunded; b2 came at the window end), from Ethereum b3 and b6 of one deposit (b4 came after the window end); none
+    from Ethereum when the swaps from Ethereum into Bitcoin are not joined."""
+    inputs = swap_inputs(tmp_path, eth_txids="b3|b6", first_tron_status="linked_and_refund")
+
+    assert carried_bitcoin_payouts(inputs, END) == {("b1", "bc1a"), ("b3", "bc1b"), ("b6", "bc1b")}
+    assert carried_bitcoin_payouts(dataclasses.replace(inputs, eth_to_btc=None), END) == {("b1", "bc1a")}
+    assert carried_bitcoin_payouts(inputs, pd.Timestamp("2026-11-29T00:00:00Z")) == {
+        ("b1", "bc1a"), ("b2", "bc1c"), ("b3", "bc1b"), ("b6", "bc1b"), ("b4", "bc1d")}
+    empty_parts = swap_inputs(tmp_path / "empty_parts", eth_txids="b3||b6|", first_tron_status="linked_and_refund")
+    assert carried_bitcoin_payouts(empty_parts, END) == {("b1", "bc1a"), ("b3", "bc1b"), ("b6", "bc1b")}
+
+
+def write_bitcoin_trace(case: Path, folder: str, nodes: list[tuple[str, str, str]],
+                        transfers: list[tuple[str, str, str]]) -> None:
+    """A Bitcoin trace: network_nodes.csv from (address, role, exit_type), transfers.csv from (tx_hash, src, dst), 1 USD
+    each, and network_edges.csv with one link per pair src -> dst."""
+    write_csv(case / folder / "network_nodes.csv",
+              [{"address": address, "role": role, "exit_type": exit_type, "label": "", "hop": "1"}
+               for address, role, exit_type in nodes])
+    rows = [{"tx_hash": tx_hash, "src": src, "dst": dst, "usd": "1", "timestamp": "2026-11-01T00:00:00.000000Z"}
+            for tx_hash, src, dst in transfers]
+    write_csv(case / folder / "transfers.csv", rows)
+    pairs = pd.DataFrame(rows).groupby(["src", "dst"]).size()
+    write_csv(case / folder / "network_edges.csv",
+              [{"src": src, "dst": dst, "weight": float(n), "n_transfers": n, "first": "2026-11-01T00:00:00.000000Z",
+                "last": "2026-11-01T00:00:00.000000Z", "assets": "BTC"} for (src, dst), n in pairs.items()])
+
+
+def join_inputs(tmp_path: Path, bitcoin: dict[str, tuple[list, list]]) -> JoinInputs:
+    """The swap files of swap_inputs, the swap from Ethereum into Bitcoin inside the window paid out by b3 and b6; one
+    transfer in each Ethereum trace, one link in the Tron trace; and the Bitcoin traces `bitcoin`: key -> (nodes,
+    transfers) as write_bitcoin_trace takes them."""
+    inputs = swap_inputs(tmp_path, eth_txids="b3|b6")
+    case = inputs.folder
+    for folder, src, dst in [("until_E_fbi_theft", "0xa", "0xb"), ("until_E_tron_swaps", "0xc", "0xd")]:
+        write_csv(case / folder / "transfers.csv",
+                  [{"tx_hash": f"0xh{src}", "idx": "0", "kind": "native", "src": src, "dst": dst, "token": "",
+                    "amount": "1", "timestamp": "2026-11-01T00:00:00.000000Z", "usd": "1", "symbol": "ETH"}])
+        write_csv(case / folder / "network_edges.csv", [{"src": src, "dst": dst, "weight": 1.0}])
+    write_csv(case / "tron_until_E" / "network_edges.csv",
+              [{"src": "TX", "dst": "TY", "weight": 1.0, "n_transfers": 1, "first": "2026-11-01T00:00:00.000000Z",
+                "last": "2026-11-01T00:00:00.000000Z", "assets": "USDT"}])
+    traces = {"eth_fbi": ("ethereum", "until_E_fbi_theft"), "eth_swaps": ("ethereum", "until_E_tron_swaps"),
+              "tron": ("tron", "tron_until_E")}
+    for key, (nodes, transfers) in bitcoin.items():
+        write_bitcoin_trace(case, f"bitcoin_{key}", nodes, transfers)
+        traces[key] = ("bitcoin", f"bitcoin_{key}")
+    return dataclasses.replace(inputs, traces=traces)
+
+
+NO_ETHEREUM_PAYOUTS = pd.DataFrame({"tx_hash": pd.Series(dtype=str), "src": pd.Series(dtype=str),
+                                    "dst": pd.Series(dtype=str)})
+
+
+def test_every_link_out_of_a_thorchain_vault_on_bitcoin_is_left_out_whatever_its_label(tmp_path: Path) -> None:
+    """V sent the payouts b3 and b6 of one swap from Ethereum (btc_txids b3|b6) but is labelled busy: it is a vault, so
+    its link to the recipient bc1b goes (the swap link carries it); its link in from X stays, and so does bc1b's link
+    onwards. W is a bridge exit: its payout b1 of a swap from Tron goes, and so does its transfer w9 to Z, which no swap
+    link carries (counted). B is a bridge exit that sent no payout: its link to U goes (counted). V's transfer to bc1e
+    in b3 is no payout (b3 pays bc1b): its link goes (counted)."""
+    nodes = [("X", "traced", ""), ("V", "exit", "busy"), ("bc1b", "traced", ""), ("Y", "traced", ""),
+             ("W", "exit", "bridge"), ("bc1a", "traced", ""), ("Z", "traced", ""), ("B", "exit", "bridge"),
+             ("U", "traced", ""), ("bc1e", "traced", "")]
+    transfers = [("s1", "X", "V"), ("b3", "V", "bc1b"), ("b6", "V", "bc1b"), ("n1", "bc1b", "Y"),
+                 ("b1", "W", "bc1a"), ("w9", "W", "Z"), ("u7", "B", "U"), ("b3", "V", "bc1e")]
+    inputs = join_inputs(tmp_path, {"btc_eth_swaps": (nodes, transfers)})
+
+    links, details = joined_links(inputs, NO_ETHEREUM_PAYOUTS, END)
+
+    bitcoin = links[links.chain == "bitcoin"]
+    assert sorted(zip(bitcoin.src, bitcoin.dst)) == [("X", "V"), ("bc1b", "Y")]
+    assert details["bitcoin"] == {
+        "btc_eth_swaps": {"links": 7, "vault_payout_links_dropped": 5, "vault_links_in": 1,
+                          "payout_transfers_that_swap_links_carry": 3, "their_senders_not_bridge_exits": 1,
+                          "transfers_out_of_a_vault_that_no_swap_link_carries": 3},
+        "pairs_in_both_traces": 0}
+
+
+def test_a_vault_found_in_one_bitcoin_trace_loses_its_links_in_every_bitcoin_trace(tmp_path: Path) -> None:
+    """V sent the payout b1 of a swap from Tron in one trace; another trace followed V as a plain wallet and saw it pay
+    Q: that link goes too, counted as a transfer out of a vault that no swap link carries."""
+    inputs = join_inputs(tmp_path, {
+        "btc_fbi": ([("V", "traced", ""), ("Q", "traced", "")], [("q1", "V", "Q")]),
+        "btc_swaps": ([("V", "exit", "busy"), ("bc1a", "traced", "")], [("b1", "V", "bc1a")])})
+
+    links, details = joined_links(inputs, NO_ETHEREUM_PAYOUTS, END)
+
+    assert links[links.chain == "bitcoin"].empty
+    assert details["bitcoin"]["btc_fbi"]["transfers_out_of_a_vault_that_no_swap_link_carries"] == 1
+    assert details["bitcoin"]["btc_swaps"]["their_senders_not_bridge_exits"] == 1
+
+
+def test_an_ethereum_payout_is_its_transaction_sender_and_recipient_together(tmp_path: Path) -> None:
+    """The payouts (h1, r1, u1) and (h2, r2, u2) leave the Ethereum links; the transfer of r2 in h1 and the transfer
+    of r1 to u4 in h1 are no payouts and stay."""
+    inputs = join_inputs(tmp_path, {})
+    rows = [("h1", "r1", "u1"), ("h2", "r2", "u2"), ("h1", "r2", "u3"), ("h1", "r1", "u4")]
+    for folder in ("until_E_fbi_theft", "until_E_tron_swaps"):
+        write_csv(inputs.folder / folder / "transfers.csv",
+                  [{"tx_hash": tx_hash, "idx": str(i), "kind": "native", "src": src, "dst": dst, "token": "",
+                    "amount": "1", "timestamp": "2026-11-01T00:00:00.000000Z", "usd": "1", "symbol": "ETH"}
+                   for i, (tx_hash, src, dst) in enumerate(rows)])
+        write_csv(inputs.folder / folder / "network_edges.csv",
+                  [{"src": src, "dst": dst, "weight": 1.0} for _, src, dst in rows])
+    payouts = pd.DataFrame({"tx_hash": ["h1", "h2"], "src": ["r1", "r2"], "dst": ["u1", "u2"]})
+
+    links, info = ethereum_links(inputs, payouts)
+
+    assert sorted(zip(links.src, links.dst)) == [("r1", "u4"), ("r2", "u3")]
+    assert (info["thorchain_payout_transfers_dropped"], info["thorchain_payout_links_dropped"]) == (2, 2)
+
+
+def test_an_exit_in_two_traces_takes_bridge_before_busy_and_the_label_that_comes_with_it() -> None:
+    """V: busy in the first trace, bridge in the second; 0xs: a seed in one trace, a bridge exit in the other, so no exit
+    type; 0xe: an exit of one type in two traces, labelled in the second only."""
+    traces = {"eth_fbi": ("ethereum", "f1"), "eth_swaps": ("ethereum", "f2"), "btc_fbi": ("bitcoin", "f4"),
+              "btc_eth_swaps": ("bitcoin", "f6")}
+    rows = pd.DataFrame([
+        ("V", "bitcoin", "btc_fbi", "exit", "busy", "6,000 transactions (exchange or service?)", "1", False, False),
+        ("V", "bitcoin", "btc_eth_swaps", "exit", "bridge", "THORChain-style memo", "2", False, False),
+        ("0xs", "ethereum", "eth_fbi", "seed", "", "", "0", True, False),
+        ("0xs", "ethereum", "eth_swaps", "exit", "bridge", "THORChain vault", "1", False, False),
+        ("0xe", "ethereum", "eth_fbi", "exit", "contract", "", "2", False, False),
+        ("0xe", "ethereum", "eth_swaps", "exit", "contract", "Some contract", "1", False, False)],
+        columns=["address", "chain", "trace", "role", "exit_type", "label", "hop", "expanded", "held_only"])
+    links = pd.DataFrame([("0xs", "0xe"), ("V", "0xs")], columns=["src", "dst"])
+
+    nodes, _ = merge_nodes(links, rows, traces)
+
+    assert nodes[["role", "exit_type", "label", "hop", "hop_trace"]].reset_index().values.tolist() == [
+        ["0xe", "exit", "contract", "Some contract", "2", "eth_fbi"],
+        ["0xs", "seed", "", "THORChain vault", "0", "eth_fbi"],
+        ["V", "exit", "bridge", "THORChain-style memo", "1", "btc_fbi"]]
+
+
+def test_an_exit_in_two_traces_takes_any_other_exit_type_before_busy() -> None:
+    """0xw: busy in the first trace, dex in the second: dex, with the label of the second trace."""
+    traces = {"eth_fbi": ("ethereum", "f1"), "eth_swaps": ("ethereum", "f2")}
+    rows = pd.DataFrame([
+        ("0xw", "ethereum", "eth_fbi", "exit", "busy", "", "1", False, False),
+        ("0xw", "ethereum", "eth_swaps", "exit", "dex", "Some dex", "2", False, False),
+        ("0xf", "ethereum", "eth_fbi", "traced", "", "", "0", True, False)],
+        columns=["address", "chain", "trace", "role", "exit_type", "label", "hop", "expanded", "held_only"])
+    links = pd.DataFrame([("0xf", "0xw")], columns=["src", "dst"])
+
+    nodes, _ = merge_nodes(links, rows, traces)
+
+    assert nodes.loc["0xw", ["role", "exit_type", "label"]].tolist() == ["exit", "dex", "Some dex"]
+
+
+def test_an_exit_in_two_traces_takes_the_first_trace_on_a_tie_and_any_exit_type_before_none() -> None:
+    """0xd: dex in the first trace, exchange in the second: dex; 0xl: dex in both, labelled in both: the first label;
+    0xn: an exit without an exit type in the first trace, busy in the second: busy."""
+    traces = {"eth_fbi": ("ethereum", "f1"), "eth_swaps": ("ethereum", "f2")}
+    rows = pd.DataFrame([
+        ("0xd", "ethereum", "eth_fbi", "exit", "dex", "A dex", "1", False, False),
+        ("0xd", "ethereum", "eth_swaps", "exit", "exchange", "An exchange", "1", False, False),
+        ("0xl", "ethereum", "eth_fbi", "exit", "dex", "First dex", "1", False, False),
+        ("0xl", "ethereum", "eth_swaps", "exit", "dex", "Second dex", "1", False, False),
+        ("0xn", "ethereum", "eth_fbi", "exit", "", "", "1", False, False),
+        ("0xn", "ethereum", "eth_swaps", "exit", "busy", "6,000 transactions", "1", False, False),
+        ("0xf", "ethereum", "eth_fbi", "traced", "", "", "0", True, False)],
+        columns=["address", "chain", "trace", "role", "exit_type", "label", "hop", "expanded", "held_only"])
+    links = pd.DataFrame([("0xf", "0xd"), ("0xf", "0xl"), ("0xf", "0xn")], columns=["src", "dst"])
+
+    nodes, _ = merge_nodes(links, rows, traces)
+
+    assert nodes.loc[["0xd", "0xl", "0xn"], ["exit_type", "label"]].values.tolist() == [
+        ["dex", "A dex"], ["dex", "First dex"], ["busy", "6,000 transactions"]]

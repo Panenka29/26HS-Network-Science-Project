@@ -29,6 +29,8 @@
 <time>  step 7 ethereum->bitcoin: DONE in <n> s; Blockscout calls 0, Bitcoin API calls 0; deposits 0, by status {}; vaults 0; payouts 0 with 0.0 BTC to 0 addresses
 <time>  step 7 ethereum->bitcoin: START python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft_offline
 <time>  step 7 ethereum->bitcoin: DONE in <n> s; N = 1088, L = 973
+<time>  step 7 ethereum->bitcoin: START python -u step3_build_network.py binance --snapshot until_2026-11-12T20_tron_swaps_offline
+<time>  step 7 ethereum->bitcoin: DONE in <n> s; N = 256, L = 344
 <time>  step 7 ethereum->bitcoin: skipped python -u step2_trace_bitcoin.py binance --days 14 --start-from until_2026-11-12T20_fbi_theft_offline/thorchain_payouts.csv --tag eth_swaps_offline (until_2026-11-12T20_fbi_theft_offline/thorchain_payouts.csv has no rows)
 <time>  step 7 ethereum->bitcoin: skipped python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_eth_swaps_offline (bitcoin_until_2026-11-12T20_eth_swaps_offline/transfers.csv has no rows)
 <time>  RUN DONE in <n> s

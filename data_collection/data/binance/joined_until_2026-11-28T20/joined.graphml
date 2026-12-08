@@ -177589,8 +177589,8 @@
     <node id="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z">
       <data key="d0">bitcoin</data>
       <data key="d1">exit</data>
-      <data key="d2">busy</data>
-      <data key="d3">5,531 transactions (exchange or service?)</data>
+      <data key="d2">bridge</data>
+      <data key="d3">THORChain-style memo</data>
       <data key="d4">1</data>
       <data key="d5">btc_eth_swaps</data>
       <data key="d6">False</data>
@@ -179019,8 +179019,8 @@
     <node id="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht">
       <data key="d0">bitcoin</data>
       <data key="d1">exit</data>
-      <data key="d2">busy</data>
-      <data key="d3">6,409 transactions (exchange or service?)</data>
+      <data key="d2">bridge</data>
+      <data key="d3">THORChain-style memo</data>
       <data key="d4">1</data>
       <data key="d5">btc_eth_swaps</data>
       <data key="d6">False</data>
@@ -417680,123 +417680,6 @@
       <data key="d16">bitcoin</data>
       <data key="d17">btc_eth_swaps</data>
     </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1q3lrvrff9kwx8hre9lk72268vlglpx0jtaa5upv">
-      <data key="d11">3607075.93</data>
-      <data key="d12">118</data>
-      <data key="d13">2026-11-26T11:01:58.000000Z</data>
-      <data key="d14">2026-11-28T16:36:23.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1q4ygz9pxrh6a72ftskz9e87zwsxjz5g4uza98p4">
-      <data key="d11">8206610.2</data>
-      <data key="d12">145</data>
-      <data key="d13">2026-11-23T12:33:59.000000Z</data>
-      <data key="d14">2026-11-28T18:43:47.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1q5cvxd7qt6ta0n9xag5agdnthhfnwv4fhe5jqam">
-      <data key="d11">1638030.0299999998</data>
-      <data key="d12">7</data>
-      <data key="d13">2026-11-27T03:43:14.000000Z</data>
-      <data key="d14">2026-11-28T17:18:41.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1q7um0jluvpjgs20rumpe8xt5xy4pp4mf033qg7u">
-      <data key="d11">6901372.0</data>
-      <data key="d12">75</data>
-      <data key="d13">2026-11-23T08:52:55.000000Z</data>
-      <data key="d14">2026-11-28T14:52:40.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qd2qqg5pkqkq22rwzc9608t9dqxlz8rhcu8499p">
-      <data key="d11">7047706.02</data>
-      <data key="d12">77</data>
-      <data key="d13">2026-11-23T09:27:31.000000Z</data>
-      <data key="d14">2026-11-28T16:36:23.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qfhwdscly4u3mq6ygsxuv026x4ejchy68u7hdty">
-      <data key="d11">6013794.9</data>
-      <data key="d12">70</data>
-      <data key="d13">2026-11-23T22:46:13.000000Z</data>
-      <data key="d14">2026-11-28T16:36:23.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qm3mgdmcnadyck732hshyejvk8qyzrpcgdla3da">
-      <data key="d11">1392370.27</data>
-      <data key="d12">80</data>
-      <data key="d13">2026-11-23T09:08:58.000000Z</data>
-      <data key="d14">2026-11-24T09:01:34.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qp9d5pr384ztepyld998kd6eq5axy42ycy4a8gz">
-      <data key="d11">2810534.39</data>
-      <data key="d12">132</data>
-      <data key="d13">2026-11-24T12:43:45.000000Z</data>
-      <data key="d14">2026-11-26T06:21:03.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qsnd79umul293ksdhah0uap3cl0mp6a3fw33xaf">
-      <data key="d11">5737217.38</data>
-      <data key="d12">70</data>
-      <data key="d13">2026-11-23T08:52:55.000000Z</data>
-      <data key="d14">2026-11-28T17:27:50.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qsxtunas55jvk0w97p8lv5js6a427uq7ek9qsnq">
-      <data key="d11">1009369.59</data>
-      <data key="d12">8</data>
-      <data key="d13">2026-11-23T07:52:16.000000Z</data>
-      <data key="d14">2026-11-23T18:10:18.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qxkj88vfgh86y6jeyt9q5d49mha3s579r90tmxz">
-      <data key="d11">4153345.6</data>
-      <data key="d12">49</data>
-      <data key="d13">2026-11-23T08:33:14.000000Z</data>
-      <data key="d14">2026-11-28T17:18:41.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qxq3pf5u3n9ydepwhzw0tq24s5yve8ax4dnlsgn">
-      <data key="d11">2694748.49</data>
-      <data key="d12">42</data>
-      <data key="d13">2026-11-23T07:52:16.000000Z</data>
-      <data key="d14">2026-11-28T09:43:49.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z" target="bc1qzuegclmuxrh0l5hftyzyv9l7u2hc6r6wuaf5z7">
-      <data key="d11">8450555.9</data>
-      <data key="d12">156</data>
-      <data key="d13">2026-11-23T08:52:55.000000Z</data>
-      <data key="d14">2026-11-28T16:36:23.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
     <edge source="bc1q00cmtf0hal796ymf687h6atldm0tnx4q9p0ufn" target="bc1qsh0fcksx3f57htum7s90vuf0535084d6ylagsm">
       <data key="d11">41562.6</data>
       <data key="d12">1</data>
@@ -419872,132 +419755,6 @@
       <data key="d12">1</data>
       <data key="d13">2026-11-23T19:09:14.000000Z</data>
       <data key="d14">2026-11-23T19:09:14.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1q3lrvrff9kwx8hre9lk72268vlglpx0jtaa5upv">
-      <data key="d11">2699298.59</data>
-      <data key="d12">83</data>
-      <data key="d13">2026-11-26T10:37:35.000000Z</data>
-      <data key="d14">2026-11-28T16:36:23.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1q4ygz9pxrh6a72ftskz9e87zwsxjz5g4uza98p4">
-      <data key="d11">7318300.13</data>
-      <data key="d12">124</data>
-      <data key="d13">2026-11-23T13:31:21.000000Z</data>
-      <data key="d14">2026-11-28T16:59:26.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1q5cvxd7qt6ta0n9xag5agdnthhfnwv4fhe5jqam">
-      <data key="d11">1113444.04</data>
-      <data key="d12">6</data>
-      <data key="d13">2026-11-26T04:01:01.000000Z</data>
-      <data key="d14">2026-11-28T12:45:12.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1q7um0jluvpjgs20rumpe8xt5xy4pp4mf033qg7u">
-      <data key="d11">6816919.02</data>
-      <data key="d12">82</data>
-      <data key="d13">2026-11-23T12:11:50.000000Z</data>
-      <data key="d14">2026-11-28T17:19:55.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qd2qqg5pkqkq22rwzc9608t9dqxlz8rhcu8499p">
-      <data key="d11">7014168.06</data>
-      <data key="d12">72</data>
-      <data key="d13">2026-11-23T17:15:06.000000Z</data>
-      <data key="d14">2026-11-28T17:14:58.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qfhwdscly4u3mq6ygsxuv026x4ejchy68u7hdty">
-      <data key="d11">5979684.82</data>
-      <data key="d12">72</data>
-      <data key="d13">2026-11-23T22:17:45.000000Z</data>
-      <data key="d14">2026-11-28T18:13:41.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qkxhkjqt3jeztcrn7qmcgquxeywu2ldaeex3she">
-      <data key="d11">66386.06</data>
-      <data key="d12">1</data>
-      <data key="d13">2026-11-28T09:06:26.000000Z</data>
-      <data key="d14">2026-11-28T09:06:26.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qm3mgdmcnadyck732hshyejvk8qyzrpcgdla3da">
-      <data key="d11">1390128.68</data>
-      <data key="d12">81</data>
-      <data key="d13">2026-11-23T13:31:21.000000Z</data>
-      <data key="d14">2026-11-24T07:13:15.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qp9d5pr384ztepyld998kd6eq5axy42ycy4a8gz">
-      <data key="d11">3448297.05</data>
-      <data key="d12">155</data>
-      <data key="d13">2026-11-24T09:17:02.000000Z</data>
-      <data key="d14">2026-11-26T05:49:47.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qsnd79umul293ksdhah0uap3cl0mp6a3fw33xaf">
-      <data key="d11">8471035.459999999</data>
-      <data key="d12">98</data>
-      <data key="d13">2026-11-23T19:46:25.000000Z</data>
-      <data key="d14">2026-11-28T14:52:40.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qsxtunas55jvk0w97p8lv5js6a427uq7ek9qsnq">
-      <data key="d11">362451.81</data>
-      <data key="d12">4</data>
-      <data key="d13">2026-11-23T12:11:50.000000Z</data>
-      <data key="d14">2026-11-23T20:38:04.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qxkj88vfgh86y6jeyt9q5d49mha3s579r90tmxz">
-      <data key="d11">6540159.59</data>
-      <data key="d12">79</data>
-      <data key="d13">2026-11-23T18:10:18.000000Z</data>
-      <data key="d14">2026-11-28T17:19:55.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qxq3pf5u3n9ydepwhzw0tq24s5yve8ax4dnlsgn">
-      <data key="d11">4306066.18</data>
-      <data key="d12">66</data>
-      <data key="d13">2026-11-23T07:19:23.000000Z</data>
-      <data key="d14">2026-11-28T15:33:54.000000Z</data>
-      <data key="d15">BTC</data>
-      <data key="d16">bitcoin</data>
-      <data key="d17">btc_eth_swaps</data>
-    </edge>
-    <edge source="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht" target="bc1qzuegclmuxrh0l5hftyzyv9l7u2hc6r6wuaf5z7">
-      <data key="d11">6469792.45</data>
-      <data key="d12">126</data>
-      <data key="d13">2026-11-23T11:04:31.000000Z</data>
-      <data key="d14">2026-11-28T15:33:54.000000Z</data>
       <data key="d15">BTC</data>
       <data key="d16">bitcoin</data>
       <data key="d17">btc_eth_swaps</data>

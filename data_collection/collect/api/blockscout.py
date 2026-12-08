@@ -2,8 +2,8 @@
 
 Every request goes through Blockscout.get(). It waits DELAY seconds between calls (the free limit is about 180 calls
 a minute), tries again after failures, rate limits and server errors (RETRIES), and counts calls. Optional: a personal
-key for a higher limit, by default from the environment variable BLOCKSCOUT_API_KEY. Messages and errors show *** in
-place of its value.
+key, by default from the environment variable BLOCKSCOUT_API_KEY, sent with every request. Messages and errors show
+*** in place of its value.
 
 No file is read or written here; the rows and labels of the answers are made in collect/records/ethereum.py. The
 scripts that read Ethereum make one Blockscout per run and pass it to the code that needs it.
@@ -204,7 +204,7 @@ class Blockscout:
 
     def logs(self, contract: str, topic0: str, from_block: int, to_block: int | str = "latest") -> list[dict]:
         """Event logs of one contract and event type between two blocks (Etherscan-style endpoint).
-        This endpoint allows only about 10 calls per 15 minutes without a key, so it is used sparingly."""
+        This endpoint allows only about 10 calls per 15 minutes, so it is used sparingly."""
         found, block = [], from_block
         while True:
             answer = self.get("", {"module": "logs", "action": "getLogs", "address": contract, "topic0": topic0,

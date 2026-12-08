@@ -366,6 +366,137 @@ def test_within_cap_keeps_the_first_transactions_up_to_btc_max_txs(tracer: Bitco
     assert tracer.within_cap(["d"]) == ["d"] and tracer.cut == {"c"}
 
 
+VAULT, SMALL_VAULT, BTC = "bc1qvault", "bc1qvaultsmall", 100_000_000
+PAYOUT_LABEL = "THORChain vault (OUT: payout)"
+
+
+def walk(answers: fakes.Answers, small_data: Path, bitcoin: BitcoinApis, transactions: dict[str, dict],
+         spends: dict[str, list[dict]], n_tx: dict[str, int], starts: list[tuple[str, int]]) \
+        -> tuple[BitcoinTracer, list[dict], list[dict], list[dict]]:
+    """A trace from the start outputs `starts` (txid, vout; their file gives each the label PAYOUT_LABEL) through
+    hand-made transactions, their spends and the numbers of transactions of addresses. Returns the tracer and its
+    transfers, outputs and addresses."""
+    from collect.trace import bitcoin as btc
+    for txid, transaction_ in transactions.items():
+        answers.get(f"{MEMPOOL}/tx/{txid}", transaction_)
+        answers.get(f"{MEMPOOL}/tx/{txid}/outspends", spends[txid])
+    for address, count in n_tx.items():
+        answers.get(f"{MEMPOOL}/address/{address}", {"chain_stats": {"tx_count": count}})
+    start_list = small_data / "binance" / "until_x" / "thorchain_payouts.csv"
+    start_list.parent.mkdir(parents=True)
+    start_list.write_text("txid,vout,source_label\n" + "".join(f"{txid},{vout},{PAYOUT_LABEL}\n" for txid, vout in starts))
+    start, end = window("binance", 14)
+    snapshot = small_data / "binance" / "bitcoin_until_x"
+    tracer = btc.BitcoinTracer(start, end, snapshot, bitcoin, btc.BitcoinCaches.in_snapshot(snapshot, start_list),
+                               Seeds({}, {}), start_list, read_csv(start_list))
+    tracer.run()
+    transfers, outputs, nodes, _, _ = tracer.save()
+    return tracer, transfers, outputs, nodes
+
+
+def vault_walk(answers: fakes.Answers, small_data: Path, bitcoin: BitcoinApis, vault_transactions: int) \
+        -> tuple[BitcoinTracer, list[dict], list[dict], list[dict]]:
+    """A trace from three THORChain payouts (the start outputs of p1, p2, p3). VAULT paid p1, then received a traced
+    deposit (s1, memo =:e:) and paid p2 out of it with change back to itself (p2:1, spent later by nx); SMALL_VAULT
+    paid p3 and received only a small traced output (t3:0). Returns the tracer and its transfers, outputs and
+    addresses."""
+    small = BTC // 100
+    transactions = {
+        "p1": transaction("p1", [("v0", 0, VAULT, 3 * BTC)], [output("bc1qr1", BTC), output(VAULT, 2 * BTC - 1_000),
+                                                              memo_output("OUT:" + "AB" * 32)], SINCE + 100, 920_001),
+        "s1": transaction("s1", [("p1", 0, "bc1qr1", BTC)], [output(VAULT, BTC - 1_000), memo_output("=:e:0xabc")],
+                          SINCE + 200, 920_002),
+        "p2": transaction("p2", [("s1", 0, VAULT, BTC - 1_000)],
+                          [output("bc1qr2", BTC // 2), output(VAULT, BTC // 2 - 2_000), memo_output("OUT:" + "CD" * 32)],
+                          SINCE + 300, 920_003),
+        "nx": transaction("nx", [("p2", 1, VAULT, BTC // 2 - 2_000)], [output("bc1qz", BTC // 2 - 3_000)], SINCE + 400,
+                          920_004),
+        "p3": transaction("p3", [("w0", 0, SMALL_VAULT, 2 * BTC)],
+                          [output("bc1qr3", BTC), output(SMALL_VAULT, BTC - 1_000), memo_output("OUT:" + "EF" * 32)],
+                          SINCE + 100, 920_001),
+        "t3": transaction("t3", [("p3", 0, "bc1qr3", BTC)],
+                          [output(SMALL_VAULT, small), output("bc1qr3b", BTC - small - 1_000)], SINCE + 200, 920_002),
+    }
+    unspent = {"spent": False}
+    spends = {"p1": [spent("s1", SINCE + 200), unspent, unspent], "s1": [spent("p2", SINCE + 300), unspent],
+              "p2": [unspent, spent("nx", SINCE + 400), unspent], "nx": [unspent],
+              "p3": [spent("t3", SINCE + 200), unspent, unspent], "t3": [unspent, unspent]}
+    n_tx = {"bc1qr1": 3, "bc1qr2": 2, "bc1qr3": 2, "bc1qr3b": 1, "bc1qz": 1, VAULT: vault_transactions}
+    return walk(answers, small_data, bitcoin, transactions, spends, n_tx, [("p1", 0), ("p2", 0), ("p3", 0)])
+
+
+def test_a_vault_that_paid_a_start_output_is_a_bridge_exit_whatever_it_received_later(
+        answers: fakes.Answers, small_data: Path, bitcoin: BitcoinApis) -> None:
+    """The senders of the start outputs (start_sources) are THORChain vaults: bridge exits, also when their own payout
+    later sends change with stolen value back to them (a busy address), and also when they received only a small
+    output; their number of transactions is never asked."""
+    from collect.trace.bitcoin import btc_into_exits
+    tracer, transfers, outputs, nodes = vault_walk(answers, small_data, bitcoin, config.BUSY_TRANSACTIONS + 1)
+    rows = {node["address"]: node for node in nodes}
+    assert [rows[VAULT][key] for key in ("role", "exit_type", "label")] == ["exit", "bridge", "THORChain-style memo"]
+    assert [rows[SMALL_VAULT][key] for key in ("role", "exit_type", "label")] == ["exit", "bridge", PAYOUT_LABEL]
+    assert btc_into_exits(transfers, nodes) == {"bridge": 1.01}
+    assert not tracer.caches.address_info.contains(VAULT)
+
+
+def test_the_walk_does_not_follow_the_change_of_a_vault_that_paid_a_start_output(
+        answers: fakes.Answers, small_data: Path, bitcoin: BitcoinApis) -> None:
+    """A vault with at most BUSY_TRANSACTIONS transactions: the change of its payout (p2:1) is an exit output, and the
+    transaction that spends it (nx) is not followed."""
+    tracer, transfers, outputs, nodes = vault_walk(answers, small_data, bitcoin, 10)
+    state = {(row["txid"], row["vout"]): row["state"] for row in outputs}
+    assert state[("p2", 1)] == "exit"
+    assert "nx" not in tracer.followed and "nx" not in tracer.transactions
+
+
+DEPOSIT, LATER = "bc1qdeposit", "bc1qdepositlater"
+
+
+def test_an_exit_with_a_bridge_output_and_a_later_busy_one_is_a_bridge_exit(
+        answers: fakes.Answers, small_data: Path, bitcoin: BitcoinApis) -> None:
+    """DEPOSIT paid no start output. It received traced value first in d1, a THORChain deposit (memo =:e:), then in d2
+    without a memo, and it has more than BUSY_TRANSACTIONS transactions: both outputs are exit outputs, bridge and
+    busy, and the address is a bridge exit. LATER received the same two outputs the other way round (d3 without a
+    memo, then d4 with one): a bridge exit too."""
+    unspent = {"spent": False}
+    transactions = {
+        "p1": transaction("p1", [("v0", 0, VAULT, 5 * BTC)],
+                          [output("bc1qr1", BTC), output("bc1qr2", BTC), output("bc1qr3", BTC), output("bc1qr4", BTC),
+                           memo_output("OUT:" + "AB" * 32)], SINCE + 100, 920_001),
+        "d1": transaction("d1", [("p1", 0, "bc1qr1", BTC)], [output(DEPOSIT, BTC - 1_000), memo_output("=:e:0xabc")],
+                          SINCE + 200, 920_002),
+        "d2": transaction("d2", [("p1", 1, "bc1qr2", BTC)], [output(DEPOSIT, BTC - 1_000)], SINCE + 300, 920_003),
+        "d3": transaction("d3", [("p1", 2, "bc1qr3", BTC)], [output(LATER, BTC - 1_000)], SINCE + 250, 920_002),
+        "d4": transaction("d4", [("p1", 3, "bc1qr4", BTC)], [output(LATER, BTC - 1_000), memo_output("=:e:0xdef")],
+                          SINCE + 350, 920_003)}
+    spends = {"p1": [spent("d1", SINCE + 200), spent("d2", SINCE + 300), spent("d3", SINCE + 250),
+                     spent("d4", SINCE + 350), unspent],
+              "d1": [unspent, unspent], "d2": [unspent], "d3": [unspent], "d4": [unspent, unspent]}
+    n_tx = {"bc1qr1": 2, "bc1qr2": 2, "bc1qr3": 2, "bc1qr4": 2, DEPOSIT: config.BUSY_TRANSACTIONS + 1,
+            LATER: config.BUSY_TRANSACTIONS + 1}
+    tracer, transfers, outputs, nodes = walk(answers, small_data, bitcoin, transactions, spends, n_tx,
+                                             [("p1", 0), ("p1", 1), ("p1", 2), ("p1", 3)])
+    state = {(row["txid"], row["vout"]): row["state"] for row in outputs}
+    rows = {node["address"]: node for node in nodes}
+    assert [state[(txid, 0)] for txid in ("d1", "d2", "d3", "d4")] == ["exit"] * 4
+    assert [tracer.exit_of(DEPOSIT, tracer.transactions[txid]) for txid in ("d1", "d2")] == ["bridge", "busy"]
+    assert [tracer.exit_of(LATER, tracer.transactions[txid]) for txid in ("d3", "d4")] == ["busy", "bridge"]
+    for address in (DEPOSIT, LATER):
+        assert [rows[address][key] for key in ("role", "exit_type", "label")] == ["exit", "bridge",
+                                                                                  "THORChain-style memo"]
+
+
+def test_a_sender_of_a_start_output_with_a_role_in_the_seed_files_keeps_that_role(tracer: BitcoinTracer) -> None:
+    """exit_of: a sender of the start outputs is a bridge exit only without a role in the seed files; a seed stays
+    followed, a victim keeps its role."""
+    seed, victim = "bc1qseedbitcoin0000000000000000000000000000", "bc1qvictim"
+    plain = transaction("t1", [("p", 0, "bc1qa", 10)], [output("bc1qb", 9)], SINCE + 60)
+    tracer.roles[victim] = "victim"
+    tracer.start_sources.update({seed: PAYOUT_LABEL, victim: PAYOUT_LABEL, VAULT: PAYOUT_LABEL})
+    assert tracer.roles[seed] == "seed"
+    assert [tracer.exit_of(address, plain) for address in (seed, victim, VAULT)] == ["", "victim", "bridge"]
+
+
 # ---------- the THORChain linkers' Bitcoin reads ----------
 
 def test_bitcoin_deposit_caches_found_and_unknown_transactions(answers: fakes.Answers, bitcoin: BitcoinApis,

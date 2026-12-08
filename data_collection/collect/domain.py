@@ -1,6 +1,6 @@
 """Definitions that several steps share: the roles of addresses and the types of exits, addresses and words with a
-fixed meaning, the unit of bitcoin amounts, the timestamp formats, and the forms of Tron and Bitcoin addresses.
-Imported by the steps; no file is read or written here."""
+fixed meaning, the status of a linked swap, the unit of bitcoin amounts, the timestamp formats, and the forms of Tron
+and Bitcoin addresses. Imported by the steps; no file is read or written here."""
 from __future__ import annotations
 
 import hashlib
@@ -50,6 +50,12 @@ BURN_ADDRESSES = {"0x0000000000000000000000000000000000000000", "0x0000000000000
 # words that explorers put in the tags of addresses they connect with a hack
 ATTACKER_WORDS = ("exploit", "hacker", "heist", "lazarus", "attacker", "drainer")
 SAFE_TAGS = {"gnosissafeproxy", "safeproxy", "safe", "smart account by safe", "gnosis safe"}   # generic, not an owner
+
+# ---------- swaps ----------
+
+# the status of a swap into Bitcoin that a linker matched to its payouts (thorchain_links.csv,
+# tron_to_bitcoin_links.csv); linked_and_refund: part of the deposit also came back as a refund
+LINKED = ("linked", "linked_and_refund")
 
 # ---------- units ----------
 

@@ -51,7 +51,7 @@ than Safe's own, and a wallet with delegated code (EIP-7702), count as wallets, 
 | `exit_type` | What it is |
 |---|---|
 | `exchange` | a wallet of an exchange: in Dune's list of exchange wallets, or tagged Exchange by Blockscout |
-| `bridge` | a THORChain router or vault, or a contract named as a bridge; on Bitcoin the receiver of a THORChain deposit |
+| `bridge` | a THORChain router or vault, or a contract named as a bridge; on Bitcoin the receiver of a THORChain deposit (whatever its other exit outputs) and the sender of the payouts that a trace from swaps starts at |
 | `dex`, `lending`, `mixer`, `staking`, `bot`, `token` | a contract or named address whose name or tags say which service it is |
 | `contract`, `named`, `burn` | any other contract (on Tron every contract that the trail pays), a plain address with a public name, a burn address |
 | `busy` | too active for a person: more than 5,000 transactions or 50,000 token transfers in its history (Ethereum; Bitcoin counts transactions), more than 10 pages of transfers in the window (Tron) |
@@ -84,7 +84,9 @@ payout are therefore an exact match on the two chains, never a guess by amount o
 
 Step 4 joins the traces of all chains. Each swap becomes one link from the sender of the deposit to the receiver of the
 payout, with `chain = thorchain`, the USD of the payout as weight, the deposit as first time and the payout as last.
-THORChain's own payouts out of its vaults are left out: the swap link stands for them.
+THORChain's own payouts are left out, and the swap link stands for them: on Ethereum the payouts of the swap file (by
+transaction, payer and receiver), on Bitcoin every link out of a vault, in every Bitcoin trace (a vault is a bridge exit,
+or the sender of a payout that a swap link carries).
 
 **From transfers to a network (step 3).** All transfers from i to j in a snapshot become one link: its weight is the
 summed USD, and it carries the number of transfers, the first and last time and the assets. `network_nodes.csv` gives
@@ -132,8 +134,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-No account or key is needed; a personal Blockscout key in the environment variable `BLOCKSCOUT_API_KEY` raises the
-rate limit. Every script explains itself: `python <script> --help`.
+No account or key is needed. Every script explains itself: `python <script> --help`.
 
 **One step on one snapshot.** Step 3 needs no download, so it works on any snapshot in `data/` right away:
 
@@ -208,61 +209,27 @@ Next to them are `seeds/`, `raw_pages/`, `tokens.csv` (the followed tokens and t
 | `collect/holdings/` | what the seeds and the largest traced wallets hold over time: `ethereum_bitcoin.py`, `tron.py`, `compare.py` |
 | `collect/final_run/` | the final run: `plan.py` (steps, checks), `jobs.py` (TronGrid), `outputs.py` (log lines), `runner.py` |
 
-## 6. Limits of the data
+## 6. Reading the network
 
 - **The edge of a trace.** Only followed wallets have their payments downloaded. For a traced wallet that was not
-  followed (too little received, beyond the cap, or in the last hop) and for an exit, nobody looked: k_out = 0 does not
-  mean it paid nobody. Such a node still has links out where a payment was stored for another reason: a payment into a
-  seed, a swap link, on Bitcoin a transaction that also spends a followed output, and the THORChain payouts at the
-  start of a trace from the swaps (left out of the joined network). `addresses.csv` marks the followed ones
-  (`expanded`), `joined_nodes.csv` has `followed`. On Bitcoin an output still unspent at the end of the window is seen
-  to be held (`held_only`).
+  followed (too little received, beyond the cap, or in the last hop) and for an exit, k_out = 0 does not mean it paid
+  nobody. `addresses.csv` marks the followed ones (`expanded`), `joined_nodes.csv` has `followed`. On Bitcoin an
+  output still unspent at the end of the window is held (`held_only`).
 - **Wallets, not coins.** On Ethereum and Tron a followed wallet passes on all its payments after it first received
-  traced money, whatever money it paid with, so a link can carry more than came in through the trail
-  (`check_paid_out_ratio.py` counts such wallets). On Bitcoin the stolen share of an output is a rule of proportion,
-  not a fact about which coin went where.
+  traced money, so a link can carry more than came in through the trail. On Bitcoin the stolen share of an output is
+  a rule of proportion.
 - **Fixed prices.** Each asset has one price: ETH USD 2,390, BTC USD 79,500, TRX USD 0.32, USDT USD 1 on Tron, and
-  each token on Ethereum its price in `tokens.csv` (USDT there USD 0.999408). The prices rank and filter; they are not the value on the day. A coin that moves three times
-  is counted three times in a sum of weights or of s_in over hops.
-- **Labels.** Exchange wallets come from Dune's pinned lists (4,957 EVM addresses, 149 Tron addresses) and from
-  Blockscout's tags. An exchange wallet in neither counts as traced and can be followed. Bitcoin has no free list, so
-  exchanges show up there only as busy addresses. Labels are public names that this folder does not check, and
-  `deposit_like` is a rule of thumb.
-- **Addresses an API did not answer for.** A download that reached its page cap or failed after all retries marks the
-  address as incomplete (`complete = False` in `addresses.csv`, counted as `incomplete_addresses` in `run_info.json`):
-  some of its transfers may be missing. A Bitcoin run says in `run_info.json` whether it reached its cap.
-  - Ethereum: when one endpoint of an address does not answer, the answers of the others are stored as they are and
-    the address counts as incomplete. A later run reads the stored download and does not ask again unless its file in
-    the snapshot's `cache/` is removed.
-  - Tron: a traced address that TronGrid did not answer for becomes an exit of type `busy`, with the label of an
-    address over the page cap, until a later run gets an answer (`exits_by_type` and `incomplete_addresses` in
-    `run_info.json` count both kinds together). An address whose contract lookup got no answer is stored in
-    `cache/contracts.json` as not a contract and is followed as a wallet; no file counts these.
-- **THORChain vaults on Tron.** The Tron tracer and `trace_tron_back.py` take the vaults on Tron from the
-  `thorchain_into_eth.csv` of every `until_*` snapshot of the case: the Tron form of its Ethereum vaults, and the
-  receivers of its Tron deposits, read from that snapshot's `cache/thorchain_into_eth/tron/`. The cache folders are not
-  part of the repository, so without them those receivers are not known as vaults (`thorchain_vaults.known` in the Tron
-  `run_info.json` counts the known vaults, `tron_inflow_info.json` lists them).
-- **Swaps paid out after the window end.** A swap into Bitcoin whose first payout came at or after the end of the
-  window is not a link of the joined network, from Ethereum and from Tron alike; a deposit is kept or left out as a
-  whole. No Bitcoin trace follows such a payout (the Bitcoin tracer starts only from payouts inside the window). A
-  deposit left out stays in the trace of its chain (Ethereum or Tron) as a payment into THORChain; a swap from Tron left
-  out counts under `without` in `memo_coverage_7_hop_tron`. `joined_info.json` counts the swaps left out under
-  `details.swap_links`, in `paid_out_after_the_window_end` of `ethereum_to_bitcoin_links` (whenever those swaps are
-  joined) and of `tron_to_bitcoin_links` (when there are any); next to it, `status` counts every row of the input
-  file, `btc_of_the_linked` (from Ethereum) and `groups` (from Tron) only the swaps that became links. A linked swap
-  without a full time of its first payout (date, time of day, time zone) stops the build. The swaps into Ethereum are
-  not filtered by the time of their payout; in the 14- and 30-day Binance data none was paid out at or after the
-  window end, and no deposit into Bitcoin has payouts on both sides of the window end.
-- **Mixers and exchanges.** The trace stops at exits. Nothing ties what leaves a mixer (a Tornado Cash pool, a
-  CoinJoin) to what went in. Inside an exchange the money of all customers is pooled, so no withdrawal can be tied to
-  a deposit.
-- **Built by tracing.** Each trace grows outward from its start addresses, so the network is centred on the seeds,
-  but it is not one piece: read without the direction of its links, the 30-day joined network falls into 150
-  components, and every one of them holds a seed. A comparison with chance needs a null model that keeps this. A
-  traced wallet received money from the trail, nothing more: it can be an exchange deposit address, a service or a
-  victim's own wallet.
-- **Three blockchains.** Only Ethereum, Tron and Bitcoin are collected; the FBI's Solana address is not traced.
+  each token on Ethereum its price in `tokens.csv`. A coin that moves three times is counted three times in a sum of
+  weights or of s_in over hops.
+- **Swaps at the window end.** A swap into Bitcoin is a link only if its first payout came inside the window.
+- **Exits.** The trace stops at exits (exchanges, mixers, bridges, busy addresses). Exchange wallets come from Dune's
+  pinned lists and Blockscout's tags; Bitcoin has no free list, so exchanges show up there only as busy addresses.
+  Nothing ties what leaves a mixer or an exchange to what went in.
+- **Built by tracing.** Each trace grows outward from its start addresses, so the network is centred on the seeds;
+  read without the direction of its links, the 30-day joined network has 150 components, and every one of them holds
+  a seed. A comparison with chance needs a null model that keeps this. A traced wallet received money from the trail,
+  nothing more: it can be an exchange deposit address, a service or a victim's own wallet.
+- **Three blockchains.** Only Ethereum, Tron and Bitcoin are collected.
 
 ## 7. Tests
 

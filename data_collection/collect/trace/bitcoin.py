@@ -1,6 +1,7 @@
 """Step 2 on Bitcoin (step2_trace_bitcoin.py): the stolen outputs followed from transaction to transaction, the share
 of stolen value in every output, and the files it writes. Downloads from the Bitcoin APIs are kept in
-<snapshot>/cache/ (BitcoinCaches). The rules of what is an exit, a CoinJoin and change are in collect/rules.py.
+<snapshot>/cache/ (BitcoinCaches). The rules of what is an exit, a CoinJoin and change are in collect/rules.py; a sender
+of the start outputs is a bridge exit by BitcoinTracer.exit_of.
 
 Reads the Bitcoin rows of seeds.csv, or the start outputs of --start-from (and the payouts that a THORChain linker
 stored next to that list); writes transfers.csv, outputs.csv, addresses.csv, clusters.csv, bridge_memos.csv and
@@ -178,8 +179,12 @@ class BitcoinTracer:
 
     # ---------- what is an exit ----------
     def exit_of(self, address: str, transaction: dict[str, Any]) -> str:
-        """Exit type of an address that received stolen coins in `transaction` ('' if it is followed), by
-        rules.bitcoin_exit_type; the address's number of transactions is read only when the rule needs it."""
+        """Exit type of an address that received stolen coins in `transaction` ('' if it is followed): bridge in every
+        transaction for a sender of the start outputs (start_sources, the THORChain vaults that paid them) without a
+        role in the seed files; else rules.bitcoin_exit_type, which reads the address's number of transactions only
+        when its rule needs it."""
+        if address in self.start_sources and address not in self.roles:
+            return "bridge"
         return bitcoin_exit_type(address, transaction, self.roles, self.transaction_count)
 
     def spent_in_window(self, txid: str, i: int) -> tuple[str, int | None]:
@@ -342,7 +347,10 @@ class BitcoinTracer:
         return sorted(rows, key=lambda row: (row["created_at"], row["txid"], row["vout"]))
 
     def addresses(self, transfers: list[dict], outputs: list[dict]) -> list[dict[str, Any]]:
-        """The rows of addresses.csv: every sender and receiver of a transfer and every seed, with its role."""
+        """The rows of addresses.csv: every sender and receiver of a transfer and every seed, with its role. An address
+        with a role in the seed files keeps it, with no exit type. Any other address with exit outputs takes the exit
+        type bridge if one of them gives bridge, else that of its last one (label THORChain-style memo for bridge); a
+        sender of the start outputs without exit outputs is a bridge exit with the label of its start outputs."""
         received, held = defaultdict(float), defaultdict(float)
         for row in outputs:
             received[row["address"]] += row["stolen_btc"]
@@ -356,7 +364,7 @@ class BitcoinTracer:
             hops[row["dst"]].append(row["hop"])
         exits = {}
         for row in outputs:
-            if row["state"] == "exit":
+            if row["state"] == "exit" and exits.get(row["address"]) != "bridge":
                 exits[row["address"]] = self.exit_of(row["address"], self.transactions[row["txid"]])
         followed_from = {row["address"] for row in outputs if row["state"] == "followed"}
         cut_from = {row["address"] for row in outputs if row["state"] == "not_followed_cap"}
@@ -375,7 +383,7 @@ class BitcoinTracer:
                 role, exit_type = "exit", exits[address]
                 label = (f"{transaction_count:,} transactions (exchange or service?)" if exit_type == "busy"
                          else "THORChain-style memo")
-            elif role != "seed" and address in self.start_sources and address not in receivers:
+            elif role != "seed" and address in self.start_sources:
                 role, exit_type, label = "exit", "bridge", self.start_sources[address]
             elif role != "seed" and address not in receivers:
                 role = "funder"
