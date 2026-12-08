@@ -15,13 +15,11 @@
   },
   "start_from": "until_2026-11-28T20_fbi_theft/thorchain_payouts.csv",
   "start_outputs": 7046,
-  "finished_at": "2026-12-04T14:59:45.000000Z",
-  "seconds": 54,
-  "api_calls": 98,
+  "finished_at": "2026-12-08T14:20:31.000000Z",
+  "seconds": 6,
+  "api_calls": 0,
   "api_retries": 0,
-  "api_answers_by_api": {
-    "https://blockstream.info/api": 98
-  },
+  "api_answers_by_api": {},
   "transactions": 14040,
   "followed_transactions": 6964,
   "transfers": 20572,
@@ -38,8 +36,8 @@
     "small": 94.2979
   },
   "btc_into_exits_by_type": {
-    "bridge": 0.1665,
-    "busy": 9.7856,
+    "bridge": 6.0799,
+    "busy": 3.8722,
     "coinjoin": 4772.5884
   },
   "clusters_with_2_or_more": 987,

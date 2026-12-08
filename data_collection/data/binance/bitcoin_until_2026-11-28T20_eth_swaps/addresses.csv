@@ -3462,12 +3462,12 @@ bc1pzyz9rnmdm5sfcvtuzeh4ysh8azw5jj4twcvypcz4xs9wd9d78tqsdef75n,traced,,,1,2026-1
 bc1pzz9hmf5239e3ml6a5xf5npl7kdddkcqdfy7342tgd6gwkgfxy5qqm7hspt,traced,,,1,2026-11-26T03:06:26.000000Z,True,True,False,,,,3,1.7,0
 bc1pzzckmcmlwm9rq0nyhyrc4fyuvwmjrsepzcrrq203vpxnp44dpypqlmg6re,traced,,,1,2026-11-26T03:44:06.000000Z,True,True,False,,,,3,0.74948124,0
 bc1pzzmjyy29h72mlnu3kztt8q54rczp99vmyxdh89ngrp0ypvdsvyvqvg7lw4,traced,,,1,2026-11-27T09:08:25.000000Z,True,True,False,,,,2,3.38488999,0
-bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z,exit,busy,"5,531 transactions (exchange or service?)",1,2026-11-27T22:02:10.000000Z,False,True,False,,,,5531,36.31980733,0
+bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z,exit,bridge,THORChain-style memo,1,2026-11-27T22:02:10.000000Z,False,True,False,,,,5531,36.31980733,0
 bc1q00cmtf0hal796ymf687h6atldm0tnx4q9p0ufn,traced,,,1,2026-11-18T06:42:00.000000Z,True,True,False,,,,3,0.5514,0
 bc1q08n7q09dzlc8jds2zge2ex68t628zzwwv4va5k,traced,,,1,2026-11-20T23:57:38.000000Z,True,True,False,,,,3,1.36598,0
 bc1q0cmatxg6d5ja00snrjedujj6dwafrzq3033m5z,traced,,,1,2026-11-18T19:20:23.000000Z,True,True,False,,,,3,0.52215,0
 bc1q0l066k7a7945mm2jl2fnmq9eyvwgcavjwhs5d8,traced,,,1,2026-11-20T04:18:26.000000Z,True,True,False,,,,3,0.53009287,0
-bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht,exit,busy,"6,409 transactions (exchange or service?)",1,2026-11-26T03:14:27.000000Z,False,True,False,,,,6409,15.56086835,0
+bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht,exit,bridge,THORChain-style memo,1,2026-11-26T03:14:27.000000Z,False,True,False,,,,6409,15.56086835,0
 bc1q22rzfnm50z6d8mwj76njkdpcx05z7gqp2mpe7k,traced,,,1,2026-11-18T05:57:10.000000Z,True,True,False,,,,3,0.5124,0
 bc1q23a6d4k6xuatudf9qrl0gsgmdqsehghcn532pp,traced,,,1,2026-11-20T17:54:09.000000Z,True,True,False,,,,3,1.23655,0
 bc1q23au4fzqswvdydextwg8j4qst54fr3te42ynk5,traced,,,1,2026-11-18T05:57:10.000000Z,True,True,False,,,,3,0.22125,0

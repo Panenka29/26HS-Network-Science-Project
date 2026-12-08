@@ -13658,7 +13658,7 @@ bc1pzz9hmf5239e3ml6a5xf5npl7kdddkcqdfy7342tgd6gwkgfxy5qqm7hspt,bitcoin,traced,,,
 bc1pzzckmcmlwm9rq0nyhyrc4fyuvwmjrsepzcrrq203vpxnp44dpypqlmg6re,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,1,59583.76,59583.76,False,True,True
 bc1pzzmjyy29h72mlnu3kztt8q54rczp99vmyxdh89ngrp0ypvdsvyvqvg7lw4,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,2,269098.75,269098.64,False,True,True
 bc1pzzr3hy27sc9nslmy24v7hhdyjpg3592rdgq70qekvg9r826rdxeqfnhjgz,bitcoin,traced,,,9,btc_eth_swaps,True,False,1,1,93810.0,93810.0,False,True,True
-bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z,bitcoin,exit,busy,"5,531 transactions (exchange or service?)",1,btc_eth_swaps,False,False,1,13,379451.02,59662730.7,False,True,True
+bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z,bitcoin,exit,bridge,THORChain-style memo,1,btc_eth_swaps,False,False,1,0,379451.02,0.0,False,True,True
 bc1q00cmtf0hal796ymf687h6atldm0tnx4q9p0ufn,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,2,43836.3,43834.06,False,True,True
 bc1q00rps60y5jr3ruv7hvg3cvndjlcumryc9c06cs,bitcoin,traced,,,3,btc_eth_swaps,True,False,1,2,52171.85,52170.58,False,True,True
 bc1q02dqg8zaqtxds9332ccnepnvqjkwgqm23axqqr,bitcoin,traced,,,8,btc_eth_swaps,True,False,1,1,19159.46,19158.79,False,True,True
@@ -13768,7 +13768,7 @@ bc1q0xmxpdrxnj929r8sjg2zn85q0x5rwqyhrf6tlz,bitcoin,traced,,,2,btc_eth_swaps,True
 bc1q0xnedgplmvfp94hjv2edem5qkcm4tjn9akfnew,bitcoin,traced,,,5,btc_eth_swaps,True,False,1,2,18470.28,18470.01,False,True,True
 bc1q0xrz60clw95gkjdrmans0l27g4z4hhp50c4js7,bitcoin,traced,,,4,btc_swaps,True,False,1,2,99450.12,99450.02,False,True,True
 bc1q0xw2aj64asp28rvhrqcc8r2g7j39t32vwuvl7k,bitcoin,traced,,,6,btc_eth_swaps,True,False,1,1,11073.3,11072.7,False,True,True
-bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht,bitcoin,exit,busy,"6,409 transactions (exchange or service?)",1,btc_eth_swaps,False,False,1,14,90661.29,61996131.94,False,True,True
+bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht,bitcoin,exit,bridge,THORChain-style memo,1,btc_eth_swaps,False,False,1,0,90661.29,0.0,False,True,True
 bc1q0y75n74wjd3em2f8zq2d0h2r2j0eczxxtud6h3,bitcoin,traced,,,7,btc_eth_swaps,True,True,1,0,34015.71,0.0,False,True,True
 bc1q0ypl59emhjrd7ff5hlwuzjnvcrap0ljv2yf7xf,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,2,25090.99,25090.64,False,True,True
 bc1q0ypmqstvhm08h7pefnuna3zquklvynuu7w9000,bitcoin,traced,,,6,btc_eth_swaps,True,False,1,2,382189.67,382189.55,False,True,True
@@ -13946,7 +13946,7 @@ bc1q3khxl466tlgg7gs0gx5wynds2prwtlc4u3yfes,bitcoin,traced,,,4,btc_eth_swaps,True
 bc1q3kt86mkxjlun42djegg8garn5sa7um9kl5sgmq,bitcoin,traced,,,7,btc_eth_swaps,False,False,2,1,456.59,456.58,False,True,True
 bc1q3l5f8h6ywa5f3qedgmrpf90tyz9gnwa87vehde,bitcoin,traced,,,4,btc_swaps,False,False,1,0,8906.84,0.0,False,True,True
 bc1q3l9p05pwwufazcpd78uqsp8608e9c90xlhxj6m,bitcoin,traced,,,4,btc_eth_swaps,False,False,1,1,21.04,21.05,False,True,True
-bc1q3lrvrff9kwx8hre9lk72268vlglpx0jtaa5upv,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,219,20895233.77,14585975.79,False,True,True
+bc1q3lrvrff9kwx8hre9lk72268vlglpx0jtaa5upv,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,219,14588859.25,14585975.79,False,True,True
 bc1q3lxztkh4jhdaszng43a33ghxkpgfjcme65674t,bitcoin,traced,,,6,btc_eth_swaps,True,False,2,1,25191.71,25190.81,False,True,True
 bc1q3lz53luksfr8ae2tmec5vzy78czjsx27lkkmfw,bitcoin,traced,,,8,btc_eth_swaps,True,False,1,1,14413.31,14412.9,False,True,True
 bc1q3m3kh9s0qakdj0wlnmsvttdyxtk02272djerlj,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,1,32683.24,32677.34,False,True,True
@@ -14114,7 +14114,7 @@ bc1q4xt4rn95hl2evq02puq3hpudaq90phhn0pm2wg,bitcoin,traced,,,10,btc_eth_swaps,Fal
 bc1q4y0c7phe8j3cgjxt6c2s9em3zsne2lq77acn6c,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,1,29136.75,29136.75,False,True,True
 bc1q4y2cnlrgru8c3cs858fq779lh48nzsznu2j6wl,bitcoin,traced,,,7,btc_eth_swaps,True,False,2,1,19442.42,19442.4,False,True,True
 bc1q4ycvpxhh04sgpxy9wyk4knwjrf5tu2dmn2eq6q,bitcoin,traced,,,9,btc_eth_swaps,True,False,1,1,22417.1,22417.03,False,True,True
-bc1q4ygz9pxrh6a72ftskz9e87zwsxjz5g4uza98p4,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,327,51190898.91,35633481.82,False,True,True
+bc1q4ygz9pxrh6a72ftskz9e87zwsxjz5g4uza98p4,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,327,35665988.58,35633481.82,False,True,True
 bc1q4yja5kzmd8qzq9efufasfvxnv55sdfdnc0d0h6,bitcoin,traced,,,6,btc_eth_swaps,True,False,1,2,75225.87,75224.16,False,True,True
 bc1q4yzcjpugq24rvxgnc8l9d33ddgrnws3h6cafgz,bitcoin,traced,,,5,btc_eth_swaps,True,False,2,2,521874.57,521874.47,False,True,True
 bc1q4z2qh6lkauuee3sr5wem8f96dg55kc0lrvp6ph,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,2,118451.74,118449.97,False,True,True
@@ -14161,7 +14161,7 @@ bc1q5cg0d6g5xypu8je0d6jrnnne8kxcdezrvhnu52,bitcoin,traced,,,3,btc_eth_swaps,True
 bc1q5cg2x50v48f6zxwj79lg8p2zefllpymrrypa9p,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,1,15500.07,15496.1,False,True,True
 bc1q5cg3u9qv2qxfp5pnnr7f7sgrl9rw8njdl6wpdz,bitcoin,traced,,,6,btc_eth_swaps,False,False,1,2,8063.47,8063.38,False,True,True
 bc1q5cj3mr0mrlkdc6e5ut3fnxuaal2fg2gtrlaz4k,bitcoin,traced,,,3,btc_swaps,True,False,1,1,13315.49,13315.49,False,True,True
-bc1q5cvxd7qt6ta0n9xag5agdnthhfnwv4fhe5jqam,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,25,6410677.82,3659126.88,False,True,True
+bc1q5cvxd7qt6ta0n9xag5agdnthhfnwv4fhe5jqam,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,25,3659203.75,3659126.88,False,True,True
 bc1q5dz2v2qugxfd2s0zhr4xt4a2rmq22ncm5s2fnj,bitcoin,traced,,,4,btc_swaps,True,False,1,2,17194.42,17194.39,False,True,True
 bc1q5e2533h8uae82rdha7mm3qv3yxhef0s7q4a37p,bitcoin,traced,,,6,btc_eth_swaps,True,False,1,2,13282.27,13282.12,False,True,True
 bc1q5eeg7ejfew4vynzg3763s724w2gly2tr0nu4yw,bitcoin,traced,,,4,btc_eth_swaps,False,False,1,0,5287.6,0.0,False,True,True
@@ -14442,7 +14442,7 @@ bc1q7syff02855fwg9ckcxqw9k0p5un4udm9hhnw3f,bitcoin,traced,,,7,btc_eth_swaps,True
 bc1q7trnu2l20tnk5ay5u8tm2y29xw6j72sxaayz5u,bitcoin,traced,,,5,btc_eth_swaps,True,False,4,1,143269.76,143257.6,False,True,True
 bc1q7twf0fx6y3ahd02vuk7sxya25e9s3wc6c2j9z5,bitcoin,traced,,,10,btc_eth_swaps,True,False,3,1,35954.8,35954.37,False,True,True
 bc1q7ulj4rj7jzss9ynp8kgljn9qlhw4ee43mkufl0,bitcoin,traced,,,6,btc_eth_swaps,True,False,1,1,93513.65,93513.51,False,True,True
-bc1q7um0jluvpjgs20rumpe8xt5xy4pp4mf033qg7u,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,254,43249907.83,29527447.16,False,True,True
+bc1q7um0jluvpjgs20rumpe8xt5xy4pp4mf033qg7u,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,254,29531616.81,29527447.16,False,True,True
 bc1q7utypdcsvun2qd4vnze30zs4tpxfc4sfevxa2x,bitcoin,traced,,,3,btc_eth_swaps,True,False,1,2,31529.66,31529.58,False,True,True
 bc1q7uysep7jsmlmrpn3vg4qufrzpt5fywpfce6pge,bitcoin,traced,,,4,btc_eth_swaps,True,False,2,2,63229.87,63229.59,False,True,True
 bc1q7v7qsl9ajv0fy0nputgfrl48hnfgn74jp22gsx,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,1,16557.13,16557.13,False,True,True
@@ -14935,7 +14935,7 @@ bc1qczzdvyynmve56hedwlhatzgqrrxswjufmwqnds,bitcoin,traced,,,6,btc_eth_swaps,True
 bc1qd0ecm778wt0dvmwexph65xnewhalfw82r7l4g7,bitcoin,traced,,,8,btc_eth_swaps,True,False,2,2,28793.16,28792.55,False,True,True
 bc1qd0nz0ee2x4uzkes645vyu03z7aah34jqrwnxd3,bitcoin,traced,,,16,btc_eth_swaps,True,False,1,2,31252.51,31252.2,False,True,True
 bc1qd2526qs7zq3dfw49flrwjw869kcs6mzez2dnl9,bitcoin,traced,,,5,btc_eth_swaps,True,False,1,1,11506.45,11505.94,False,True,True
-bc1qd2qqg5pkqkq22rwzc9608t9dqxlz8rhcu8499p,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,256,46917951.44,32852592.14,False,True,True
+bc1qd2qqg5pkqkq22rwzc9608t9dqxlz8rhcu8499p,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,256,32856077.36,32852592.14,False,True,True
 bc1qd2xakaptszcs6n4x28mmsmwk0yudj88qqf9fd3,bitcoin,traced,,,8,btc_eth_swaps,True,False,2,1,72980.95,72979.25,False,True,True
 bc1qd2yuhlasglx57tary3t866g9px4zz7ksght4cp,bitcoin,traced,,,5,btc_eth_swaps,False,False,2,1,230.02,230.02,False,True,True
 bc1qd3f78h2vxvav988cu3memqh285mpgx49rqzych,bitcoin,traced,,,9,btc_eth_swaps,True,False,2,2,53041.66,53040.65,False,True,True
@@ -15173,7 +15173,7 @@ bc1qfgd9lzt4xza938ua9jcaull2ks57fhy5f8avac,bitcoin,traced,,,3,btc_eth_swaps,True
 bc1qfh8r33sjykrtwdxse0568xuvwyq6xrqcdswsrx,bitcoin,traced,,,4,btc_eth_swaps,True,False,1,1,20216.85,20216.14,False,True,True
 bc1qfhcmaxyq32vjpruuawylvgmpgl5rvnqgz9k67f,bitcoin,traced,,,5,btc_eth_swaps,True,False,2,2,211868.52,211867.3,False,True,True
 bc1qfhq6erg8d7wd7vhvuqe6wdqm4awhtzqxemtrxh,bitcoin,traced,,,9,btc_eth_swaps,True,False,2,1,141190.8,141189.02,False,True,True
-bc1qfhwdscly4u3mq6ygsxuv026x4ejchy68u7hdty,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,217,38650194.84,26651005.04,False,True,True
+bc1qfhwdscly4u3mq6ygsxuv026x4ejchy68u7hdty,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,217,26656715.12,26651005.04,False,True,True
 bc1qfjrupg68jf5fpknra8cm3dkgg52llwvf6v3pcg,bitcoin,traced,,,5,btc_eth_swaps,False,False,1,1,3909.06,3908.97,False,True,True
 bc1qfk0mrxazm7wm9n26qtesja2mrvqc04ns50a7e4,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,1,26490.19,26490.19,False,True,True
 bc1qfkm8fac58kmrju4cz9vcu25w5eyytwk0scxuqp,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,1,36241.67,36241.48,False,True,True
@@ -15680,7 +15680,7 @@ bc1qkwk3c7udvyq8wsgtac6rf9c5wx029q85cd90qr,bitcoin,traced,,,17,btc_eth_swaps,Fal
 bc1qkwm95l68dc7wjxtytfjd7tun96pnrg65uqtcyp,bitcoin,traced,,,5,btc_eth_swaps,False,False,1,1,479.49,479.47,False,True,True
 bc1qkwvt2dvunyssmckay7ffklt43fp5jswgze9xe6,bitcoin,traced,,,8,btc_eth_swaps,True,True,1,0,21142.24,0.0,False,True,True
 bc1qkx5h7ny80mmq0c6x593nu3v42chuxal93h62hd,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,2,77487.34,77487.31,False,True,True
-bc1qkxhkjqt3jeztcrn7qmcgquxeywu2ldaeex3she,bitcoin,traced,,,0,btc_eth_swaps,True,False,2,1,198500.5,132101.1,False,True,True
+bc1qkxhkjqt3jeztcrn7qmcgquxeywu2ldaeex3she,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,1,132114.44,132101.1,False,True,True
 bc1qkxlt890u043y87jtk0967fevehxaytndhnemvm,bitcoin,traced,,,8,btc_eth_swaps,True,True,1,0,65571.83,0.0,False,True,True
 bc1qkyn5p9quzz3sjd4zykgghf5jykj0g0pw0qt5qs,bitcoin,traced,,,5,btc_eth_swaps,True,False,1,2,17562.86,17562.64,False,True,True
 bc1qkypnyd5anv7rqv7vah45wwg5795gschpzm7ydv,bitcoin,traced,,,6,btc_eth_swaps,True,False,1,1,40778.2,40774.57,False,True,True
@@ -15824,7 +15824,7 @@ bc1qm2h4mqynktdjev6aja37eygzkp0m9mqdx0wgsc,bitcoin,traced,,,5,btc_eth_swaps,True
 bc1qm2j6v3247khlwzxl7p9vqnfkghcllyhv9wjaat,bitcoin,seed,,,0,btc_fbi,True,True,1,0,79500000.0,0.0,True,True,True
 bc1qm2utzldjh506quy6fk2a6gtankqtzcerm6q9r2,bitcoin,traced,,,2,btc_swaps,False,False,1,0,157.54,0.0,False,True,True
 bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h,bitcoin,victim,,,-1,btc_fbi,False,False,0,1,0.0,1452480900.0,False,True,True
-bc1qm3mgdmcnadyck732hshyejvk8qyzrpcgdla3da,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,130,9239663.45,6446471.53,False,True,True
+bc1qm3mgdmcnadyck732hshyejvk8qyzrpcgdla3da,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,130,6457164.5,6446471.53,False,True,True
 bc1qm4cd37l0qztzyjrmc3t4rchwmrcfmu5j8zme43,bitcoin,traced,,,3,btc_eth_swaps,False,False,5,1,89.48,89.46,False,True,True
 bc1qm4cjccdugssdpsmpfufk2g9a8e5w8f8ghtx2am,bitcoin,traced,,,5,btc_eth_swaps,False,False,2,1,801.19,801.14,False,True,True
 bc1qm6kl98fu97ke4a9rwx72plwwdxft8lv5ds7tex,bitcoin,traced,,,4,btc_eth_swaps,True,False,1,2,41376.01,41375.63,False,True,True
@@ -16082,7 +16082,7 @@ bc1qp8kjez5k498t0w3zqt5kqldkyutq8la8geqpuu,bitcoin,traced,,,4,btc_eth_swaps,Fals
 bc1qp8pu9p2dllt23xrdyu3wpzeenswejkq9s36hu5,bitcoin,traced,,,5,btc_eth_swaps,True,False,1,2,795077.0,795076.04,False,True,True
 bc1qp967zhkknvyn2ahr5krja04npr9jgmy9f0u30c,bitcoin,traced,,,0,btc_swaps,True,False,1,1,131532.93,131532.5,False,True,True
 bc1qp96kkellcpk60mv370z3c3p6c5wkl5ydzfcr6a,bitcoin,traced,,,8,btc_eth_swaps,True,False,1,1,18208.21,18207.14,False,True,True
-bc1qp9d5pr384ztepyld998kd6eq5axy42ycy4a8gz,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,207,18864917.69,12574210.3,False,True,True
+bc1qp9d5pr384ztepyld998kd6eq5axy42ycy4a8gz,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,207,12606086.25,12574210.3,False,True,True
 bc1qp9l8g8dcdsxsjzvpwstzf79la95rvj4tc7jxe9,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,2,13301.55,13301.04,False,True,True
 bc1qp9nnzr9fr796aty8uhp62cjqq6ge6fx2sksrz8,bitcoin,traced,,,8,btc_eth_swaps,True,False,1,2,343581.51,343580.84,False,True,True
 bc1qpa4jnc8v5d0p795fnqs3s9njlqdzxwtft5afdq,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,2,43896.72,43894.48,False,True,True
@@ -16461,7 +16461,7 @@ bc1qsmzl78ntmyev6w7v7ddfrktmry8hx2puw0089s,bitcoin,traced,,,2,btc_eth_swaps,True
 bc1qsn3lslsj5f2plp3zdlu9nz53syqg76kx6992z8,bitcoin,traced,,,4,btc_eth_swaps,True,False,1,2,23283.59,23282.58,False,True,True
 bc1qsn7qln7lnygauk44eez66kt64t8sxlp6p5crve,bitcoin,traced,,,8,btc_eth_swaps,True,False,1,1,83017.62,83017.62,False,True,True
 bc1qsncqxnf2n26xzwnz2c7s6y972tglr9r7uen4ej,bitcoin,traced,,,4,btc_eth_swaps,False,False,2,1,228.53,228.04,False,True,True
-bc1qsnd79umul293ksdhah0uap3cl0mp6a3fw33xaf,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,260,44588781.17,30087042.22,False,True,True
+bc1qsnd79umul293ksdhah0uap3cl0mp6a3fw33xaf,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,260,30380528.33,30087042.22,False,True,True
 bc1qsng37h9h0zflp842ws36xe83jv77krxzc8rrky,bitcoin,traced,,,5,btc_eth_swaps,False,False,1,1,3363.55,3363.46,False,True,True
 bc1qsntaxgeh78fkmu26jae69c6d3kzex2k6248yra,bitcoin,traced,,,4,btc_eth_swaps,True,False,1,1,22051.55,22050.88,False,True,True
 bc1qsp7tsfadfgysnyluusz2w5jlesddpuzypw0sld,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,2,34849.25,34847.59,False,True,True
@@ -16500,7 +16500,7 @@ bc1qsve4s9cv32ml6f8udgwcpye44qrtufpagdl24v,bitcoin,traced,,,4,btc_eth_swaps,Fals
 bc1qsww8qqgyydguqfj3ntxl40hcnd27r3ursmz5gf,bitcoin,traced,,,7,btc_eth_swaps,True,False,1,2,29089.78,29088.63,False,True,True
 bc1qswwc82xvumqksqmdgs4h7j6fvs7tqczquyj0c4,bitcoin,traced,,,5,btc_eth_swaps,False,False,2,1,759.13,758.95,False,True,True
 bc1qsxst0jq2umhu90cj7wtk3yl42rteuezcwmlhm7,bitcoin,traced,,,3,btc_eth_swaps,True,False,1,2,31676.82,31676.75,False,True,True
-bc1qsxtunas55jvk0w97p8lv5js6a427uq7ek9qsnq,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,33,4962973.1,3589663.5,False,True,True
+bc1qsxtunas55jvk0w97p8lv5js6a427uq7ek9qsnq,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,33,3591151.7,3589663.5,False,True,True
 bc1qsxuqp0fmeusaqn7v7gvsha6ty4zyngucjsuq4k,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,2,50880.0,50879.98,False,True,True
 bc1qsy3u8c63s9s4ck37yx0r0nvfp3n30ns4hy9gds,bitcoin,traced,,,1,btc_eth_swaps,True,False,1,1,26592.75,26589.01,False,True,True
 bc1qsygcpnzqyvcnrykgr76m5l8q4ka67awkdu587e,bitcoin,traced,,,2,btc_swaps,False,False,1,0,1482.12,0.0,False,True,True
@@ -17006,7 +17006,7 @@ bc1qxgwy63ntdljxa0sh07cxa78rlw2v0fw4ah5e3y,bitcoin,traced,,,5,btc_eth_swaps,True
 bc1qxhfhvxy6fvdde5rmxcaavkle6v3arqev8dzfgh,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,56,5801867.84,5800876.99,False,True,True
 bc1qxhkey6d7qm6g8lmxnrfzn0qfrz8v9xc85cskff,bitcoin,traced,,,6,btc_eth_swaps,True,False,1,2,18151.17,18150.21,False,True,True
 bc1qxjs4pgreus65xy0uwmj9vlhmkdz6k9hel6mpmw,bitcoin,traced,,,7,btc_eth_swaps,True,False,2,2,625303.28,625303.16,False,True,True
-bc1qxkj88vfgh86y6jeyt9q5d49mha3s579r90tmxz,bitcoin,traced,,,0,btc_eth_swaps,True,False,5,231,41323937.47,30436839.61,False,True,True
+bc1qxkj88vfgh86y6jeyt9q5d49mha3s579r90tmxz,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,231,30630432.28,30436839.61,False,True,True
 bc1qxkq4hyuwr4sghekmpjy4f42fxgp2ap39ywyhys,bitcoin,traced,,,3,btc_eth_swaps,True,False,1,2,57716.79,57714.71,False,True,True
 bc1qxkrpxs36c88v89q7ufv2rreesv2a4rnsxzxe87,bitcoin,traced,,,5,btc_eth_swaps,False,False,1,1,6502.53,6502.49,False,True,True
 bc1qxkwgzdg9q985l8xru25rc4jduekq0kztt6vlsd,bitcoin,traced,,,16,btc_eth_swaps,True,False,1,4,28040.59,28040.13,False,True,True
@@ -17027,7 +17027,7 @@ bc1qxpfpku4vc524cwschu4r347lqv4r6cae59karx,bitcoin,traced,,,5,btc_eth_swaps,True
 bc1qxppwz7lr0nlqjwavpqhfvdz9r4tl7jnp4e6g7z,bitcoin,traced,,,4,btc_eth_swaps,True,False,2,2,120948.42,120947.14,False,True,True
 bc1qxpwwaj4lac8h2r5dpwuns23hvcezkem2mq2xe6,bitcoin,traced,,,3,btc_eth_swaps,True,False,1,2,67883.51,67882.7,False,True,True
 bc1qxq065gnpgxalf7yh9xwh8889gg6zsp6jwqn0fx,bitcoin,traced,,,4,btc_eth_swaps,False,False,3,1,3356.31,3356.32,False,True,True
-bc1qxq3pf5u3n9ydepwhzw0tq24s5yve8ax4dnlsgn,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,161,25004835.39,17992717.21,False,True,True
+bc1qxq3pf5u3n9ydepwhzw0tq24s5yve8ax4dnlsgn,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,161,18004020.72,17992717.21,False,True,True
 bc1qxqgcqu4z0c7zeuarsvhdc8yflt623ea7r5dmkq,bitcoin,traced,,,2,btc_swaps,True,False,2,2,146646.2,146646.12,False,True,True
 bc1qxqgruaty209z9qj74tjkkgsm70jqfthh5yxmnc,bitcoin,traced,,,9,btc_eth_swaps,True,False,1,2,65611.47,65611.46,False,True,True
 bc1qxqj33t4ef3xudzrnctdxvrz85ywntvl3egdwdm,bitcoin,traced,,,3,btc_eth_swaps,True,False,2,2,33882.21,33882.07,False,True,True
@@ -17282,7 +17282,7 @@ bc1qzspn0fyzz5hj3tkq6kuk4ux36ya89m0f72mkww,bitcoin,traced,,,4,btc_eth_swaps,Fals
 bc1qztv7v9hlt9qhp3dt03shnh0hv6vjsjm778clrx,bitcoin,traced,,,3,btc_eth_swaps,False,False,9,2,2435.17,2435.12,False,True,True
 bc1qzu7vvjk539yh48zufxc66yyht2jecjud8mkcrc,bitcoin,traced,,,4,btc_eth_swaps,False,False,3,2,864.37,864.35,False,True,True
 bc1qzu8en2sdr7vmzl2kr98jhw64yljrhmtu7m9ngx,bitcoin,traced,,,8,btc_eth_swaps,True,False,2,2,27386.1,27386.09,False,True,True
-bc1qzuegclmuxrh0l5hftyzyv9l7u2hc6r6wuaf5z7,bitcoin,traced,,,0,btc_eth_swaps,True,False,3,300,50482133.1,35527510.08,False,True,True
+bc1qzuegclmuxrh0l5hftyzyv9l7u2hc6r6wuaf5z7,bitcoin,traced,,,0,btc_eth_swaps,True,False,1,300,35561784.75,35527510.08,False,True,True
 bc1qzutevz9wuxjnd4huaaja5fdn340df8cy0x45xd,bitcoin,traced,,,4,btc_eth_swaps,True,False,1,1,53026.5,53026.34,False,True,True
 bc1qzux9zgzfmjwwlxqpuzatp7cg3jj43a9c0plynz,bitcoin,traced,,,2,btc_eth_swaps,True,False,2,2,32859.5,32858.92,False,True,True
 bc1qzuzdtyfw5sph32h0xep8hr5yrrju6rzdt8xl6g,bitcoin,traced,,,2,btc_eth_swaps,True,False,1,2,98577.62,98576.89,False,True,True

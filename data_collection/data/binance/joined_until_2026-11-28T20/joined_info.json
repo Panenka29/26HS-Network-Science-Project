@@ -1,6 +1,6 @@
 {
   "built_by": "data_collection/step4_join_chains.py",
-  "built_at": "2026-12-04T22:54:38Z",
+  "built_at": "2026-12-08T14:21:09Z",
   "window": {
     "start": "2026-10-29T20:00:00Z",
     "end": "2026-11-28T20:00:00Z"
@@ -44,9 +44,10 @@
   "rules": {
     "link": "one per pair src -> dst; weight = summed USD at the fixed prices of each snapshot; first, last = first and last transfer",
     "ethereum": "transfers of both Ethereum traces, each counted once, limited to the pairs step 3 kept; THORChain payouts listed in thorchain_out_links.csv dropped (the swap links carry them)",
-    "bitcoin": "links out of the THORChain vaults (payouts of swaps) dropped (the swap links carry them)",
+    "bitcoin": "links out of the THORChain vaults dropped, each with all its transfers (the swap links carry their payouts); a vault is a sender of a payout that a swap link carries (payout transaction and recipient in the files of swap links into Bitcoin) or a bridge exit, in any Bitcoin trace",
     "swap_link": "chain = thorchain; sender of the deposit (on Tron or Ethereum) -> recipient of the payout; weight = USD of the payout; first = deposit, last = payout; the source column names the file of the link",
     "role": "an address in two traces gets the first of victim, seed, excluded, exit, traced, funder, depositor",
+    "exit_type_and_label": "an exit in two traces takes the exit type bridge if a trace gives it, else any type but busy, else busy, from the first such trace in the order of inputs.traces, and the first label of that exit type in that order; any other address has no exit type and the first label in that order",
     "hop": "counted per trace (hop_trace names it); an address in two traces takes the hop of the first trace in the order of inputs.traces",
     "followed": "expanded in any trace (its outgoing transfers were downloaded); on Bitcoin also held_only (every traced output still unspent at the window end)",
     "from_theft": "a directed path from a drained wallet (role victim)",
@@ -55,7 +56,7 @@
   },
   "counts": {
     "N": 17959,
-    "L": 29750,
+    "L": 29723,
     "duplicate_pairs_after_merging": 0,
     "weakly_connected_components": 150,
     "largest_weakly_connected_component": 17449,
@@ -65,7 +66,7 @@
       "ethereum": 1403
     },
     "links_by_chain": {
-      "bitcoin": 14157,
+      "bitcoin": 14130,
       "tron": 13796,
       "ethereum": 1504,
       "thorchain": 293
@@ -145,17 +146,26 @@
       "btc_fbi": {
         "links": 51,
         "vault_payout_links_dropped": 0,
-        "vault_links_in": 0
+        "vault_links_in": 0,
+        "payout_transfers_that_swap_links_carry": 0,
+        "their_senders_not_bridge_exits": 0,
+        "transfers_out_of_a_vault_that_no_swap_link_carries": 0
       },
       "btc_swaps": {
         "links": 665,
         "vault_payout_links_dropped": 101,
-        "vault_links_in": 0
+        "vault_links_in": 0,
+        "payout_transfers_that_swap_links_carry": 150,
+        "their_senders_not_bridge_exits": 0,
+        "transfers_out_of_a_vault_that_no_swap_link_carries": 0
       },
       "btc_eth_swaps": {
         "links": 13853,
-        "vault_payout_links_dropped": 311,
-        "vault_links_in": 1
+        "vault_payout_links_dropped": 338,
+        "vault_links_in": 3,
+        "payout_transfers_that_swap_links_carry": 7046,
+        "their_senders_not_bridge_exits": 0,
+        "transfers_out_of_a_vault_that_no_swap_link_carries": 0
       },
       "pairs_in_both_traces": 0
     },

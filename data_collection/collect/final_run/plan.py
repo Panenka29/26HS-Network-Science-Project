@@ -96,6 +96,7 @@ class Plan:
             7: [{"argv": [python, "-u", "link_thorchain.py", CASE, "--snapshot", self.eth],
                  "folder": self.eth, "after": "thorchain"},
                 network(self.eth),
+                {**network(self.eth_swaps), "needs": f"{self.eth_swaps}/transfers.csv"},
                 {"argv": [python, "-u", "step2_trace_bitcoin.py", CASE, *days, "--start-from",
                           f"{self.eth}/thorchain_payouts.csv", "--tag", f"eth_swaps{self.suffix}"],
                  "folder": self.btc_eth_swaps, "after": "trace", "needs": f"{self.eth}/thorchain_payouts.csv"},

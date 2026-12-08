@@ -15,6 +15,7 @@ step 6 tron->ethereum: python -u trace_from_addresses.py binance --days 14 --tag
 step 6 tron->ethereum: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_tron_swaps
 step 7 ethereum->bitcoin: python -u link_thorchain.py binance --snapshot until_2026-11-12T20_fbi_theft
 step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_fbi_theft
+step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot until_2026-11-12T20_tron_swaps
 step 7 ethereum->bitcoin: python -u step2_trace_bitcoin.py binance --days 14 --start-from until_2026-11-12T20_fbi_theft/thorchain_payouts.csv --tag eth_swaps
 step 7 ethereum->bitcoin: python -u step3_build_network.py binance --snapshot bitcoin_until_2026-11-12T20_eth_swaps
 step 8 checks: [waits for TronGrid] python -u check_tron_contracts.py binance --snapshot tron_until_2026-11-12T20_hops7_cap2000

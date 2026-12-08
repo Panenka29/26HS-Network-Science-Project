@@ -5536,7 +5536,7 @@ bc1pzz9hmf5239e3ml6a5xf5npl7kdddkcqdfy7342tgd6gwkgfxy5qqm7hspt,traced,,,1,,False
 bc1pzzckmcmlwm9rq0nyhyrc4fyuvwmjrsepzcrrq203vpxnp44dpypqlmg6re,traced,,,1,,False,1,1,59583.76,59583.76
 bc1pzzmjyy29h72mlnu3kztt8q54rczp99vmyxdh89ngrp0ypvdsvyvqvg7lw4,traced,,,1,,False,1,2,269098.75,269098.64
 bc1qq285rl5p28jvtcj5qrapzt9wn6er69kfqsgv8w,traced,,,2,,False,1,1,141898.64,141898.64
-bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z,exit,busy,"5,531 transactions (exchange or service?)",1,,False,1,13,379451.02,59662730.7
+bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z,exit,bridge,THORChain-style memo,1,,False,1,13,379451.02,59662730.7
 bc1q3lrvrff9kwx8hre9lk72268vlglpx0jtaa5upv,traced,,,0,,False,5,219,14555355.06,14585975.79
 bc1q4ygz9pxrh6a72ftskz9e87zwsxjz5g4uza98p4,traced,,,0,,False,11,327,35665988.67,35633481.82
 bc1q5cvxd7qt6ta0n9xag5agdnthhfnwv4fhe5jqam,traced,,,0,,False,5,25,3659203.7499999995,3659126.88
@@ -5729,7 +5729,7 @@ bc1q0xnedgplmvfp94hjv2edem5qkcm4tjn9akfnew,traced,,,5,,False,1,2,18470.28,18470.
 bc1q4ngtsz30znl29rqean08d7c8n74wa4tkhqlp2l,traced,,,6,,False,1,2,2424.04,2423.94
 bc1q7c0t5c0x9purqh6yysqslnlereuuxvf0sxtxeu,traced,,,6,,False,1,2,16045.97,16045.33
 bc1q0xw2aj64asp28rvhrqcc8r2g7j39t32vwuvl7k,traced,,,6,,False,1,1,11073.3,11072.7
-bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht,exit,busy,"6,409 transactions (exchange or service?)",1,,False,1,14,90661.29,61996131.94
+bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht,exit,bridge,THORChain-style memo,1,,False,1,14,90661.29,61996131.94
 bc1qkxhkjqt3jeztcrn7qmcgquxeywu2ldaeex3she,traced,,,0,,False,2,1,132114.44,132101.1
 bc1q43ajyeax4uq9qnxg0fd5y5dk46uduwdp5mm5r2,traced,,,3,,False,2,2,56537.23,56537.009999999995
 bc1qv4kqt5q5ng5m3h2fmpptuh2mk70779v5muug4p,traced,,,3,,False,2,1,171.91,171.91

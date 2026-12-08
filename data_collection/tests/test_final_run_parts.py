@@ -113,3 +113,16 @@ def test_the_first_line_names_window_suffix_steps_and_interpreter(tmp_path: Path
     assert head_line(plan_in(code, days=14.0, suffix="r14", from_step=2, to_step=9)) == (
         "final run, case binance: window 2026-10-29T20:00Z to 2026-11-12T20:00Z (--days 14), suffix r14, steps 2 to 9; "
         f"python {sys.executable}")
+
+
+def test_the_network_of_the_trace_from_the_tron_swaps_is_built_again_after_the_vaults_are_found(tmp_path: Path) -> None:
+    """link_thorchain.py (step 7) finds the THORChain vaults that step 3 labels as bridge exits: after it and before the
+    join, the network of the trace from the swap payout addresses (step 6) is built again, if that trace holds
+    transfers."""
+    plan = plan_in(tmp_path / "data_collection")
+    commands = [command for step in sorted(plan.steps()) for command in plan.steps()[step]]
+    scripts = [Path(command["argv"][2]).name for command in commands]
+    linker, join = scripts.index("link_thorchain.py"), scripts.index("step4_join_chains.py")
+    rebuilt = [command for command in commands[linker + 1:join]
+               if command["argv"][2:] == ["step3_build_network.py", "binance", "--snapshot", plan.eth_swaps]]
+    assert [command.get("needs") for command in rebuilt] == [f"{plan.eth_swaps}/transfers.csv"]

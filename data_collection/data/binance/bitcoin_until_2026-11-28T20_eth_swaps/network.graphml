@@ -44310,8 +44310,8 @@
     </node>
     <node id="bc1q005lmqyes2zaf87u50vr58a4fs4daq4qhjut8z">
       <data key="d0">exit</data>
-      <data key="d1">busy</data>
-      <data key="d2">5,531 transactions (exchange or service?)</data>
+      <data key="d1">bridge</data>
+      <data key="d2">THORChain-style memo</data>
       <data key="d3">1</data>
       <data key="d4" />
       <data key="d5">False</data>
@@ -45854,8 +45854,8 @@
     </node>
     <node id="bc1q0y356csjsefu3gtqe505he6p40a8dm7kd6ayht">
       <data key="d0">exit</data>
-      <data key="d1">busy</data>
-      <data key="d2">6,409 transactions (exchange or service?)</data>
+      <data key="d1">bridge</data>
+      <data key="d2">THORChain-style memo</data>
       <data key="d3">1</data>
       <data key="d4" />
       <data key="d5">False</data>

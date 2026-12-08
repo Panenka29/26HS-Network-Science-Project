@@ -18,7 +18,8 @@ How the money is followed:
     With --start-from <csv> (path inside data/<case>/; columns txid, vout, optional source_label) the start
     is those outputs instead, for example THORChain's payouts of swaps from Ethereum (link_thorchain.py).
     Their addresses count as traced, not as seeds; the addresses that paid them get role exit, exit type
-    bridge and the label from source_label. Transactions already downloaded by link_thorchain.py (in
+    bridge and the label from source_label (THORChain-style memo if one of them also received stolen value in an
+    exit output), unless the seed files give them a role. Transactions already downloaded by link_thorchain.py (in
     <folder of the csv>/cache/thorchain/btc_tx/) are read from there.
   - Stolen share: when a transaction spends stolen and other inputs, each output gets the stolen
     share of the inputs:  stolen_o = value_o * (stolen input value) / (total input value).
