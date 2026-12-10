@@ -1,6 +1,6 @@
 # Analysis: the tables of a), b) and c)
 
-The tables of the three sub-questions and of the extension, for the 30-day networks.
+The tables of the three sub-questions and of the extension, for the 30-day networks, and the code that writes them.
 
 - **`output/30d/`:** one CSV per table; `tables.md` shows the main tables to read first; `run_info.json` records the
   snapshots, N, L, the package versions, the seed (26) and the number of G_rnd draws (100).
@@ -9,6 +9,34 @@ The tables of the three sub-questions and of the extension, for the 30-day netwo
 - **Rows named `all`** in a `group`, `hop` or `by` column sum up the other rows: filter them out before a figure by
   hop or group.
 - **No table lists addresses.**
+
+## Run it
+
+From `analysis/`, with the packages of `data_collection/requirements.txt`:
+
+| What | Command |
+|---|---|
+| every table, 30-day networks (about 5 minutes) | `python run_analysis.py` |
+| some parts only | `python run_analysis.py --parts a b` |
+| fewer draws of G_rnd, for a quick test | `python run_analysis.py --draws 20` |
+
+- **Reads files of this repository only:** the snapshots in `data_collection/data/`, the FBI lists in
+  `data_collection/seeds/`, and `BTC_PRICE_USD` and `MIN_USD_TO_EXPAND` of `data_collection/collect/config.py`; no API
+  calls. Seed 26 for every random draw.
+- **Every run writes into `output/<run>/`,** over the files there; `tables.md` only when all four parts run. After a
+  test with `--draws` or `--parts`, `git checkout -- output/` brings back the committed tables.
+- **`--run 14d`:** the 14-day networks; it needs their trace snapshots, which this repository does not hold.
+
+## The code
+
+| File | What it does |
+|---|---|
+| `run_analysis.py` | the command: loads the networks, runs the parts, writes the tables |
+| `networks.py` | where the snapshots are; loading a network; the FBI lists; the transfers another party moved (`recoveries.csv`) |
+| `swaps.py` | the single transfers of a joined network, the swaps between blockchains included |
+| `depth.py` | a network cut to a depth; a network as integer arrays for G_rnd |
+| `part_a.py`, `part_b.py`, `part_c.py`, `part_x.py` | the tables of a), b), c) and the extension |
+| `report.py` | writes the CSV files, `tables.md` and `run_info.json` |
 
 ## The networks
 
@@ -48,8 +76,8 @@ once per `variant` and `list`: filter on `list` before a figure.
 
 | Column | Meaning |
 |---|---|
-| `network`, `order` | `by direction` answers the question. `in time order [beyond course]`: a transfer counts only if the money could have reached its payer before it left; a swap leaves at its deposit and arrives at its payout (into Bitcoin: the first payout of the deposit) |
-| `list` | `ethereum`, `bitcoin`, `ethereum and bitcoin`; on Ethereum also `ethereum, the 6 with most inbound value` and `ethereum, the others` |
+| `network`, `order` | `by direction` answers the question. `in time order [beyond course]`: a transfer counts only if the money could have reached its payer at or before the time it left; a swap leaves at its deposit and arrives at its payout (into Bitcoin: the first payout of the deposit) |
+| `list` | `ethereum`, `bitcoin`, `ethereum and bitcoin`; by direction also `ethereum, the 6 with most inbound value` and `ethereum, the others` |
 | `listed`, `sampled` | FBI-listed addresses on this list; those that are nodes of the network (every one of them, no sample is drawn) |
 | `reached`, `share_reached` | sampled addresses with a directed path from a drained wallet (role `victim`; L01, L02) |
 | `s_in_usd` | s_in summed over the sampled addresses: the observed inbound transfer value |
@@ -120,7 +148,7 @@ or a traced wallet at hop 0) and was in no earlier transfer.
 | `observed` | the value in the network |
 | `mean`, `min`, `max`, `draws_at_or_above`, `draws_at_or_below` | over the 100 draws of G_rnd |
 | `deviation` | observed minus the mean of the draws |
-| `verdict` | `above all` draws, `below all` draws, or `inside` their range. The lecture gives no p-values for this comparison |
+| `verdict` | `above all` draws, `below all` draws, or `inside` their range (`n/a` if there is no value). The lecture gives no p-values for this comparison |
 
 | Measure or version | Meaning |
 |---|---|
