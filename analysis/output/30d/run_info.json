@@ -1,0 +1,81 @@
+{
+  "run": "30d",
+  "parts": [
+    "a",
+    "b",
+    "c",
+    "x"
+  ],
+  "seed": 26,
+  "grnd_draws": 100,
+  "exchanges_per_link": 5,
+  "written_at": "2026-12-08T15:11:14Z",
+  "seconds": 297,
+  "git_commit_before_this_run": "c686a0b",
+  "missing_snapshots": [],
+  "versions": {
+    "python": "3.12.14",
+    "networkx": "3.7",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1"
+  },
+  "networks": {
+    "binance_eth": {
+      "snapshot": "binance/until_2026-11-28T20_fbi_theft",
+      "N": 1246,
+      "L": 1315,
+      "followed_wallets": 780,
+      "window_start": "2026-10-29 20:00:00+00:00",
+      "window_end": "2026-11-28 20:00:00+00:00"
+    },
+    "binance_tron": {
+      "snapshot": "binance/tron_until_2026-11-28T20_hops7_cap2000",
+      "N": 7688,
+      "L": 13796,
+      "followed_wallets": 2907,
+      "window_start": "2026-10-29 20:00:00+00:00",
+      "window_end": "2026-11-28 20:00:00+00:00"
+    },
+    "binance_btc": {
+      "snapshot": "binance/bitcoin_until_2026-11-28T20_fbi",
+      "N": 42,
+      "L": 51,
+      "followed_wallets": 30,
+      "window_start": "2026-10-29 20:00:00+00:00",
+      "window_end": "2026-11-28 20:00:00+00:00"
+    },
+    "binance_eth_swaps": {
+      "snapshot": "binance/until_2026-11-28T20_tron_swaps",
+      "N": 264,
+      "L": 353,
+      "followed_wallets": 133,
+      "window_start": "2026-10-29 20:00:00+00:00",
+      "window_end": "2026-11-28 20:00:00+00:00"
+    },
+    "binance_btc_swaps": {
+      "snapshot": "binance/bitcoin_until_2026-11-28T20_tron_swaps",
+      "N": 487,
+      "L": 665,
+      "followed_wallets": 309,
+      "window_start": "2026-10-29 20:00:00+00:00",
+      "window_end": "2026-11-28 20:00:00+00:00"
+    },
+    "bybit": {
+      "snapshot": "bybit/until_2025-03-23T14_fbi_theft_cap20000",
+      "N": 9909,
+      "L": 19024,
+      "followed_wallets": 7075,
+      "window_start": "2025-02-21 14:00:00+00:00",
+      "window_end": "2025-03-23 14:00:00+00:00"
+    },
+    "binance_joined": {
+      "snapshot": "binance/joined_until_2026-11-28T20",
+      "N": 17959,
+      "L": 29723,
+      "followed_wallets": 11139,
+      "window_start": "2026-10-29 20:00:00+00:00",
+      "window_end": "2026-11-28 20:00:00+00:00"
+    }
+  }
+}
