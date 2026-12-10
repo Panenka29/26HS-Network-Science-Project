@@ -1,0 +1,170 @@
+network,level,by,value,n,to_new,share_new,new_exit,new_followed_wallet,new_wallet_not_followed
+binance_eth,transfers,all,all,12776,338,0.026455854727614275,140,157,39
+binance_eth,transfers,hop,0,1463,0,0.0,0,0,0
+binance_eth,transfers,hop,1,840,166,0.1976190476190476,80,69,16
+binance_eth,transfers,hop,2,2593,99,0.03817971461627458,51,48,0
+binance_eth,transfers,hop,3,7673,23,0.002997523784699596,3,13,7
+binance_eth,transfers,hop,4,20,10,0.5,1,7,2
+binance_eth,transfers,hop,5,3,2,0.6666666666666666,0,1,1
+binance_eth,transfers,hop,6,6,6,1.0,1,5,0
+binance_eth,transfers,hop,7,25,14,0.56,0,5,9
+binance_eth,transfers,hop,8,27,3,0.1111111111111111,0,2,0
+binance_eth,transfers,hop,9,14,2,0.14285714285714285,0,2,0
+binance_eth,transfers,hop,10,15,2,0.13333333333333333,0,2,0
+binance_eth,transfers,hop,11,14,3,0.21428571428571427,0,2,1
+binance_eth,transfers,hop,12,68,6,0.08823529411764706,3,1,2
+binance_eth,transfers,hop,13,15,2,0.13333333333333333,1,0,1
+binance_eth,transfers,hours since the start,0 to 6,1551,98,0.06318504190844616,80,16,1
+binance_eth,transfers,hours since the start,6 to 24,1287,39,0.030303030303030304,38,1,0
+binance_eth,transfers,hours since the start,24 to 72,600,39,0.065,11,13,15
+binance_eth,transfers,hours since the start,72 to 168,23,4,0.17391304347826086,3,1,0
+binance_eth,transfers,hours since the start,168 to 336,11,4,0.36363636363636365,1,2,1
+binance_eth,transfers,hours since the start,336 to 720,9304,154,0.01655202063628547,7,124,22
+binance_eth,links,all,all,1315,338,0.2570342205323194,140,157,39
+binance_eth,links,hop,0,701,0,0.0,0,0,0
+binance_eth,links,hop,1,232,166,0.7155172413793104,80,69,16
+binance_eth,links,hop,2,234,99,0.4230769230769231,51,48,0
+binance_eth,links,hop,3,77,23,0.2987012987012987,3,13,7
+binance_eth,links,hop,4,15,10,0.6666666666666666,1,7,2
+binance_eth,links,hop,5,3,2,0.6666666666666666,0,1,1
+binance_eth,links,hop,6,6,6,1.0,1,5,0
+binance_eth,links,hop,7,16,14,0.875,0,5,9
+binance_eth,links,hop,8,4,3,0.75,0,2,0
+binance_eth,links,hop,9,2,2,1.0,0,2,0
+binance_eth,links,hop,10,2,2,1.0,0,2,0
+binance_eth,links,hop,11,3,3,1.0,0,2,1
+binance_eth,links,hop,12,15,6,0.4,3,1,2
+binance_eth,links,hop,13,5,2,0.4,1,0,1
+binance_tron,transfers,all,all,27412,7681,0.2802057493068729,195,2904,4582
+binance_tron,transfers,hop,0,21,0,0.0,0,0,0
+binance_tron,transfers,hop,1,27,6,0.2222222222222222,4,2,0
+binance_tron,transfers,hop,2,1118,182,0.16279069767441862,0,179,3
+binance_tron,transfers,hop,3,3433,1303,0.3795514127585202,39,643,621
+binance_tron,transfers,hop,4,6512,2480,0.3808353808353808,110,1021,1349
+binance_tron,transfers,hop,5,4694,835,0.17788666382616106,10,629,196
+binance_tron,transfers,hop,6,3420,633,0.1850877192982456,19,418,196
+binance_tron,transfers,hop,7,8187,2242,0.2738487846586051,13,12,2217
+binance_tron,transfers,hours since the start,0 to 6,48,6,0.125,4,2,0
+binance_tron,transfers,hours since the start,6 to 24,5533,1339,0.242002530272908,62,699,578
+binance_tron,transfers,hours since the start,24 to 72,12953,4105,0.31691500038601095,100,2083,1922
+binance_tron,transfers,hours since the start,72 to 168,357,87,0.24369747899159663,1,41,45
+binance_tron,transfers,hours since the start,168 to 336,1032,272,0.26356589147286824,14,13,245
+binance_tron,transfers,hours since the start,336 to 720,7489,1872,0.24996661770596876,14,66,1792
+binance_tron,links,all,all,13796,7681,0.5567555813279211,195,2904,4582
+binance_tron,links,hop,0,4,0,0.0,0,0,0
+binance_tron,links,hop,1,9,6,0.6666666666666666,4,2,0
+binance_tron,links,hop,2,225,182,0.8088888888888889,0,179,3
+binance_tron,links,hop,3,1681,1303,0.7751338488994646,39,643,621
+binance_tron,links,hop,4,3641,2480,0.6811315572644878,110,1021,1349
+binance_tron,links,hop,5,3211,835,0.2600436001245718,10,629,196
+binance_tron,links,hop,6,2112,633,0.2997159090909091,19,418,196
+binance_tron,links,hop,7,2913,2242,0.7696532784071404,13,12,2217
+binance_btc,transfers,all,all,62,4,0.06451612903225806,0,4,0
+binance_btc,transfers,hop,0,22,0,0.0,0,0,0
+binance_btc,transfers,hop,1,11,0,0.0,0,0,0
+binance_btc,transfers,hop,2,12,2,0.16666666666666666,0,2,0
+binance_btc,transfers,hop,3,8,2,0.25,0,2,0
+binance_btc,transfers,hop,4,4,0,0.0,0,0,0
+binance_btc,transfers,hop,5,2,0,0.0,0,0,0
+binance_btc,transfers,hop,6,1,0,0.0,0,0,0
+binance_btc,transfers,hop,7,2,0,0.0,0,0,0
+binance_btc,transfers,hours since the start,0 to 6,60,4,0.06666666666666667,0,4,0
+binance_btc,transfers,hours since the start,72 to 168,1,0,0.0,0,0,0
+binance_btc,transfers,hours since the start,168 to 336,1,0,0.0,0,0,0
+binance_btc,links,all,all,51,4,0.0784313725490196,0,4,0
+binance_btc,links,hop,0,12,0,0.0,0,0,0
+binance_btc,links,hop,1,11,0,0.0,0,0,0
+binance_btc,links,hop,2,12,2,0.16666666666666666,0,2,0
+binance_btc,links,hop,3,8,2,0.25,0,2,0
+binance_btc,links,hop,4,4,0,0.0,0,0,0
+binance_btc,links,hop,5,2,0,0.0,0,0,0
+binance_btc,links,hop,6,1,0,0.0,0,0,0
+binance_btc,links,hop,7,1,0,0.0,0,0,0
+binance_eth_swaps,transfers,all,all,1287,99,0.07692307692307693,16,61,22
+binance_eth_swaps,transfers,hop,0,799,0,0.0,0,0,0
+binance_eth_swaps,transfers,hop,1,338,64,0.1893491124260355,8,46,10
+binance_eth_swaps,transfers,hop,2,135,32,0.23703703703703705,7,15,10
+binance_eth_swaps,transfers,hop,3,15,3,0.2,1,0,2
+binance_eth_swaps,transfers,hours since the start,6 to 24,170,22,0.12941176470588237,2,18,2
+binance_eth_swaps,transfers,hours since the start,24 to 72,1028,54,0.05252918287937743,6,38,10
+binance_eth_swaps,transfers,hours since the start,72 to 168,65,14,0.2153846153846154,7,3,4
+binance_eth_swaps,transfers,hours since the start,168 to 336,12,2,0.16666666666666666,0,0,2
+binance_eth_swaps,transfers,hours since the start,336 to 720,12,7,0.5833333333333334,1,2,4
+binance_eth_swaps,links,all,all,353,99,0.2804532577903683,16,61,22
+binance_eth_swaps,links,hop,0,76,0,0.0,0,0,0
+binance_eth_swaps,links,hop,1,145,64,0.4413793103448276,8,46,10
+binance_eth_swaps,links,hop,2,120,32,0.26666666666666666,7,15,10
+binance_eth_swaps,links,hop,3,12,3,0.25,1,0,2
+binance_btc_swaps,transfers,all,all,745,428,0.574496644295302,67,260,101
+binance_btc_swaps,transfers,hop,0,150,0,0.0,0,0,0
+binance_btc_swaps,transfers,hop,1,87,36,0.41379310344827586,8,26,2
+binance_btc_swaps,transfers,hop,2,62,54,0.8709677419354839,3,41,10
+binance_btc_swaps,transfers,hop,3,80,61,0.7625,2,49,10
+binance_btc_swaps,transfers,hop,4,104,70,0.6730769230769231,18,41,11
+binance_btc_swaps,transfers,hop,5,81,58,0.7160493827160493,11,36,11
+binance_btc_swaps,transfers,hop,6,57,44,0.7719298245614035,6,28,10
+binance_btc_swaps,transfers,hop,7,46,35,0.7608695652173914,8,16,11
+binance_btc_swaps,transfers,hop,8,25,20,0.8,6,6,8
+binance_btc_swaps,transfers,hop,9,6,6,1.0,0,3,3
+binance_btc_swaps,transfers,hop,10,7,7,1.0,2,3,2
+binance_btc_swaps,transfers,hop,11,5,4,0.8,0,3,1
+binance_btc_swaps,transfers,hop,12,5,5,1.0,1,3,1
+binance_btc_swaps,transfers,hop,13,6,5,0.8333333333333334,2,0,3
+binance_btc_swaps,transfers,hop,14,4,3,0.75,0,1,2
+binance_btc_swaps,transfers,hop,15,3,3,1.0,0,1,2
+binance_btc_swaps,transfers,hop,16,3,3,1.0,0,1,2
+binance_btc_swaps,transfers,hop,17,3,3,1.0,0,1,2
+binance_btc_swaps,transfers,hop,18,3,3,1.0,0,1,2
+binance_btc_swaps,transfers,hop,19,3,3,1.0,0,0,3
+binance_btc_swaps,transfers,hop,20,1,1,1.0,0,0,1
+binance_btc_swaps,transfers,hop,21,1,1,1.0,0,0,1
+binance_btc_swaps,transfers,hop,22,1,1,1.0,0,0,1
+binance_btc_swaps,transfers,hop,23,1,1,1.0,0,0,1
+binance_btc_swaps,transfers,hop,24,1,1,1.0,0,0,1
+binance_btc_swaps,transfers,hours since the start,6 to 24,16,1,0.0625,0,1,0
+binance_btc_swaps,transfers,hours since the start,24 to 72,89,6,0.06741573033707865,0,6,0
+binance_btc_swaps,transfers,hours since the start,72 to 168,131,32,0.24427480916030533,6,24,2
+binance_btc_swaps,transfers,hours since the start,168 to 336,22,13,0.5909090909090909,4,7,2
+binance_btc_swaps,transfers,hours since the start,336 to 720,487,376,0.7720739219712526,57,222,97
+binance_btc_swaps,links,all,all,665,428,0.643609022556391,67,260,101
+binance_btc_swaps,links,hop,0,101,0,0.0,0,0,0
+binance_btc_swaps,links,hop,1,68,36,0.5294117647058824,8,26,2
+binance_btc_swaps,links,hop,2,62,54,0.8709677419354839,3,41,10
+binance_btc_swaps,links,hop,3,79,61,0.7721518987341772,2,49,10
+binance_btc_swaps,links,hop,4,103,70,0.6796116504854369,18,41,11
+binance_btc_swaps,links,hop,5,81,58,0.7160493827160493,11,36,11
+binance_btc_swaps,links,hop,6,53,44,0.8301886792452831,6,28,10
+binance_btc_swaps,links,hop,7,45,35,0.7777777777777778,8,16,11
+binance_btc_swaps,links,hop,8,23,20,0.8695652173913043,6,6,8
+binance_btc_swaps,links,hop,9,6,6,1.0,0,3,3
+binance_btc_swaps,links,hop,10,7,7,1.0,2,3,2
+binance_btc_swaps,links,hop,11,5,5,1.0,0,4,1
+binance_btc_swaps,links,hop,12,4,4,1.0,1,2,1
+binance_btc_swaps,links,hop,13,5,5,1.0,2,0,3
+binance_btc_swaps,links,hop,14,3,3,1.0,0,1,2
+binance_btc_swaps,links,hop,15,3,3,1.0,0,1,2
+binance_btc_swaps,links,hop,16,3,3,1.0,0,1,2
+binance_btc_swaps,links,hop,17,3,3,1.0,0,1,2
+binance_btc_swaps,links,hop,18,3,3,1.0,0,1,2
+binance_btc_swaps,links,hop,19,3,3,1.0,0,0,3
+binance_btc_swaps,links,hop,20,1,1,1.0,0,0,1
+binance_btc_swaps,links,hop,21,1,1,1.0,0,0,1
+binance_btc_swaps,links,hop,22,1,1,1.0,0,0,1
+binance_btc_swaps,links,hop,23,1,1,1.0,0,0,1
+binance_btc_swaps,links,hop,24,1,1,1.0,0,0,1
+bybit,transfers,all,all,24997,9840,0.3936472376685202,108,7023,2709
+bybit,transfers,hop,0,120,0,0.0,0,0,0
+bybit,transfers,hop,1,4414,2236,0.5065700045310376,4,2230,2
+bybit,transfers,hop,2,8114,4790,0.5903376879467587,35,4653,102
+bybit,transfers,hop,3,12349,2814,0.2278727022430966,69,140,2605
+bybit,transfers,hours since the start,0 to 6,137,4,0.029197080291970802,3,1,0
+bybit,transfers,hours since the start,6 to 24,96,84,0.875,1,53,30
+bybit,transfers,hours since the start,24 to 72,5061,2227,0.4400316143054732,47,1535,645
+bybit,transfers,hours since the start,72 to 168,13053,5064,0.3879567915421742,32,3610,1422
+bybit,transfers,hours since the start,168 to 336,6593,2433,0.3690277567116639,21,1823,589
+bybit,transfers,hours since the start,336 to 720,57,28,0.49122807017543857,4,1,23
+bybit,links,all,all,19024,9840,0.5172413793103449,108,7023,2709
+bybit,links,hop,0,105,0,0.0,0,0,0
+bybit,links,hop,1,2997,2236,0.7460794127460794,4,2230,2
+bybit,links,hop,2,6164,4790,0.7770927968851395,35,4653,102
+bybit,links,hop,3,9758,2814,0.2883787661406026,69,140,2605

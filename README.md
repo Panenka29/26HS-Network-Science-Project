@@ -2,7 +2,8 @@
 
 **The final data (30 days, three blockchains) and the code are in `data_collection/`.** Start with
 `data_collection/data/README.md`: what data there is and how to load it. `data_collection/README.md` explains the
-pipeline and how to run it. This page describes the first networks we shared (29 Oct to 4 Nov 2026).
+pipeline and how to run it. **The tables of a), b) and c) are in `analysis/`:** start with
+`analysis/output/30d/tables.md`. This page describes the first networks we shared (29 Oct to 4 Nov 2026).
 
 ## What I have found so far
 

@@ -1,0 +1,248 @@
+network,hop,where,nodes,s_in_usd,kept_usd
+binance_eth,all,exit: bridge,3,507086220.08,507086220.08
+binance_eth,all,exit: burn,1,38736160.18,0.0
+binance_eth,all,exit: busy,4,293294664.44,293294664.44
+binance_eth,all,exit: contract,10,92921236.28999999,92921236.28999999
+binance_eth,all,exit: dex,134,408046162.67999995,378983825.75
+binance_eth,all,exit: exchange,2,23985.79,23985.79
+binance_eth,all,exit: lending,2,60069773.22,60069773.22
+binance_eth,all,exit: named,2,0.0,0.0
+binance_eth,all,exit: token,2,37868553.62,37868553.62
+binance_eth,all,followed wallet: paid nothing,34,747396896.53,747396896.53
+binance_eth,all,"followed wallet: paid nothing, FBI-listed",602,151179013.67000002,151179013.67000002
+binance_eth,all,followed wallet: paid on,144,9000948863.099998,2383940748.62
+binance_eth,all,"not followed: under USD 10,000",39,86926.87999999999,86926.87999999999
+binance_eth,all,start or funder,267,89051.57,89051.57
+binance_eth,-1,exit: dex,11,20104.43,0.0
+binance_eth,-1,exit: exchange,1,0.0,0.0
+binance_eth,-1,exit: named,2,0.0,0.0
+binance_eth,-1,exit: token,1,0.0,0.0
+binance_eth,-1,start or funder,265,0.0,0.0
+binance_eth,0,"followed wallet: paid nothing, FBI-listed",602,151179013.67000002,151179013.67000002
+binance_eth,0,followed wallet: paid on,21,7588583133.96,2327361426.73
+binance_eth,1,exit: bridge,1,1162.29,1162.29
+binance_eth,1,exit: burn,1,38736160.18,0.0
+binance_eth,1,exit: busy,2,244854960.0,244854960.0
+binance_eth,1,exit: contract,4,81419004.81,81419004.81
+binance_eth,1,exit: dex,81,242447717.96,213405485.46
+binance_eth,1,exit: lending,2,60069773.22,60069773.22
+binance_eth,1,followed wallet: paid nothing,28,746831844.72,746831844.72
+binance_eth,1,followed wallet: paid on,43,961245358.76,56211017.77000001
+binance_eth,1,"not followed: under USD 10,000",16,6539.04,6539.04
+binance_eth,1,start or funder,1,143.57,143.57
+binance_eth,2,exit: busy,1,47420033.08,47420033.08
+binance_eth,2,exit: contract,3,11479275.03,11479275.03
+binance_eth,2,exit: dex,40,165465833.84,165465833.84
+binance_eth,2,exit: token,1,37868553.62,37868553.62
+binance_eth,2,followed wallet: paid on,51,445200559.58,347275.80999999866
+binance_eth,3,exit: bridge,2,507085057.78999996,507085057.78999996
+binance_eth,3,exit: busy,1,1019671.36,1019671.36
+binance_eth,3,followed wallet: paid nothing,1,199195.39,199195.39
+binance_eth,3,followed wallet: paid on,10,3773321.14,10.879999999964639
+binance_eth,3,"not followed: under USD 10,000",7,22129.42,22129.42
+binance_eth,4,exit: contract,1,580.29,580.29
+binance_eth,4,followed wallet: paid nothing,1,67106.42,67106.42
+binance_eth,4,followed wallet: paid on,3,1111160.2500000002,21012.50000000005
+binance_eth,4,"not followed: under USD 10,000",2,617.3399999999999,617.3399999999999
+binance_eth,5,followed wallet: paid on,1,23984.79,0.0
+binance_eth,5,"not followed: under USD 10,000",1,454.1,454.1
+binance_eth,6,exit: exchange,1,23985.79,23985.79
+binance_eth,6,followed wallet: paid nothing,2,239000.0,239000.0
+binance_eth,6,followed wallet: paid on,3,437616.83999999997,0.01999999998952262
+binance_eth,7,followed wallet: paid nothing,2,59750.0,59750.0
+binance_eth,7,followed wallet: paid on,3,182122.78,2.389999999999418
+binance_eth,7,"not followed: under USD 10,000",9,57121.0,57121.0
+binance_eth,8,followed wallet: paid on,2,95214.7,1.749999999992724
+binance_eth,8,"not followed: under USD 10,000",1,4.78,4.78
+binance_eth,8,start or funder,1,88908.0,88908.0
+binance_eth,9,followed wallet: paid on,2,95212.95000000001,0.39000000001033186
+binance_eth,10,followed wallet: paid on,2,95212.56,0.37999999999738066
+binance_eth,11,followed wallet: paid on,2,95209.79,0.0
+binance_eth,12,exit: contract,2,22376.16,22376.16
+binance_eth,12,exit: dex,2,112506.45000000001,112506.45000000001
+binance_eth,12,followed wallet: paid on,1,10755.0,0.0
+binance_eth,12,"not followed: under USD 10,000",2,37.3,37.3
+binance_eth,13,"not followed: under USD 10,000",1,23.9,23.9
+binance_tron,all,exit: bridge,6,63574487.82,63574487.82
+binance_tron,all,exit: busy,26,4731460.49,4731460.49
+binance_tron,all,exit: contract,164,445158308.84,398820447.00999993
+binance_tron,all,exit: exchange,1,11939.9,11939.9
+binance_tron,all,followed wallet: paid nothing,4,268946.22,268946.22
+binance_tron,all,followed wallet: paid on,2903,2382076265.73,384959618.15999997
+binance_tron,all,not followed: last hop,630,142204448.09,142204448.09
+binance_tron,all,not followed: other,25,1021152.1,1021152.1
+binance_tron,all,"not followed: under USD 10,000",3927,12366249.77,12366249.77
+binance_tron,all,start or funder,2,0.0,0.0
+binance_tron,-1,exit: contract,2,46357901.77,20039.94
+binance_tron,-1,start or funder,2,0.0,0.0
+binance_tron,0,followed wallet: paid on,3,1197793145.0700002,378719545.8
+binance_tron,1,exit: contract,4,245982506.36,245982506.36
+binance_tron,1,followed wallet: paid on,2,423291167.90999997,183.78999999165535
+binance_tron,2,followed wallet: paid on,222,437273566.52,3612740.4200000023
+binance_tron,2,"not followed: under USD 10,000",3,14411.14,14411.14
+binance_tron,3,exit: bridge,6,63574487.82,63574487.82
+binance_tron,3,exit: busy,2,907274.5,907274.5
+binance_tron,3,exit: contract,42,121693398.53,121693398.53
+binance_tron,3,followed wallet: paid on,703,152525431.59,1084035.6699999997
+binance_tron,3,"not followed: under USD 10,000",629,2929023.09,2929023.09
+binance_tron,4,exit: contract,106,29954788.330000006,29954788.330000006
+binance_tron,4,followed wallet: paid on,1005,94014984.07,590057.1200000001
+binance_tron,4,not followed: other,3,46985.95,46985.95
+binance_tron,4,"not followed: under USD 10,000",1346,5275348.640000001,5275348.640000001
+binance_tron,5,exit: busy,2,97251.1,97251.1
+binance_tron,5,exit: contract,5,415804.85,415804.85
+binance_tron,5,followed wallet: paid on,600,48628790.59,871453.1300000004
+binance_tron,5,not followed: other,5,386636.20999999996,386636.20999999996
+binance_tron,5,"not followed: under USD 10,000",197,536809.05,536809.05
+binance_tron,6,exit: busy,22,3726934.89,3726934.89
+binance_tron,6,exit: contract,1,16000.0,16000.0
+binance_tron,6,exit: exchange,1,11939.9,11939.9
+binance_tron,6,followed wallet: paid nothing,4,268946.22,268946.22
+binance_tron,6,followed wallet: paid on,368,28549179.98,81602.22999999986
+binance_tron,6,not followed: other,17,587529.94,587529.94
+binance_tron,6,"not followed: under USD 10,000",201,534858.71,534858.71
+binance_tron,7,exit: contract,4,737909.0,737909.0
+binance_tron,7,not followed: last hop,630,142204448.09,142204448.09
+binance_tron,7,"not followed: under USD 10,000",1551,3075799.14,3075799.14
+binance_btc,all,"followed wallet: paid nothing, FBI-listed",19,1452480906.9900002,1452480906.9900002
+binance_btc,all,followed wallet: paid on,11,4374082028.290001,8.879999823868275
+binance_btc,all,start or funder,12,0.0,0.0
+binance_btc,-1,start or funder,12,0.0,0.0
+binance_btc,0,"followed wallet: paid nothing, FBI-listed",19,1452480906.9900002,1452480906.9900002
+binance_btc,0,followed wallet: paid on,6,3082167285.8399997,6.3399999141693115
+binance_btc,2,followed wallet: paid on,2,733029746.42,1.509999930858612
+binance_btc,3,followed wallet: paid on,2,503505297.62,0.7999999821186066
+binance_btc,4,followed wallet: paid on,1,55379698.41,0.22999999672174454
+binance_eth_swaps,all,exit: bridge,6,612167.4199999999,323052.42
+binance_eth_swaps,all,exit: busy,1,14309.41,14309.41
+binance_eth_swaps,all,exit: contract,5,157441.76000000004,157441.76000000004
+binance_eth_swaps,all,exit: dex,4,546004.3,546004.3
+binance_eth_swaps,all,exit: named,1,12325.33,12325.33
+binance_eth_swaps,all,followed wallet: paid nothing,37,6985051.760000001,6985051.760000001
+binance_eth_swaps,all,followed wallet: paid on,96,20796060.259999998,1123.909999999556
+binance_eth_swaps,all,not followed: last hop,8,1343984.65,1343984.65
+binance_eth_swaps,all,not followed: other,79,13812213.280000001,13812213.280000001
+binance_eth_swaps,all,"not followed: under USD 10,000",27,73623.68999999999,73623.68999999999
+binance_eth_swaps,0,exit: bridge,1,289115.0,0.0
+binance_eth_swaps,0,followed wallet: paid on,72,11325644.66,1120.479999999592
+binance_eth_swaps,0,"not followed: under USD 10,000",4,10352.03,10352.03
+binance_eth_swaps,1,exit: bridge,5,323052.42,323052.42
+binance_eth_swaps,1,exit: busy,1,14309.41,14309.41
+binance_eth_swaps,1,exit: contract,2,155431.43000000002,155431.43000000002
+binance_eth_swaps,1,exit: dex,3,366396.05000000005,366396.05000000005
+binance_eth_swaps,1,followed wallet: paid nothing,28,3211002.15,3211002.15
+binance_eth_swaps,1,followed wallet: paid on,20,9061395.760000002,3.3999999999650754
+binance_eth_swaps,1,"not followed: under USD 10,000",10,37203.869999999995,37203.869999999995
+binance_eth_swaps,2,exit: contract,3,2010.33,2010.33
+binance_eth_swaps,2,exit: named,1,12325.33,12325.33
+binance_eth_swaps,2,followed wallet: paid nothing,9,3774049.6100000003,3774049.6100000003
+binance_eth_swaps,2,followed wallet: paid on,4,409019.83999999997,0.029999999998835847
+binance_eth_swaps,2,not followed: other,79,13812213.280000001,13812213.280000001
+binance_eth_swaps,2,"not followed: under USD 10,000",12,23501.45,23501.45
+binance_eth_swaps,3,exit: dex,1,179608.25,179608.25
+binance_eth_swaps,3,not followed: last hop,8,1343984.65,1343984.65
+binance_eth_swaps,3,"not followed: under USD 10,000",1,2566.34,2566.34
+binance_btc_swaps,all,exit: bridge,6,0.0,0.0
+binance_btc_swaps,all,exit: coinjoin,67,4847221.38,4847221.38
+binance_btc_swaps,all,followed wallet: paid nothing,6,3879629.73,3879629.73
+binance_btc_swaps,all,followed wallet: paid on,303,30572941.41,116569.9900000004
+binance_btc_swaps,all,not followed: other,3,80585.01000000001,80585.01000000001
+binance_btc_swaps,all,"not followed: under USD 10,000",102,459164.36,342516.41
+binance_btc_swaps,-1,exit: bridge,6,0.0,0.0
+binance_btc_swaps,0,followed wallet: paid on,46,9806566.549999999,26249.48000000015
+binance_btc_swaps,0,not followed: other,3,80585.01000000001,80585.01000000001
+binance_btc_swaps,0,"not followed: under USD 10,000",1,9843.96,9843.96
+binance_btc_swaps,1,exit: coinjoin,8,1153528.55,1153528.55
+binance_btc_swaps,1,followed wallet: paid on,28,7902490.19,17.98000000018874
+binance_btc_swaps,1,"not followed: under USD 10,000",2,4095.72,0.05999999999994543
+binance_btc_swaps,2,exit: coinjoin,3,410591.13,410591.13
+binance_btc_swaps,2,followed wallet: paid nothing,6,3879629.73,3879629.73
+binance_btc_swaps,2,followed wallet: paid on,36,4143246.14,6076.560000000147
+binance_btc_swaps,2,"not followed: under USD 10,000",10,23708.96,15778.14
+binance_btc_swaps,3,exit: coinjoin,2,256721.77,256721.77
+binance_btc_swaps,3,followed wallet: paid on,50,3284778.5300000003,44357.18999999993
+binance_btc_swaps,3,"not followed: under USD 10,000",10,31944.929999999997,14775.890000000001
+binance_btc_swaps,4,exit: coinjoin,18,1228194.15,1228194.15
+binance_btc_swaps,4,followed wallet: paid on,41,2142845.88,24234.399999999987
+binance_btc_swaps,4,"not followed: under USD 10,000",11,58070.060000000005,45003.11
+binance_btc_swaps,5,exit: coinjoin,11,992150.54,992150.54
+binance_btc_swaps,5,followed wallet: paid on,36,1452608.2699999998,1.429999999994834
+binance_btc_swaps,5,"not followed: under USD 10,000",11,65692.0,47767.5
+binance_btc_swaps,6,exit: coinjoin,6,241356.28999999995,241356.28999999995
+binance_btc_swaps,6,followed wallet: paid on,28,985847.3499999999,15605.370000000003
+binance_btc_swaps,6,"not followed: under USD 10,000",10,55216.02,39029.24
+binance_btc_swaps,7,exit: coinjoin,8,323239.33999999997,323239.33999999997
+binance_btc_swaps,7,followed wallet: paid on,15,395017.76000000007,0.18999999999869033
+binance_btc_swaps,7,"not followed: under USD 10,000",11,66192.42,48094.52
+binance_btc_swaps,8,exit: coinjoin,6,154768.84999999998,154768.84999999998
+binance_btc_swaps,8,followed wallet: paid on,6,97735.51,0.0
+binance_btc_swaps,8,"not followed: under USD 10,000",8,43997.32,29775.98
+binance_btc_swaps,9,followed wallet: paid on,3,86670.8,0.00999999999476131
+binance_btc_swaps,9,"not followed: under USD 10,000",3,13291.3,13291.3
+binance_btc_swaps,10,exit: coinjoin,2,42031.05,42031.05
+binance_btc_swaps,10,followed wallet: paid on,3,63144.64000000001,0.010000000000218279
+binance_btc_swaps,10,"not followed: under USD 10,000",2,7425.45,7425.45
+binance_btc_swaps,11,followed wallet: paid on,4,56872.33,27.210000000000946
+binance_btc_swaps,11,"not followed: under USD 10,000",1,1988.74,0.0
+binance_btc_swaps,12,exit: coinjoin,1,14865.08,14865.08
+binance_btc_swaps,12,followed wallet: paid on,2,29774.629999999997,0.0
+binance_btc_swaps,12,"not followed: under USD 10,000",1,1988.74,1988.74
+binance_btc_swaps,13,exit: coinjoin,2,29774.629999999997,29774.629999999997
+binance_btc_swaps,13,"not followed: under USD 10,000",3,14194.15,14194.15
+binance_btc_swaps,14,followed wallet: paid on,1,35942.05,0.029999999998835847
+binance_btc_swaps,14,"not followed: under USD 10,000",2,7425.45,7425.45
+binance_btc_swaps,15,followed wallet: paid on,1,30505.31,0.030000000002473826
+binance_btc_swaps,15,"not followed: under USD 10,000",2,5685.3,5685.3
+binance_btc_swaps,16,followed wallet: paid on,1,25068.57,0.040000000000873115
+binance_btc_swaps,16,"not followed: under USD 10,000",2,7425.45,7425.45
+binance_btc_swaps,17,followed wallet: paid on,1,19631.82,0.029999999998835847
+binance_btc_swaps,17,"not followed: under USD 10,000",2,7425.45,7425.45
+binance_btc_swaps,18,followed wallet: paid on,1,14195.08,0.030000000000654836
+binance_btc_swaps,18,"not followed: under USD 10,000",2,7425.45,7425.45
+binance_btc_swaps,19,"not followed: under USD 10,000",3,16183.79,16183.79
+binance_btc_swaps,20,"not followed: under USD 10,000",1,1988.74,1988.74
+binance_btc_swaps,21,"not followed: under USD 10,000",1,1988.74,0.0
+binance_btc_swaps,22,"not followed: under USD 10,000",1,1988.74,1988.74
+binance_btc_swaps,23,"not followed: under USD 10,000",1,1988.74,0.0
+binance_btc_swaps,24,"not followed: under USD 10,000",1,1988.74,0.0
+bybit,all,exit: bot,2,3321239.36,3321239.36
+bybit,all,exit: bridge,38,846825691.82,846825691.82
+bybit,all,exit: burn,1,39416550.0,39416550.0
+bybit,all,exit: contract,34,36691501.7,36691501.7
+bybit,all,exit: dex,33,323423654.78,286814274.22999996
+bybit,all,exit: exchange,1,2011273.16,2011273.16
+bybit,all,exit: mixer,1,23900.0,23900.0
+bybit,all,exit: named,1,0.0,0.0
+bybit,all,exit: staking,1,78833100.0,0.0
+bybit,all,exit: token,1,239000.0,239000.0
+bybit,all,followed wallet: paid nothing,1,573600.0,573600.0
+bybit,all,followed wallet: paid on,7074,4385406342.19,17053928.74000001
+bybit,all,not followed: last hop,2323,352469502.7099999,352310364.55999994
+bybit,all,not followed: other,14,3876437.77,3876437.77
+bybit,all,"not followed: under USD 10,000",372,1173320.35,1173320.35
+bybit,all,start or funder,12,0.0,0.0
+bybit,-1,exit: dex,3,439614.56,0.0
+bybit,-1,exit: named,1,0.0,0.0
+bybit,-1,start or funder,12,0.0,0.0
+bybit,0,followed wallet: paid on,51,1981518561.19,858.4900000020862
+bybit,1,exit: burn,1,39416550.0,39416550.0
+bybit,1,exit: dex,3,236844407.01999998,200674641.02999997
+bybit,1,exit: staking,1,78833100.0,0.0
+bybit,1,followed wallet: paid on,2359,1230864136.49,12124467.990000008
+bybit,1,"not followed: under USD 10,000",2,11640.599999999999,11640.599999999999
+bybit,2,exit: bot,2,3321239.36,3321239.36
+bybit,2,exit: bridge,25,840233118.6099999,840233118.6099999
+bybit,2,exit: contract,17,34628782.82,34628782.82
+bybit,2,exit: dex,18,85331416.10000001,85331416.10000001
+bybit,2,exit: token,1,239000.0,239000.0
+bybit,2,followed wallet: paid nothing,1,573600.0,573600.0
+bybit,2,followed wallet: paid on,4664,1173023644.51,4928602.260000002
+bybit,2,not followed: other,14,3876437.77,3876437.77
+bybit,2,"not followed: under USD 10,000",111,285372.54999999993,285372.54999999993
+bybit,3,exit: bridge,13,6592573.210000001,6592573.210000001
+bybit,3,exit: contract,17,2062718.88,2062718.88
+bybit,3,exit: dex,9,808217.1,808217.1
+bybit,3,exit: exchange,1,2011273.16,2011273.16
+bybit,3,exit: mixer,1,23900.0,23900.0
+bybit,3,not followed: last hop,2323,352469502.7099999,352310364.55999994
+bybit,3,"not followed: under USD 10,000",259,876307.2000000001,876307.2000000001
