@@ -12,7 +12,8 @@ import pandas as pd
 
 from networks import WALLET_ROLES, FbiLists, Network
 
-NETWORKS = ("binance_eth", "binance_tron", "binance_btc", "binance_eth_swaps", "binance_btc_swaps", "bybit")
+NETWORKS = ("binance_eth", "binance_tron", "binance_btc", "binance_eth_swaps", "binance_btc_swaps",
+            "binance_btc_swaps_from_eth", "bybit")
 PERIODS = ((0, 6), (6, 24), (24, 72), (72, 168), (168, 336), (336, 720))   # hours since the window start
 PAID_OUT_RATIO = 10     # paid out at least this many times what came in: most likely the wallet's own money
 SECONDS_PER_DAY = 86400
@@ -40,16 +41,19 @@ def run(networks: dict[str, Network], fbi: FbiLists, moved_by_another_party: pd.
 def first_transfers(network: Network, moved: pd.MultiIndex, listed: set[str]) -> pd.DataFrame:
     """One row per followed wallet that received money: the wait from its first receipt to its first payment out at or
     after it, in minutes and blocks (empty if it did not pay out by the window end), whether another party made that
-    payment, whether it paid out PAID_OUT_RATIO times what came in, its group and its hop."""
+    payment, whether it paid out PAID_OUT_RATIO times what came in, its group and its hop. A payment in a later block
+    counts as after the receipt whatever its time: on Bitcoin a later block can carry an earlier time, and such a wait
+    is 0 minutes."""
     transfers, nodes = network.transfers, network.nodes
     followed = nodes.index[nodes.followed]
     received, paid = transfers[transfers.dst.isin(followed)], transfers[transfers.src.isin(followed)]
     first_receipt = received.groupby("dst").agg(received_at=("time", "min"), received_block=("block", "min"))
     first_payment = paid.merge(first_receipt, left_on="src", right_index=True)
-    first_payment = first_payment[first_payment.time >= first_payment.received_at]
+    first_payment = first_payment[(first_payment.time >= first_payment.received_at)
+                                  | (first_payment.block > first_payment.received_block)]
     first_payment = first_payment.sort_values("time", kind="stable").drop_duplicates("src").set_index("src")
     wallets = pd.DataFrame(index=first_receipt.index)
-    wallets["wait_minutes"] = (first_payment.time - first_payment.received_at).dt.total_seconds() / 60
+    wallets["wait_minutes"] = ((first_payment.time - first_payment.received_at).dt.total_seconds() / 60).clip(lower=0)
     wallets["wait_blocks"] = first_payment.block - first_payment.received_block
     if len(moved):
         by_another_party = pd.MultiIndex.from_arrays([first_payment.tx_hash, first_payment.index]).isin(moved)

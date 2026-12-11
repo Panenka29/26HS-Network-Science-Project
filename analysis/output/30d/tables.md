@@ -80,6 +80,8 @@ Written by `run_analysis.py`. Numbers only: the reading is yours. Definitions: `
 | binance_eth_swaps | traced | all | 133 | 96 | 37 | 14.2 | 41.7% | 96.9% | 71.0 | 0 | 3 |
 | binance_btc_swaps | all | all | 309 | 303 | 6 | 84.4 | 22.1% | 88.4% | 10.0 | 0 | 0 |
 | binance_btc_swaps | traced | all | 309 | 303 | 6 | 84.4 | 22.1% | 88.4% | 10.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | all | 6,989 | 6,780 | 209 | 43.1 | 30.3% | 99.9% | 4.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | traced | all | 6,989 | 6,780 | 209 | 43.1 | 30.3% | 99.9% | 4.0 | 0 | 0 |
 | bybit | all | all | 7,075 | 7,074 | 1 | 2.8 | 76.1% | 99.2% | 14.0 | 0 | 3 |
 | bybit | seed, FBI-listed | all | 51 | 51 | 0 | 8,306.2 | 2.0% | 7.8% | 41,296.0 | 0 | 0 |
 | bybit | traced | all | 7,024 | 7,023 | 1 | 2.8 | 76.6% | 99.8% | 14.0 | 0 | 3 |
@@ -133,6 +135,36 @@ Written by `run_analysis.py`. Numbers only: the reading is yours. Definitions: `
 | binance_btc_swaps | all | 16 | 1 | 1 | 0 | 0.0 | 100.0% | 100.0% | 0.0 | 0 | 0 |
 | binance_btc_swaps | all | 17 | 1 | 1 | 0 | 0.0 | 100.0% | 100.0% | 0.0 | 0 | 0 |
 | binance_btc_swaps | all | 18 | 1 | 1 | 0 | 0.0 | 100.0% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 0 | 46 | 46 | 0 | 8.9 | 52.2% | 100.0% | 1.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 1 | 3,553 | 3,526 | 27 | 59.6 | 3.6% | 100.0% | 6.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 2 | 900 | 891 | 9 | 45.2 | 25.4% | 100.0% | 5.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 3 | 484 | 480 | 4 | 0.0 | 66.5% | 99.6% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 4 | 489 | 485 | 4 | 0.0 | 77.9% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 5 | 478 | 437 | 41 | 0.0 | 76.7% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 6 | 350 | 297 | 53 | 0.0 | 77.4% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 7 | 223 | 189 | 34 | 0.0 | 76.2% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 8 | 142 | 126 | 16 | 0.0 | 71.4% | 99.2% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 9 | 97 | 92 | 5 | 0.0 | 66.3% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 10 | 72 | 65 | 7 | 0.0 | 53.8% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 11 | 42 | 36 | 6 | 5.4 | 55.6% | 100.0% | 1.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 12 | 21 | 21 | 0 | 0.0 | 66.7% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 13 | 18 | 18 | 0 | 13.3 | 50.0% | 100.0% | 2.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 14 | 14 | 14 | 0 | 0.0 | 78.6% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 15 | 11 | 11 | 0 | 0.0 | 81.8% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 16 | 12 | 9 | 3 | 0.0 | 77.8% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 17 | 5 | 5 | 0 | 26.5 | 40.0% | 100.0% | 1.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 18 | 4 | 4 | 0 | 127.5 | 0.0% | 100.0% | 13.5 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 19 | 3 | 3 | 0 | 103.0 | 33.3% | 100.0% | 12.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 20 | 3 | 3 | 0 | 0.0 | 66.7% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 21 | 3 | 3 | 0 | 0.0 | 66.7% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 22 | 2 | 2 | 0 | 112.6 | 0.0% | 100.0% | 13.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 23 | 2 | 2 | 0 | 106.3 | 50.0% | 100.0% | 11.5 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 24 | 3 | 3 | 0 | 0.0 | 66.7% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 25 | 3 | 3 | 0 | 12.3 | 0.0% | 100.0% | 1.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 26 | 2 | 2 | 0 | 132.8 | 0.0% | 100.0% | 16.5 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 27 | 2 | 2 | 0 | 102.9 | 50.0% | 100.0% | 11.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 28 | 2 | 2 | 0 | 0.0 | 100.0% | 100.0% | 0.0 | 0 | 0 |
+| binance_btc_swaps_from_eth | all | 29 | 3 | 3 | 0 | 0.0 | 66.7% | 100.0% | 0.0 | 0 | 0 |
 | bybit | all | 0 | 51 | 51 | 0 | 8,306.2 | 2.0% | 7.8% | 41,296.0 | 0 | 0 |
 | bybit | all | 1 | 2,359 | 2,359 | 0 | 5.0 | 68.0% | 99.8% | 25.0 | 0 | 2 |
 | bybit | all | 2 | 4,665 | 4,664 | 1 | 2.4 | 81.0% | 99.8% | 12.0 | 0 | 1 |
@@ -184,6 +216,12 @@ Written by `run_analysis.py`. Numbers only: the reading is yours. Definitions: `
 | binance_btc_swaps | all | followed wallet: paid on | 303 | 30.6 m | 0.1 m |
 | binance_btc_swaps | all | not followed: other | 3 | 0.1 m | 0.1 m |
 | binance_btc_swaps | all | not followed: under USD 10,000 | 102 | 0.5 m | 0.3 m |
+| binance_btc_swaps_from_eth | all | exit: bridge | 17 | 0.5 m | 0.0 m |
+| binance_btc_swaps_from_eth | all | exit: busy | 2 | 0.3 m | 0.3 m |
+| binance_btc_swaps_from_eth | all | exit: coinjoin | 621 | 379.4 m | 379.4 m |
+| binance_btc_swaps_from_eth | all | followed wallet: paid nothing | 209 | 21.3 m | 21.3 m |
+| binance_btc_swaps_from_eth | all | followed wallet: paid on | 6,780 | 1,102.4 m | 0.3 m |
+| binance_btc_swaps_from_eth | all | not followed: under USD 10,000 | 736 | 2.2 m | 0.6 m |
 | bybit | all | exit: bot | 2 | 3.3 m | 3.3 m |
 | bybit | all | exit: bridge | 38 | 846.8 m | 846.8 m |
 | bybit | all | exit: burn | 1 | 39.4 m | 39.4 m |
@@ -294,6 +332,38 @@ Written by `run_analysis.py`. Numbers only: the reading is yours. Definitions: `
 | binance_btc_swaps | hours since the start | 72 to 168 | 131 | 32 | 24.4% | 6 | 24 | 2 |
 | binance_btc_swaps | hours since the start | 168 to 336 | 22 | 13 | 59.1% | 4 | 7 | 2 |
 | binance_btc_swaps | hours since the start | 336 to 720 | 487 | 376 | 77.2% | 57 | 222 | 97 |
+| binance_btc_swaps_from_eth | all | all | 20,572 | 7,837 | 38.1% | 623 | 6,630 | 584 |
+| binance_btc_swaps_from_eth | hop | 0 | 7,026 | 0 | 0.0% | 0 | 0 | 0 |
+| binance_btc_swaps_from_eth | hop | 1 | 3,576 | 3,560 | 99.6% | 0 | 3,550 | 10 |
+| binance_btc_swaps_from_eth | hop | 2 | 4,769 | 1,500 | 31.5% | 562 | 899 | 39 |
+| binance_btc_swaps_from_eth | hop | 3 | 1,002 | 628 | 62.7% | 26 | 470 | 132 |
+| binance_btc_swaps_from_eth | hop | 4 | 1,182 | 622 | 52.6% | 9 | 460 | 153 |
+| binance_btc_swaps_from_eth | hop | 5 | 1,094 | 535 | 48.9% | 13 | 409 | 113 |
+| binance_btc_swaps_from_eth | hop | 6 | 692 | 345 | 49.9% | 3 | 281 | 61 |
+| binance_btc_swaps_from_eth | hop | 7 | 382 | 189 | 49.5% | 2 | 169 | 18 |
+| binance_btc_swaps_from_eth | hop | 8 | 255 | 141 | 55.3% | 0 | 122 | 19 |
+| binance_btc_swaps_from_eth | hop | 9 | 192 | 91 | 47.4% | 1 | 76 | 14 |
+| binance_btc_swaps_from_eth | hop | 10 | 134 | 67 | 50.0% | 4 | 55 | 8 |
+| binance_btc_swaps_from_eth | hop | 11 | 63 | 39 | 61.9% | 0 | 34 | 5 |
+| binance_btc_swaps_from_eth | hop | 12 | 26 | 19 | 73.1% | 0 | 19 | 0 |
+| binance_btc_swaps_from_eth | hop | 13 | 31 | 20 | 64.5% | 1 | 17 | 2 |
+| binance_btc_swaps_from_eth | hop | 14 | 41 | 17 | 41.5% | 1 | 14 | 2 |
+| binance_btc_swaps_from_eth | hop | 15 | 32 | 15 | 46.9% | 1 | 11 | 3 |
+| binance_btc_swaps_from_eth | hop | 16 | 19 | 9 | 47.4% | 0 | 9 | 0 |
+| binance_btc_swaps_from_eth | hop | 17 | 7 | 7 | 100.0% | 0 | 5 | 2 |
+| binance_btc_swaps_from_eth | hop | 18 | 7 | 4 | 57.1% | 0 | 4 | 0 |
+| binance_btc_swaps_from_eth | hop | 19 | 4 | 3 | 75.0% | 0 | 3 | 0 |
+| binance_btc_swaps_from_eth | hop | 20 | 3 | 3 | 100.0% | 0 | 3 | 0 |
+| binance_btc_swaps_from_eth | hop | 21 | 7 | 4 | 57.1% | 0 | 3 | 1 |
+| binance_btc_swaps_from_eth | hop | 22 | 4 | 2 | 50.0% | 0 | 2 | 0 |
+| binance_btc_swaps_from_eth | hop | 23 | 2 | 2 | 100.0% | 0 | 2 | 0 |
+| binance_btc_swaps_from_eth | hop | 24 | 3 | 3 | 100.0% | 0 | 3 | 0 |
+| binance_btc_swaps_from_eth | hop | 25 | 5 | 5 | 100.0% | 0 | 3 | 2 |
+| binance_btc_swaps_from_eth | hop | 26 | 5 | 2 | 40.0% | 0 | 2 | 0 |
+| binance_btc_swaps_from_eth | hop | 27 | 2 | 2 | 100.0% | 0 | 2 | 0 |
+| binance_btc_swaps_from_eth | hop | 28 | 2 | 2 | 100.0% | 0 | 2 | 0 |
+| binance_btc_swaps_from_eth | hop | 29 | 5 | 1 | 20.0% | 0 | 1 | 0 |
+| binance_btc_swaps_from_eth | hours since the start | 336 to 720 | 20,572 | 7,837 | 38.1% | 623 | 6,630 | 584 |
 | bybit | all | all | 24,997 | 9,840 | 39.4% | 108 | 7,023 | 2,709 |
 | bybit | hop | 0 | 120 | 0 | 0.0% | 0 | 0 | 0 |
 | bybit | hop | 1 | 4,414 | 2,236 | 50.7% | 4 | 2,230 | 2 |

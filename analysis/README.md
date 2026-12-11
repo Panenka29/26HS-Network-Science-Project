@@ -52,7 +52,7 @@ types.
 | `binance_btc` | Bitcoin, from the start addresses | 42 | 51 |
 | `binance_eth_swaps` | Ethereum, from where swaps out of Tron paid out | 264 | 353 |
 | `binance_btc_swaps` | Bitcoin, from where swaps out of Tron paid out | 487 | 665 |
-| (no table of its own) | Bitcoin, from where swaps out of Ethereum paid out (`bitcoin_until_2026-11-28T20_eth_swaps/`) | 8,365 | 13,853 |
+| `binance_btc_swaps_from_eth` | Bitcoin, from where swaps out of Ethereum paid out | 8,365 | 13,853 |
 | `bybit` | Ethereum, from the start addresses | 9,909 | 19,024 |
 
 - **A swap** takes coins on one blockchain (the deposit) and pays out on another (the payout), here through
@@ -87,19 +87,19 @@ once per `variant` and `list`: filter on `list` before a figure.
 
 ## b) `b_first_transfer.csv`
 
-The four b) tables cover `binance_eth`, `binance_tron`, `binance_btc`, `binance_eth_swaps`, `binance_btc_swaps` and
-`bybit` (not `binance_joined`). This one: the followed wallets that received money.
+The four b) tables cover the six Binance traces and `bybit`, each on its own (not `binance_joined`). This one: the
+followed wallets that received money.
 
 | Column | Meaning |
 |---|---|
 | `group` | `seed, FBI-listed`; `seed, other` (a seed from public reports); `traced`; `all` |
 | `hop` | the wallet's hop, or `all` |
 | `received` | wallets of the row that received money |
-| `paid_on`, `not_paid_on` | of these, how many paid out after their first receipt by the end of the window, and how many did not |
+| `paid_on`, `not_paid_on` | of these, how many paid out at or after their first receipt by the end of the window, and how many did not |
 | `median_min`, `q25_min`, `q75_min` | the wait from the first receipt to the first payment out, in minutes: median and quartiles over the `paid_on` wallets (empty if none) |
 | `share_within_10_min`, `share_within_1_h`, `share_within_1_d` | the share of the `paid_on` wallets that waited at most that long |
 | `median_blocks` | the same wait in blocks of its blockchain (a block about every 12 s on Ethereum, 3 s on Tron, 10 min on Bitcoin) |
-| `first_move_by_another_party` | `paid_on` wallets whose first payment was taken back or moved through a service (counted for the FBI-listed wallets of `binance_eth` only, from its `recoveries.csv`) |
+| `first_move_by_another_party` | `paid_on` wallets whose first payment was taken back or moved through a service (counted for `binance_eth` only, from its `recoveries.csv`: transfers of tokens with a fixed price that another party moved) |
 | `paid_out_10x_what_came_in` | `paid_on` wallets that paid out at least 10 times what they received: most likely their own money |
 
 ## b) `b_where_activity_stops.csv`
@@ -189,4 +189,10 @@ lecture's (L01, L03); the coverage count is our own measure.
 - **Reached is not "the money came this way".** A path ignores amounts.
 - **The share of new targets is shaped by the trace:** every address enters the trace as a target once.
 - **Hop 0 means different things:** Bybit's 51 listed addresses start the trail; most of Binance's listed Ethereum
-  addresses are where the money ended up.
+  addresses are where the money ended up. In a trace that starts after swaps, hop 0 holds the payout addresses (role
+  `traced`).
+- **The transfers of hop 0 go into start addresses,** so none of them goes to a new target. In the two Bitcoin traces
+  that start after swaps they are the swap payouts (7,026 of the 20,572 transfers of `binance_btc_swaps_from_eth`), paid
+  by vaults that are `exit: bridge` at hop −1.
+- **On Bitcoin a wait of 0.0 minutes** means the payment is in the same block as the receipt, or in a later block
+  that carries an earlier time.
