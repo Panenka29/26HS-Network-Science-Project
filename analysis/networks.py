@@ -38,6 +38,7 @@ RUNS = {
         "binance_btc": ("binance", "bitcoin_until_2026-11-28T20_fbi"),
         "binance_eth_swaps": ("binance", "until_2026-11-28T20_tron_swaps"),
         "binance_btc_swaps": ("binance", "bitcoin_until_2026-11-28T20_tron_swaps"),
+        "binance_btc_swaps_from_eth": ("binance", "bitcoin_until_2026-11-28T20_eth_swaps"),
         "bybit": ("bybit", "until_2025-03-23T14_fbi_theft_cap20000"),
         "binance_joined": ("binance", "joined_until_2026-11-28T20"),
     },
@@ -195,8 +196,9 @@ def load_fbi_lists(folders: Folders) -> FbiLists:
 
 
 def load_moved_by_another_party(folders: Folders, run: str) -> pd.MultiIndex:
-    """The transfers (tx_hash, src) that another party moved out of an FBI-listed wallet of the Binance Ethereum trace:
-    taken back, or moved through a service (recoveries.csv). Empty if the file is not there."""
+    """The token transfers (tx_hash, src) that another party moved out of a wallet of the Binance Ethereum trace: taken
+    back, or moved through a service (recoveries.csv; only tokens with a fixed price, its column listed). Empty if the
+    file is not there."""
     path = folders.data / "binance" / RECOVERIES_SNAPSHOT[run] / "recoveries.csv"
     if not path.exists():
         return pd.MultiIndex.from_arrays([[], []])

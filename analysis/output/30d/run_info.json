@@ -9,9 +9,9 @@
   "seed": 26,
   "grnd_draws": 100,
   "exchanges_per_link": 5,
-  "written_at": "2026-12-08T15:11:14Z",
-  "seconds": 297,
-  "git_commit_before_this_run": "c686a0b",
+  "written_at": "2026-12-11T17:58:44Z",
+  "seconds": 275,
+  "git_commit_before_this_run": "ef8f343",
   "missing_snapshots": [],
   "versions": {
     "python": "3.12.14",
@@ -58,6 +58,14 @@
       "N": 487,
       "L": 665,
       "followed_wallets": 309,
+      "window_start": "2026-10-29 20:00:00+00:00",
+      "window_end": "2026-11-28 20:00:00+00:00"
+    },
+    "binance_btc_swaps_from_eth": {
+      "snapshot": "binance/bitcoin_until_2026-11-28T20_eth_swaps",
+      "N": 8365,
+      "L": 13853,
+      "followed_wallets": 6989,
       "window_start": "2026-10-29 20:00:00+00:00",
       "window_end": "2026-11-28 20:00:00+00:00"
     },

@@ -205,6 +205,87 @@ binance_btc_swaps,21,"not followed: under USD 10,000",1,1988.74,0.0
 binance_btc_swaps,22,"not followed: under USD 10,000",1,1988.74,1988.74
 binance_btc_swaps,23,"not followed: under USD 10,000",1,1988.74,0.0
 binance_btc_swaps,24,"not followed: under USD 10,000",1,1988.74,0.0
+binance_btc_swaps_from_eth,all,exit: bridge,17,483352.66,0.0
+binance_btc_swaps_from_eth,all,exit: busy,2,307842.67,307842.67
+binance_btc_swaps_from_eth,all,exit: coinjoin,621,379420780.06,379420780.06
+binance_btc_swaps_from_eth,all,followed wallet: paid nothing,209,21276550.68,21276550.68
+binance_btc_swaps_from_eth,all,followed wallet: paid on,6780,1102410439.0900002,333894.81999999285
+binance_btc_swaps_from_eth,all,"not followed: under USD 10,000",736,2205671.95,610931.37
+binance_btc_swaps_from_eth,-1,exit: bridge,14,0.0,0.0
+binance_btc_swaps_from_eth,0,followed wallet: paid on,46,402132949.55999994,310727.6499999948
+binance_btc_swaps_from_eth,1,exit: bridge,2,470112.31,0.0
+binance_btc_swaps_from_eth,1,followed wallet: paid nothing,27,2511694.9400000004,2511694.9400000004
+binance_btc_swaps_from_eth,1,followed wallet: paid on,3526,381741964.95,780.0599999983442
+binance_btc_swaps_from_eth,1,"not followed: under USD 10,000",10,18253.2,1192.5
+binance_btc_swaps_from_eth,2,exit: coinjoin,562,363441005.72999996,363441005.72999996
+binance_btc_swaps_from_eth,2,followed wallet: paid nothing,9,664219.85,664219.85
+binance_btc_swaps_from_eth,2,followed wallet: paid on,891,87869059.49000001,798.4599999998318
+binance_btc_swaps_from_eth,2,"not followed: under USD 10,000",41,171044.87,124366.04
+binance_btc_swaps_from_eth,3,exit: coinjoin,26,4202447.5,4202447.5
+binance_btc_swaps_from_eth,3,followed wallet: paid nothing,4,171032.31,171032.31
+binance_btc_swaps_from_eth,3,followed wallet: paid on,480,51214263.97,861.3399999998855
+binance_btc_swaps_from_eth,3,"not followed: under USD 10,000",136,337457.28,106813.95000000001
+binance_btc_swaps_from_eth,4,exit: coinjoin,9,5639160.96,5639160.96
+binance_btc_swaps_from_eth,4,followed wallet: paid nothing,4,552678.46,552678.46
+binance_btc_swaps_from_eth,4,followed wallet: paid on,485,46101114.16,644.2499999999127
+binance_btc_swaps_from_eth,4,"not followed: under USD 10,000",166,446926.16000000003,110764.09000000001
+binance_btc_swaps_from_eth,5,exit: busy,1,116575.71,116575.71
+binance_btc_swaps_from_eth,5,exit: coinjoin,12,3221994.27,3221994.27
+binance_btc_swaps_from_eth,5,followed wallet: paid nothing,41,2874430.4499999997,2874430.4499999997
+binance_btc_swaps_from_eth,5,followed wallet: paid on,437,41176307.75,832.2600000000511
+binance_btc_swaps_from_eth,5,"not followed: under USD 10,000",156,499897.29000000004,92782.0
+binance_btc_swaps_from_eth,6,exit: coinjoin,3,1069592.41,1069592.41
+binance_btc_swaps_from_eth,6,followed wallet: paid nothing,53,5443646.790000001,5443646.790000001
+binance_btc_swaps_from_eth,6,followed wallet: paid on,297,27873249.2,18403.88000000018
+binance_btc_swaps_from_eth,6,"not followed: under USD 10,000",99,296824.9199999999,75416.09000000001
+binance_btc_swaps_from_eth,7,exit: coinjoin,2,548090.63,548090.63
+binance_btc_swaps_from_eth,7,followed wallet: paid nothing,34,2527769.4999999995,2527769.4999999995
+binance_btc_swaps_from_eth,7,followed wallet: paid on,189,20696950.07,247.73999999994885
+binance_btc_swaps_from_eth,7,"not followed: under USD 10,000",48,152965.57,30446.15
+binance_btc_swaps_from_eth,8,followed wallet: paid nothing,16,2869501.34,2869501.34
+binance_btc_swaps_from_eth,8,followed wallet: paid on,126,14691614.41,129.7700000000168
+binance_btc_swaps_from_eth,8,"not followed: under USD 10,000",27,91902.73,32994.13999999999
+binance_btc_swaps_from_eth,9,exit: coinjoin,1,302880.32,302880.32
+binance_btc_swaps_from_eth,9,followed wallet: paid nothing,5,330740.35,330740.35
+binance_btc_swaps_from_eth,9,followed wallet: paid on,92,13189184.970000003,176.01999999981126
+binance_btc_swaps_from_eth,9,"not followed: under USD 10,000",20,77498.78,16250.600000000002
+binance_btc_swaps_from_eth,10,exit: coinjoin,4,597893.57,597893.57
+binance_btc_swaps_from_eth,10,followed wallet: paid nothing,7,2662044.7699999996,2662044.7699999996
+binance_btc_swaps_from_eth,10,followed wallet: paid on,65,6787036.21,165.36000000003878
+binance_btc_swaps_from_eth,10,"not followed: under USD 10,000",12,36279.469999999994,8935.09
+binance_btc_swaps_from_eth,11,followed wallet: paid nothing,6,588942.3600000001,588942.3600000001
+binance_btc_swaps_from_eth,11,followed wallet: paid on,36,3684778.6399999997,22.180000000011205
+binance_btc_swaps_from_eth,11,"not followed: under USD 10,000",6,24316.86,2009.2200000000014
+binance_btc_swaps_from_eth,12,followed wallet: paid on,21,1565189.39,23.869999999995343
+binance_btc_swaps_from_eth,13,exit: coinjoin,1,103805.44,103805.44
+binance_btc_swaps_from_eth,13,followed wallet: paid on,18,987324.33,15.200000000022555
+binance_btc_swaps_from_eth,13,"not followed: under USD 10,000",2,4913.28,0.09000000000014552
+binance_btc_swaps_from_eth,14,exit: bridge,1,13240.35,0.0
+binance_btc_swaps_from_eth,14,exit: busy,1,191266.96,191266.96
+binance_btc_swaps_from_eth,14,followed wallet: paid on,14,465461.63,8.500000000007276
+binance_btc_swaps_from_eth,14,"not followed: under USD 10,000",2,15881.710000000001,8960.130000000001
+binance_btc_swaps_from_eth,15,exit: coinjoin,1,293909.23,293909.23
+binance_btc_swaps_from_eth,15,followed wallet: paid on,11,446275.57,14.840000000020154
+binance_btc_swaps_from_eth,15,"not followed: under USD 10,000",4,12103.05,0.6499999999990678
+binance_btc_swaps_from_eth,16,followed wallet: paid nothing,3,79849.56,79849.56
+binance_btc_swaps_from_eth,16,followed wallet: paid on,9,390726.33,10.629999999990105
+binance_btc_swaps_from_eth,16,"not followed: under USD 10,000",1,34.94,0.0
+binance_btc_swaps_from_eth,17,followed wallet: paid on,5,253474.26,13.209999999991851
+binance_btc_swaps_from_eth,17,"not followed: under USD 10,000",2,5279.59,0.32999999999969987
+binance_btc_swaps_from_eth,18,followed wallet: paid on,4,247372.83000000002,2.640000000010332
+binance_btc_swaps_from_eth,19,followed wallet: paid on,3,124980.79000000001,2.0
+binance_btc_swaps_from_eth,20,followed wallet: paid on,3,69780.94,1.1700000000000728
+binance_btc_swaps_from_eth,21,followed wallet: paid on,3,80967.69,2.2000000000043656
+binance_btc_swaps_from_eth,21,"not followed: under USD 10,000",2,5646.1,0.07999999999992724
+binance_btc_swaps_from_eth,22,followed wallet: paid on,2,90230.97,2.3399999999892316
+binance_btc_swaps_from_eth,23,followed wallet: paid on,2,82937.23000000001,1.1700000000055297
+binance_btc_swaps_from_eth,24,followed wallet: paid on,3,77077.22,1.1599999999998545
+binance_btc_swaps_from_eth,25,followed wallet: paid on,3,74556.23,2.2700000000004366
+binance_btc_swaps_from_eth,25,"not followed: under USD 10,000",2,8446.15,0.21999999999934516
+binance_btc_swaps_from_eth,26,followed wallet: paid on,2,76357.26999999999,1.8999999999978172
+binance_btc_swaps_from_eth,27,followed wallet: paid on,2,69812.61,1.2599999999965803
+binance_btc_swaps_from_eth,28,followed wallet: paid on,2,55891.4,0.680000000000291
+binance_btc_swaps_from_eth,29,followed wallet: paid on,3,93549.02,0.8100000000013097
 bybit,all,exit: bot,2,3321239.36,3321239.36
 bybit,all,exit: bridge,38,846825691.82,846825691.82
 bybit,all,exit: burn,1,39416550.0,39416550.0
