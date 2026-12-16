@@ -1,4 +1,5 @@
-"""A network cut to a tracing depth, and a network as integer arrays for the comparison with G_rnd.
+"""A network cut to a tracing depth or to its links of at least an amount, and a network as integer arrays for the
+comparison with G_rnd.
 
 The depth of a trace is the number of hops it follows. The network a trace of depth k would hold keeps the links paid
 by followed wallets of hop <= k - 1 and the links paid by addresses that were never followed. No file is read or
@@ -33,6 +34,15 @@ def cut_to_depth(network: Network, depth: int) -> Network:
     kept_links = links[~payer_followed | (payer_hop <= depth - 1)].reset_index(drop=True)
     kept_nodes = nodes.loc[sorted(set(kept_links.src) | set(kept_links.dst))].copy()
     kept_nodes["followed"] = kept_nodes.followed & (kept_nodes.hop <= depth - 1)
+    return Network(network.name, network.case, network.folder, kept_nodes, kept_links, network.start, network.end,
+                   network.info)
+
+
+def links_of_at_least(network: Network, usd: float) -> Network:
+    """The network of the links whose weight is at least usd, with the nodes at their ends. The node columns stay those
+    of the network given; the transfers are not carried over."""
+    kept_links = network.links[network.links.weight >= usd].reset_index(drop=True)
+    kept_nodes = network.nodes.loc[sorted(set(kept_links.src) | set(kept_links.dst))].copy()
     return Network(network.name, network.case, network.folder, kept_nodes, kept_links, network.start, network.end,
                    network.info)
 

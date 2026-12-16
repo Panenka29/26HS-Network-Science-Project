@@ -1,7 +1,7 @@
 """One command for the tables of a), b), c) and the extension. Reads files of this repository only: no API calls.
 
 Usage, from analysis/:
-  python run_analysis.py                    every part on the 30-day networks (about 5 minutes)
+  python run_analysis.py                    every part on the 30-day networks (about 6 minutes)
   python run_analysis.py --run 14d          the 14-day networks
   python run_analysis.py --parts a b        only these parts (a, b, c, x)
   python run_analysis.py --draws 20         fewer draws of G_rnd, for a quick test

@@ -4,8 +4,9 @@ G_rnd (L02): pick two links a -> b and c -> d and exchange their targets (a -> d
 stays. A pick that would make a self-loop or a double link is skipped. 5 exchanges per link; each draw starts from G.
 Hop-keeping G_rnd [beyond course]: the same, but only between two targets of the same hop class.
 
-Tables: c_against_grnd (every network, depth, node set, measure and version of G_rnd) and c_two_networks (a Binance
-network and Bybit at the same depth). No file is read or written. run_analysis.py calls run.
+Tables: c_against_grnd (every network, depth, node set, measure and version of G_rnd), c_two_networks (a Binance
+network and Bybit at the same depth) and c_without_small_links (the joined network on its links of at least 100 and
+1,000 USD, G_rnd only). No file is read or written. run_analysis.py calls run.
 """
 from __future__ import annotations
 
@@ -17,7 +18,7 @@ import numpy as np
 import pandas as pd
 from scipy import sparse
 
-from depth import IndexedLinks, cut_to_depth, indexed_links, max_depth
+from depth import IndexedLinks, cut_to_depth, indexed_links, links_of_at_least, max_depth
 from networks import Network
 
 EXCHANGES_PER_LINK = 5
@@ -26,6 +27,8 @@ MEASURES = ("R", "r", "r_kk", "pairs", "pair_share")
 VERSIONS = ("G_rnd", "hop-keeping G_rnd [beyond course]")
 NETWORKS = ("binance_joined", "binance_tron", "binance_eth", "bybit")
 PAIRS = (("binance_joined", "bybit"), ("binance_tron", "bybit"), ("binance_eth", "bybit"))
+WITHOUT_SMALL_LINKS = "binance_joined"     # the network of c_without_small_links
+MIN_LINK_USD = (100, 1_000)
 
 
 @dataclass(frozen=True, slots=True, eq=False)
@@ -37,34 +40,55 @@ class Job:
     draws: int
     seed: int
     links: IndexedLinks
+    versions: tuple[str, ...] = VERSIONS
 
 
 def run(networks: dict[str, Network], draws: int, seed: int) -> dict[str, pd.DataFrame]:
-    """The two tables of c). The jobs run in parallel processes. The registered network (binance_joined_form) is
-    compared as a whole, at its full depth."""
+    """The tables of c). The jobs run in parallel processes. The registered network (binance_joined_form) is compared as
+    a whole, at its full depth."""
     jobs = [job for name in NETWORKS if name in networks for job in jobs_by_depth(name, networks[name], draws, seed)]
     registered = networks.get("binance_joined_form")
     if registered is not None:
         jobs += [Job("binance_joined_form", max_depth(registered), kind, draws, seed, indexed_links(registered, kind))
                  for kind in ("whole", "followed")]
     with ProcessPoolExecutor(max_workers=max((os.cpu_count() or 4) - 2, 1)) as executor:
-        rows = [row for job_rows in executor.map(compare_with_grnd, jobs) for row in job_rows]
-    against_grnd = pd.DataFrame(rows)
-    return {"c_against_grnd": against_grnd, "c_two_networks": side_by_side(against_grnd)}
+        against_grnd = compare_jobs(executor, jobs)
+        tables = {"c_against_grnd": against_grnd, "c_two_networks": side_by_side(against_grnd)}
+        if WITHOUT_SMALL_LINKS in networks:
+            tables["c_without_small_links"] = without_small_links(executor, networks[WITHOUT_SMALL_LINKS], draws, seed)
+    return tables
 
 
-def jobs_by_depth(name: str, network: Network, draws: int, seed: int) -> list[Job]:
-    """A job for every depth from 1 to the whole trace, for the whole network and for the followed wallets."""
+def compare_jobs(executor: ProcessPoolExecutor, jobs: list[Job]) -> pd.DataFrame:
+    """The rows of every job, in the order of the jobs."""
+    return pd.DataFrame([row for job_rows in executor.map(compare_with_grnd, jobs) for row in job_rows])
+
+
+def jobs_by_depth(name: str, network: Network, draws: int, seed: int, min_link_usd: float = 0,
+                  versions: tuple[str, ...] = VERSIONS) -> list[Job]:
+    """A job for every depth from 1 to the whole trace, for the whole network and for the followed wallets. Links below
+    min_link_usd are left out after the cut to the depth."""
     jobs = []
     for depth in range(1, max_depth(network) + 1):
-        at_depth = cut_to_depth(network, depth)
-        jobs += [Job(name, depth, kind, draws, seed, indexed_links(at_depth, kind)) for kind in ("whole", "followed")]
+        at_depth = links_of_at_least(cut_to_depth(network, depth), min_link_usd)
+        jobs += [Job(name, depth, kind, draws, seed, indexed_links(at_depth, kind), versions)
+                 for kind in ("whole", "followed")]
     return jobs
 
 
+def without_small_links(executor: ProcessPoolExecutor, network: Network, draws: int, seed: int) -> pd.DataFrame:
+    """The comparison with G_rnd on the links of at least each amount of MIN_LINK_USD."""
+    tables = []
+    for usd in MIN_LINK_USD:
+        table = compare_jobs(executor, jobs_by_depth(network.name, network, draws, seed, usd, VERSIONS[:1]))
+        table.insert(1, "min_link_usd", usd)
+        tables.append(table)
+    return pd.concat(tables, ignore_index=True)
+
+
 def compare_with_grnd(job: Job) -> list[dict]:
-    """The observed value of each measure against the draws of each version of G_rnd. Draw d of version v has its own
-    generator, default_rng([seed, v, d]), so a draw does not depend on the other draws. Nothing for fewer than 4
+    """The observed value of each measure against the draws of the job's versions of G_rnd. Draw d of version v has its
+    own generator, default_rng([seed, v, d]), so a draw does not depend on the other draws. Nothing for fewer than 4
     links."""
     N, source, target = job.links.N, job.links.source, job.links.target
     L = len(source)
@@ -75,6 +99,8 @@ def compare_with_grnd(job: Job) -> list[dict]:
     observed = measures(N, source, target, k_out, k_in)
     rows = []
     for v, (version, hop_class) in enumerate(zip(VERSIONS, (None, job.links.hop_class))):
+        if version not in job.versions:
+            continue
         generators = [np.random.default_rng([job.seed, v, d]) for d in range(job.draws)]
         draws = pd.DataFrame([measures(N, source, exchange_targets(N, source, target, rng, hop_class), k_out, k_in)
                               for rng in generators])

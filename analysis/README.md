@@ -5,7 +5,7 @@ The tables of the three sub-questions and of the extension, for the 30-day netwo
 - **`output/30d/`:** one CSV per table; `tables.md` shows the main tables to read first; `run_info.json` records the
   snapshots, N, L, the package versions, the seed (26) and the number of G_rnd draws (100).
 - **Units in the CSV files:** every `usd` and `*_usd` column is in USD; every `share*` column is a fraction from 0
-  to 1. `tables.md` shows them as millions (`m`) and percentages.
+  to 1. `tables.md` shows them as millions (`m`) and percentages, `min_link_usd` in USD.
 - **Rows named `all`** in a `group`, `hop` or `by` column sum up the other rows: filter them out before a figure by
   hop or group.
 - **No table lists addresses.**
@@ -16,7 +16,7 @@ From `analysis/`, with the packages of `data_collection/requirements.txt`:
 
 | What | Command |
 |---|---|
-| every table, 30-day networks (about 5 minutes) | `python run_analysis.py` |
+| every table, 30-day networks (about 6 minutes) | `python run_analysis.py` |
 | some parts only | `python run_analysis.py --parts a b` |
 | fewer draws of G_rnd, for a quick test | `python run_analysis.py --draws 20` |
 
@@ -34,7 +34,7 @@ From `analysis/`, with the packages of `data_collection/requirements.txt`:
 | `run_analysis.py` | the command: loads the networks, runs the parts, writes the tables |
 | `networks.py` | where the snapshots are; loading a network; the FBI lists; the transfers another party moved (`recoveries.csv`) |
 | `swaps.py` | the single transfers of a joined network, the swaps between blockchains included |
-| `depth.py` | a network cut to a depth; a network as integer arrays for G_rnd |
+| `depth.py` | a network cut to a depth, or to its links of at least an amount; a network as integer arrays for G_rnd |
 | `part_a.py`, `part_b.py`, `part_c.py`, `part_x.py` | the tables of a), b), c) and the extension |
 | `report.py` | writes the CSV files, `tables.md` and `run_info.json` |
 
@@ -134,7 +134,7 @@ or a traced wallet at hop 0) and was in no earlier transfer.
 | `to_new`, `share_new` | of these, how many go to a new target, and the share |
 | `new_exit`, `new_followed_wallet`, `new_wallet_not_followed` | the new targets by kind (a new target of another role is in none of the three) |
 
-## c) `c_against_grnd.csv`, `c_two_networks.csv`
+## c) `c_against_grnd.csv`, `c_two_networks.csv`, `c_without_small_links.csv`
 
 `c_against_grnd`: `binance_joined` (depth 1 to 30), `binance_tron` (1 to 7), `binance_eth` (1 to 13), `bybit` (1 to 3).
 
@@ -158,11 +158,26 @@ or a traced wallet at hop 0) and was in no earlier transfer.
 | `pairs` | ordered pairs i ≠ j with (A²)_ij ≥ 2: two or more paths of length 2 that leave i and meet at j (L02: (A^r)_ij counts walks) |
 | `pair_share` | `pairs` divided by the ordered pairs i ≠ j with (A²)_ij ≥ 1 |
 | `G_rnd` | exchange the targets of two links, 5 exchanges per link, 100 draws, each from G; k_in and k_out of every node stay |
-| `hop-keeping G_rnd [beyond course]` | the same, only between targets of the same hop |
+| `hop-keeping G_rnd [beyond course]` | the same, only between targets of the same hop (in `binance_joined` also of the same trace) |
 
 `c_two_networks` puts a Binance network (`binance_network`) and `bybit` side by side at each depth both have (1 to 3),
 `G_rnd` only: `N_`, `L_`, `observed_`, `G_rnd_` (the mean of the draws), `deviation_` and `verdict_` with the suffix
 `binance` or `bybit`. `same_side`: `yes` = both `above all` or both `below all`; `both inside`; `no`.
+
+`c_without_small_links` holds `binance_joined` at depth 1 to 30, counted only on links whose weight is at least
+`min_link_usd` (100 and 1,000 USD; the links below are left out after the cut to the depth). The other columns are those of
+`c_against_grnd`, `G_rnd` only. Read it next to the rows of `c_against_grnd` with all links: a link of a few dollars
+adds as much to k_in as a large one, and `G_rnd` keeps k_in. So small links into a wallet that pays many addresses raise
+the mean of `pairs` over the draws. The comparison of the two hacks uses all links (`c_two_networks`).
+
+To compare the two hacks at equal depth, read the rows `binance_eth`: `binance_eth` and `bybit` are both traced on
+Ethereum from their start addresses. In `binance_joined` a trace that starts after a change of blockchain counts its
+hops from that point, so depth k there is not k steps from the start addresses; `binance_tron` is another blockchain.
+
+Of the links paid by followed wallets, a network cut to depth k holds those of hop ≤ k − 1. At depth 1 these are the links paid
+by the start addresses, so the links that hop-1 wallets paid back into start addresses are not in it (`bybit` 42 of
+3,102, `binance_eth` 16 of 933). With them, `pairs` of `bybit` at depth 1 is `above all` instead of `inside`; no
+other verdict at depth 1 to 3 differs.
 
 ## Extension: `x_review_queue.csv`
 
