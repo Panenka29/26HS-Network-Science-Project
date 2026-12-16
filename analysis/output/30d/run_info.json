@@ -9,9 +9,9 @@
   "seed": 26,
   "grnd_draws": 100,
   "exchanges_per_link": 5,
-  "written_at": "2026-12-11T17:58:44Z",
-  "seconds": 275,
-  "git_commit_before_this_run": "ef8f343",
+  "written_at": "2026-12-16T09:49:20Z",
+  "seconds": 367,
+  "git_commit_before_this_run": "9d52d17",
   "missing_snapshots": [],
   "versions": {
     "python": "3.12.14",

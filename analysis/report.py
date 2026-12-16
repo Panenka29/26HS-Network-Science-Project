@@ -27,6 +27,8 @@ COLUMNS_B_WAITS = ["network", "group", "hop", "received", "paid_on", "not_paid_o
 COLUMNS_C_PAIRS = ["k", "nodes", "measure", "N_binance", "L_binance", "observed_binance", "G_rnd_binance",
                    "verdict_binance", "N_bybit", "L_bybit", "observed_bybit", "G_rnd_bybit", "verdict_bybit",
                    "same_side"]
+COLUMNS_C_WITHOUT_SMALL_LINKS = ["min_link_usd", "k", "nodes", "measure", "N", "L", "observed", "mean", "verdict",
+                                 "deviation"]
 COLUMNS_X = ["network", "T_0_hours", "candidates", "later_transfers", "n", "rule", "share_transfers", "share_usd",
              "share_transfers_payer_or_receiver"]
 
@@ -74,7 +76,7 @@ def section_b(tables: dict[str, pd.DataFrame]) -> list[str]:
 
 def section_c(tables: dict[str, pd.DataFrame]) -> list[str]:
     """Each Binance network next to Bybit (R, r, pairs, pair_share), then every network by depth against G_rnd (R, r,
-    pairs; without min, max and the counts of draws)."""
+    pairs; without min, max and the counts of draws), then the joined network without its small links."""
     if "c_two_networks" not in tables:
         return []
     pairs, against_grnd = tables["c_two_networks"], tables["c_against_grnd"]
@@ -85,8 +87,13 @@ def section_c(tables: dict[str, pd.DataFrame]) -> list[str]:
                  markdown_table(rows, COLUMNS_C_PAIRS)]
     grnd = against_grnd[against_grnd.version == "G_rnd"].drop(
         columns=["version", "min", "max", "draws_at_or_above", "draws_at_or_below"])
-    return text + ["\n## c) Every network by depth k (G_rnd)\n\n",
-                   markdown_table(grnd[grnd.measure.isin(["R", "r", "pairs"])])]
+    text += ["\n## c) Every network by depth k (G_rnd)\n\n",
+             markdown_table(grnd[grnd.measure.isin(["R", "r", "pairs"])])]
+    if "c_without_small_links" in tables:
+        rows = tables["c_without_small_links"]
+        text += [f"\n## c) {rows.network.iloc[0]} by depth k, only links of at least min_link_usd (G_rnd)\n\n",
+                 markdown_table(rows[rows.measure.isin(["R", "r", "pairs"])], COLUMNS_C_WITHOUT_SMALL_LINKS)]
+    return text
 
 
 def section_x(tables: dict[str, pd.DataFrame]) -> list[str]:
